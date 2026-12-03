@@ -1,0 +1,1801 @@
+customer_id,name,city,country,segment,product_id,product_name,category,price,sale_id,date,quantity,amount
+C0001,Customer 001,Biskra,Algeria,Individual,P010,Mouse,Electronics,5400,S00001,2/23/2024,1,5400
+C0121,Customer 121,Oran,Algeria,Individual,P023,Jeans,Fashion,85000,S00002,4/23/2024,2,170000
+C0038,Customer 038,Constantine,Algeria,Individual,P003,Headphones,Electronics,22000,S00003,10/29/2025,2,44000
+C0078,Customer 078,Paris,France,Individual,P035,Notebook,Accessories,1200,S00004,7/31/2024,1,1200
+C0002,Customer 002,Annaba,Algeria,Student,P013,Desk Lamp,Home,750,S00005,2/17/2026,5,3750
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P014,Air Fryer,Home,45000,S00006,4/2/2026,5,225000
+C0143,Customer 143,Lyon,France,Individual,P005,Tablet,Electronics,22000,S00007,2/22/2024,1,22000
+C0020,Customer 020,Paris,France,Individual,P039,Travel Mug,Accessories,3900,S00008,1/24/2025,1,3900
+C0047,Customer 047,Algiers,Algeria,Student,P037,Desk Mat,Accessories,22000,S00009,8/4/2024,1,22000
+C0026,Customer 026,Batna,Algeria,Individual,P027,Coat,Fashion,2500,S00010,2/24/2026,2,5000
+C0023,Customer 023,Setif,Algeria,Professional,P034,Charger,Accessories,12500,S00011,10/10/2025,1,12500
+C0017,Customer 017,Tunis,Tunisia,Professional,P016,Blender,Home,85000,S00012,12/11/2024,1,85000
+C0093,Customer 093,Paris,France,Individual,P018,Toaster,Home,45000,S00013,2/6/2026,1,45000
+C0121,Customer 121,Oran,Algeria,Individual,P008,Monitor,Electronics,1800,S00014,1/21/2026,3,5400
+C0109,Customer 109,Annaba,Algeria,Individual,P008,Monitor,Electronics,1800,S00015,5/14/2024,2,3600
+C0040,Customer 040,Tunis,Tunisia,Individual,P034,Charger,Accessories,12500,S00016,3/3/2025,3,37500
+C0125,Customer 125,Sfax,Tunisia,Corporate,P031,USB Cable,Accessories,8900,S00017,5/22/2024,1,8900
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P037,Desk Mat,Accessories,22000,S00018,9/20/2024,4,88000
+C0122,Customer 122,Oran,Algeria,Individual,P020,Storage Box,Home,45000,S00019,12/2/2024,1,45000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P007,Webcam,Electronics,8900,S00020,10/8/2025,1,8900
+C0058,Customer 058,Lyon,France,Professional,P031,USB Cable,Accessories,8900,S00021,2/15/2024,1,8900
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P031,USB Cable,Accessories,8900,S00022,8/24/2025,1,8900
+C0031,Customer 031,Lyon,France,Student,P034,Charger,Accessories,12500,S00023,2/4/2024,1,12500
+C0016,Customer 016,Lyon,France,Professional,P020,Storage Box,Home,45000,S00024,1/9/2024,4,180000
+C0084,Customer 084,Biskra,Algeria,Individual,P020,Storage Box,Home,45000,S00025,8/31/2025,1,45000
+C0044,Customer 044,Batna,Algeria,Individual,P037,Desk Mat,Accessories,22000,S00026,9/16/2026,1,22000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P028,Shirt,Fashion,85000,S00027,2/9/2024,1,85000
+C0020,Customer 020,Paris,France,Individual,P017,Fan,Home,12500,S00028,10/26/2026,5,62500
+C0089,Customer 089,Algiers,Algeria,Unknown,P038,Water Bottle,Accessories,22000,S00029,10/10/2025,1,22000
+C0053,Customer 053,Oran,Algeria,Professional,P030,Sportswear,Fashion,750,S00030,5/2/2025,3,2250
+C0136,Customer 136,Paris,France,Individual,P031,USB Cable,Accessories,8900,S00031,6/3/2024,2,17800
+C0065,Customer 065,Annaba,Algeria,Professional,P011,Coffee Maker,Home,45000,S00032,3/30/2024,4,180000
+C0033,Customer 033,Paris,France,Individual,P036,Pen Set,Accessories,1800,S00033,10/8/2026,1,1800
+C0060,Customer 060,Constantine,Algeria,Individual,P020,Storage Box,Home,45000,S00034,8/30/2024,1,45000
+C0014,Customer 014,Setif,Algeria,Unknown,P013,Desk Lamp,Home,750,S00035,1/19/2025,1,750
+C0083,Customer 083,Batna,Algeria,Student,P004,Smartwatch,Electronics,45000,S00036,10/17/2025,2,90000
+C0088,Customer 088,Annaba,Algeria,Student,P038,Water Bottle,Accessories,22000,S00037,8/28/2026,1,22000
+C0097,Customer 097,Biskra,Algeria,Individual,P014,Air Fryer,Home,45000,S00038,7/17/2025,4,180000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00039,2/20/2025,1,12500
+C0053,Customer 053,Oran,Algeria,Professional,P038,Water Bottle,Accessories,22000,S00040,10/7/2025,3,66000
+C0039,Customer 039,Algiers,Algeria,Individual,P023,Jeans,Fashion,85000,S00041,12/28/2024,1,85000
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P031,USB Cable,Accessories,8900,S00042,11/29/2025,1,8900
+C0119,Customer 119,Constantine,Algeria,Individual,P039,Travel Mug,Accessories,3900,S00043,4/26/2025,1,3900
+C0035,Customer 035,Setif,Algeria,Professional,P030,Sportswear,Fashion,750,S00044,5/10/2025,1,750
+C0071,Customer 071,Oran,Algeria,Corporate,P026,Scarf,Fashion,1800,S00045,8/11/2026,1,1800
+C0071,Customer 071,Oran,Algeria,Corporate,P026,Scarf,Fashion,1800,S00046,5/16/2025,3,5400
+C0143,Customer 143,Lyon,France,Individual,P030,Sportswear,Fashion,750,S00047,6/25/2026,2,1500
+C0010,Customer 010,Sfax,Tunisia,Individual,P011,Coffee Maker,Home,45000,S00048,6/4/2026,1,45000
+C0126,Customer 126,Setif,Algeria,Professional,P025,Backpack,Fashion,45000,S00049,10/6/2025,2,90000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P009,Keyboard,Electronics,85000,S00050,10/3/2026,3,255000
+C0113,Customer 113,Biskra,Algeria,Individual,P034,Charger,Accessories,12500,S00051,3/24/2024,2,25000
+C0141,Customer 141,Algiers,Algeria,Student,P007,Webcam,Electronics,8900,S00052,10/18/2024,4,35600
+C0047,Customer 047,Algiers,Algeria,Student,P002,Laptop,Electronics,1200,S00053,3/9/2026,1,1200
+C0040,Customer 040,Tunis,Tunisia,Individual,P025,Backpack,Fashion,45000,S00054,8/27/2025,3,135000
+C0058,Customer 058,Lyon,France,Professional,P004,Smartwatch,Electronics,45000,S00055,4/17/2024,4,180000
+C0125,Customer 125,Sfax,Tunisia,Corporate,P023,Jeans,Fashion,85000,S00056,2/22/2024,1,85000
+C0078,Customer 078,Paris,France,Individual,P012,Vacuum Cleaner,Home,1200,S00057,2/25/2026,1,1200
+C0148,Customer 148,Oran,Algeria,Individual,P032,Power Bank,Accessories,85000,S00058,4/21/2026,1,85000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P026,Scarf,Fashion,1800,S00059,9/25/2024,1,1800
+C0147,Customer 147,Lyon,France,Individual,P016,Blender,Home,85000,S00060,3/15/2024,1,85000
+C0097,Customer 097,Biskra,Algeria,Individual,P020,Storage Box,Home,45000,S00061,7/13/2024,1,45000
+C0032,Customer 032,Algiers,Algeria,Student,P037,Desk Mat,Accessories,22000,S00062,10/31/2025,2,44000
+C0104,Customer 104,Annaba,Algeria,Professional,P007,Webcam,Electronics,8900,S00063,2/28/2026,1,8900
+C0084,Customer 084,Biskra,Algeria,Individual,P025,Backpack,Fashion,45000,S00064,11/24/2025,2,90000
+C0042,Customer 042,Tunis,Tunisia,Professional,P037,Desk Mat,Accessories,22000,S00065,12/16/2025,1,22000
+C0024,Customer 024,Paris,France,Professional,P012,Vacuum Cleaner,Home,1200,S00066,1/28/2026,1,1200
+C0095,Customer 095,Paris,France,Individual,P019,Iron,Home,12500,S00067,3/25/2024,1,12500
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P029,Handbag,Fashion,1200,S00068,4/10/2024,1,1200
+C0148,Customer 148,Oran,Algeria,Individual,P031,USB Cable,Accessories,8900,S00069,1/3/2024,1,8900
+C0095,Customer 095,Paris,France,Individual,P031,USB Cable,Accessories,8900,S00070,4/1/2025,3,26700
+C0133,Customer 133,Constantine,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00071,8/17/2026,2,7800
+C0014,Customer 014,Setif,Algeria,Unknown,P004,Smartwatch,Electronics,45000,S00072,1/23/2025,1,45000
+C0125,Customer 125,Sfax,Tunisia,Corporate,P040,Laptop Stand,Accessories,12500,S00073,1/20/2025,1,12500
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P018,Toaster,Home,45000,S00074,4/23/2024,1,45000
+C0150,Customer 150,Setif,Algeria,Student,P034,Charger,Accessories,12500,S00075,5/26/2026,1,12500
+C0004,Customer 004,Sfax,Tunisia,Individual,P017,Fan,Home,12500,S00076,5/7/2025,1,12500
+C0013,Customer 013,Batna,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S00077,12/20/2024,4,4800
+C0097,Customer 097,Biskra,Algeria,Individual,P017,Fan,Home,12500,S00078,8/18/2026,1,12500
+C0131,Customer 131,Annaba,Algeria,Individual,P019,Iron,Home,12500,S00079,4/11/2026,1,12500
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S00080,1/20/2025,3,3600
+C0114,Customer 114,Batna,Algeria,Professional,P018,Toaster,Home,45000,S00081,10/10/2024,2,90000
+C0046,Customer 046,Sfax,Tunisia,Professional,P024,Sneakers,Fashion,750,S00082,10/15/2025,1,750
+C0124,Customer 124,Tunis,Tunisia,Professional,P015,Electric Kettle,Home,1800,S00083,8/13/2024,1,1800
+C0099,Customer 099,Constantine,Algeria,Individual,P020,Storage Box,Home,45000,S00084,9/5/2024,1,45000
+C0034,Customer 034,Tunis,Tunisia,Individual,P019,Iron,Home,12500,S00085,10/31/2024,1,12500
+C0078,Customer 078,Paris,France,Individual,P011,Coffee Maker,Home,45000,S00086,6/2/2026,2,90000
+C0119,Customer 119,Constantine,Algeria,Individual,P001,Smartphone,Electronics,2500,S00087,9/9/2025,1,2500
+C0134,Customer 134,Oran,Algeria,Individual,P002,Laptop,Electronics,1200,S00088,2/28/2026,1,1200
+C0075,Customer 075,Unknown,Algeria,Student,P035,Notebook,Accessories,1200,S00089,9/14/2024,2,2400
+C0126,Customer 126,Setif,Algeria,Professional,P025,Backpack,Fashion,45000,S00090,5/12/2025,2,90000
+C0041,Customer 041,Setif,Algeria,Individual,P028,Shirt,Fashion,85000,S00091,1/11/2024,3,255000
+C0045,Customer 045,Sfax,Tunisia,Individual,P033,Phone Case,Accessories,5400,S00092,8/29/2026,1,5400
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00093,10/15/2026,2,25000
+C0044,Customer 044,Batna,Algeria,Individual,P022,Sweater,Fashion,750,S00094,3/11/2026,1,750
+C0047,Customer 047,Algiers,Algeria,Student,P014,Air Fryer,Home,45000,S00095,7/21/2025,1,45000
+C0076,Customer 076,Constantine,Algeria,Individual,P022,Sweater,Fashion,750,S00096,4/27/2026,1,750
+C0032,Customer 032,Algiers,Algeria,Student,P004,Smartwatch,Electronics,45000,S00097,5/1/2025,2,90000
+C0009,Customer 009,Unknown,Algeria,Individual,P031,USB Cable,Accessories,8900,S00098,2/19/2024,5,44500
+C0031,Customer 031,Lyon,France,Student,P003,Headphones,Electronics,22000,S00099,4/3/2025,4,88000
+C0070,Customer 070,Tunis,Tunisia,Student,P035,Notebook,Accessories,1200,S00100,9/9/2024,1,1200
+C0144,Customer 144,Sfax,Tunisia,Individual,P025,Backpack,Fashion,45000,S00101,10/23/2025,3,135000
+C0064,Customer 064,Setif,Algeria,Individual,P035,Notebook,Accessories,1200,S00102,8/2/2024,1,1200
+C0016,Customer 016,Lyon,France,Professional,P030,Sportswear,Fashion,750,S00103,8/6/2026,1,750
+C0109,Customer 109,Annaba,Algeria,Individual,P019,Iron,Home,12500,S00104,5/25/2026,1,12500
+C0097,Customer 097,Biskra,Algeria,Individual,P027,Coat,Fashion,2500,S00105,7/10/2025,3,7500
+C0083,Customer 083,Batna,Algeria,Student,P021,Jacket,Fashion,8900,S00106,11/12/2024,1,8900
+C0001,Customer 001,Biskra,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00107,6/6/2025,1,22000
+C0026,Customer 026,Batna,Algeria,Individual,P035,Notebook,Accessories,1200,S00108,3/19/2025,1,1200
+C0125,Customer 125,Sfax,Tunisia,Corporate,P036,Pen Set,Accessories,1800,S00109,5/9/2026,1,1800
+C0104,Customer 104,Annaba,Algeria,Professional,P026,Scarf,Fashion,1800,S00110,1/28/2025,4,7200
+C0149,Customer 149,Annaba,Algeria,Individual,P027,Coat,Fashion,2500,S00111,8/27/2025,2,5000
+C0052,Customer 052,Algiers,Algeria,Professional,P034,Charger,Accessories,12500,S00112,3/21/2026,3,37500
+C0025,Customer 025,Oran,Algeria,Individual,P027,Coat,Fashion,2500,S00113,7/16/2025,1,2500
+C0010,Customer 010,Sfax,Tunisia,Individual,P012,Vacuum Cleaner,Home,1200,S00114,3/27/2024,2,2400
+C0073,Customer 073,Algiers,Algeria,Individual,P033,Phone Case,Accessories,5400,S00115,6/5/2024,2,10800
+C0022,Customer 022,Tizi Ouzou,Algeria,Student,P020,Storage Box,Home,45000,S00116,11/8/2025,2,90000
+C0013,Customer 013,Batna,Algeria,Professional,P003,Headphones,Electronics,22000,S00117,5/5/2024,1,22000
+C0012,Customer 012,Constantine,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00118,7/18/2024,1,12500
+C0075,Customer 075,Unknown,Algeria,Student,P036,Pen Set,Accessories,1800,S00119,1/11/2025,4,7200
+C0041,Customer 041,Setif,Algeria,Individual,P025,Backpack,Fashion,45000,S00120,10/20/2024,1,45000
+C0099,Customer 099,Constantine,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00121,3/29/2025,1,12500
+C0050,Customer 050,Setif,Algeria,Professional,P016,Blender,Home,85000,S00122,5/23/2024,4,340000
+C0087,Customer 087,Setif,Algeria,Individual,P011,Coffee Maker,Home,45000,S00123,12/11/2025,2,90000
+C0132,Customer 132,Lyon,France,Student,P008,Monitor,Electronics,1800,S00124,6/28/2026,3,5400
+C0135,Customer 135,Setif,Algeria,Individual,P001,Smartphone,Electronics,2500,S00125,10/16/2026,1,2500
+C0121,Customer 121,Oran,Algeria,Individual,P026,Scarf,Fashion,1800,S00126,5/17/2025,1,1800
+C0125,Customer 125,Sfax,Tunisia,Corporate,P001,Smartphone,Electronics,2500,S00127,6/4/2026,1,2500
+C0124,Customer 124,Tunis,Tunisia,Professional,P025,Backpack,Fashion,45000,S00128,7/26/2024,3,135000
+C0031,Customer 031,Lyon,France,Student,P008,Monitor,Electronics,1800,S00129,6/28/2026,1,1800
+C0002,Customer 002,Annaba,Algeria,Student,P001,Smartphone,Electronics,2500,S00130,4/20/2025,2,5000
+C0134,Customer 134,Oran,Algeria,Individual,P019,Iron,Home,12500,S00131,1/25/2026,1,12500
+C0021,Customer 021,Batna,Algeria,Professional,P007,Webcam,Electronics,8900,S00132,5/13/2025,1,8900
+C0047,Customer 047,Algiers,Algeria,Student,P028,Shirt,Fashion,85000,S00133,7/2/2026,2,170000
+C0130,Customer 130,Paris,France,Professional,P005,Tablet,Electronics,22000,S00134,3/2/2026,1,22000
+C0150,Customer 150,Setif,Algeria,Student,P035,Notebook,Accessories,1200,S00135,3/27/2024,2,2400
+C0128,Customer 128,Biskra,Algeria,Individual,P036,Pen Set,Accessories,1800,S00136,9/21/2025,1,1800
+C0121,Customer 121,Oran,Algeria,Individual,P026,Scarf,Fashion,1800,S00137,5/12/2025,1,1800
+C0012,Customer 012,Constantine,Algeria,Individual,P011,Coffee Maker,Home,45000,S00138,4/9/2026,1,45000
+C0133,Customer 133,Constantine,Algeria,Professional,P013,Desk Lamp,Home,750,S00139,7/10/2026,3,2250
+C0134,Customer 134,Oran,Algeria,Individual,P007,Webcam,Electronics,8900,S00140,4/16/2025,3,26700
+C0122,Customer 122,Oran,Algeria,Individual,P031,USB Cable,Accessories,8900,S00141,9/19/2026,2,17800
+C0097,Customer 097,Biskra,Algeria,Individual,P016,Blender,Home,85000,S00142,7/19/2025,1,85000
+C0032,Customer 032,Algiers,Algeria,Student,P009,Keyboard,Electronics,85000,S00143,7/1/2024,1,85000
+C0009,Customer 009,Unknown,Algeria,Individual,P008,Monitor,Electronics,1800,S00144,5/8/2026,1,1800
+C0112,Customer 112,Annaba,Algeria,Corporate,P035,Notebook,Accessories,1200,S00145,1/18/2026,3,3600
+C0085,Customer 085,Setif,Algeria,Professional,P002,Laptop,Electronics,1200,S00146,11/9/2024,5,6000
+C0109,Customer 109,Annaba,Algeria,Individual,P025,Backpack,Fashion,45000,S00147,8/26/2024,1,45000
+C0028,Customer 028,Lyon,France,Professional,P039,Travel Mug,Accessories,3900,S00148,12/11/2025,1,3900
+C0087,Customer 087,Setif,Algeria,Individual,P007,Webcam,Electronics,8900,S00149,4/1/2024,1,8900
+C0040,Customer 040,Tunis,Tunisia,Individual,P006,Bluetooth Speaker,Electronics,22000,S00150,3/12/2025,1,22000
+C0002,Customer 002,Annaba,Algeria,Student,P003,Headphones,Electronics,22000,S00151,12/29/2024,1,22000
+C0004,Customer 004,Sfax,Tunisia,Individual,P032,Power Bank,Accessories,85000,S00152,9/26/2024,1,85000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P014,Air Fryer,Home,45000,S00153,1/3/2024,1,45000
+C0063,Customer 063,Sfax,Tunisia,Student,P036,Pen Set,Accessories,1800,S00154,1/26/2025,1,1800
+C0076,Customer 076,Constantine,Algeria,Individual,P016,Blender,Home,85000,S00155,4/29/2026,1,85000
+C0112,Customer 112,Annaba,Algeria,Corporate,P025,Backpack,Fashion,45000,S00156,8/20/2026,2,90000
+C0028,Customer 028,Lyon,France,Professional,P037,Desk Mat,Accessories,22000,S00157,5/13/2026,3,66000
+C0034,Customer 034,Tunis,Tunisia,Individual,P027,Coat,Fashion,2500,S00158,5/3/2025,1,2500
+C0010,Customer 010,Sfax,Tunisia,Individual,P036,Pen Set,Accessories,1800,S00159,7/23/2024,1,1800
+C0026,Customer 026,Batna,Algeria,Individual,P022,Sweater,Fashion,750,S00160,7/1/2024,2,1500
+C0038,Customer 038,Constantine,Algeria,Individual,P032,Power Bank,Accessories,85000,S00161,2/14/2025,1,85000
+C0095,Customer 095,Paris,France,Individual,P010,Mouse,Electronics,5400,S00162,3/8/2026,1,5400
+C0150,Customer 150,Setif,Algeria,Student,P029,Handbag,Fashion,1200,S00163,6/4/2026,2,2400
+C0051,Customer 051,Oran,Algeria,Individual,P001,Smartphone,Electronics,2500,S00164,8/4/2026,3,7500
+C0073,Customer 073,Algiers,Algeria,Individual,P032,Power Bank,Accessories,85000,S00165,9/9/2026,1,85000
+C0121,Customer 121,Oran,Algeria,Individual,P020,Storage Box,Home,45000,S00166,6/19/2024,1,45000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P014,Air Fryer,Home,45000,S00167,1/3/2025,2,90000
+C0086,Customer 086,Tunis,Tunisia,Student,P031,USB Cable,Accessories,8900,S00168,5/24/2026,1,8900
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P033,Phone Case,Accessories,5400,S00169,4/15/2024,1,5400
+C0017,Customer 017,Tunis,Tunisia,Professional,P031,USB Cable,Accessories,8900,S00170,9/20/2026,1,8900
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P038,Water Bottle,Accessories,22000,S00171,9/8/2026,1,22000
+C0036,Customer 036,Setif,Algeria,Professional,P020,Storage Box,Home,45000,S00172,5/21/2024,5,225000
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P011,Coffee Maker,Home,45000,S00173,4/23/2024,1,45000
+C0050,Customer 050,Setif,Algeria,Professional,P010,Mouse,Electronics,5400,S00174,8/22/2024,3,16200
+C0139,Customer 139,Annaba,Algeria,Individual,P020,Storage Box,Home,45000,S00175,9/17/2026,1,45000
+C0150,Customer 150,Setif,Algeria,Student,P036,Pen Set,Accessories,1800,S00176,12/7/2025,1,1800
+C0147,Customer 147,Lyon,France,Individual,P039,Travel Mug,Accessories,3900,S00177,3/27/2025,2,7800
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P033,Phone Case,Accessories,5400,S00178,9/12/2026,3,16200
+C0109,Customer 109,Annaba,Algeria,Individual,P023,Jeans,Fashion,85000,S00179,10/4/2024,1,85000
+C0106,Customer 106,Paris,France,Student,P017,Fan,Home,12500,S00180,7/3/2025,1,12500
+C0108,Customer 108,Constantine,Algeria,Individual,P037,Desk Mat,Accessories,22000,S00181,7/4/2024,3,66000
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P024,Sneakers,Fashion,750,S00182,9/30/2026,1,750
+C0106,Customer 106,Paris,France,Student,P037,Desk Mat,Accessories,22000,S00183,7/21/2025,1,22000
+C0014,Customer 014,Setif,Algeria,Unknown,P028,Shirt,Fashion,85000,S00184,1/30/2025,1,85000
+C0075,Customer 075,Unknown,Algeria,Student,P014,Air Fryer,Home,45000,S00185,6/3/2025,1,45000
+C0010,Customer 010,Sfax,Tunisia,Individual,P008,Monitor,Electronics,1800,S00186,4/14/2024,1,1800
+C0013,Customer 013,Batna,Algeria,Professional,P007,Webcam,Electronics,8900,S00187,12/18/2024,1,8900
+C0073,Customer 073,Algiers,Algeria,Individual,P027,Coat,Fashion,2500,S00188,11/17/2024,1,2500
+C0105,Customer 105,Algiers,Algeria,Individual,P016,Blender,Home,85000,S00189,4/17/2025,1,85000
+C0067,Customer 067,Tunis,Tunisia,Individual,P030,Sportswear,Fashion,750,S00190,5/14/2025,1,750
+C0038,Customer 038,Constantine,Algeria,Individual,P034,Charger,Accessories,12500,S00191,2/8/2026,3,37500
+C0127,Customer 127,Oran,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00192,6/12/2025,1,22000
+C0079,Customer 079,Tunis,Tunisia,Student,P006,Bluetooth Speaker,Electronics,22000,S00193,8/22/2024,1,22000
+C0076,Customer 076,Constantine,Algeria,Individual,P004,Smartwatch,Electronics,45000,S00194,8/28/2026,3,135000
+C0076,Customer 076,Constantine,Algeria,Individual,P015,Electric Kettle,Home,1800,S00195,4/9/2025,2,3600
+C0095,Customer 095,Paris,France,Individual,P027,Coat,Fashion,2500,S00196,4/17/2026,1,2500
+C0022,Customer 022,Tizi Ouzou,Algeria,Student,P038,Water Bottle,Accessories,22000,S00197,7/12/2024,1,22000
+C0120,Customer 120,Unknown,Algeria,Professional,P038,Water Bottle,Accessories,22000,S00198,10/28/2024,1,22000
+C0059,Customer 059,Annaba,Algeria,Individual,P011,Coffee Maker,Home,45000,S00199,9/6/2025,1,45000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00200,3/11/2024,1,12500
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P033,Phone Case,Accessories,5400,S00201,8/14/2025,3,16200
+C0044,Customer 044,Batna,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00202,3/2/2025,1,22000
+C0129,Customer 129,Constantine,Algeria,Individual,P033,Phone Case,Accessories,5400,S00203,2/16/2024,1,5400
+C0006,Customer 006,Annaba,Algeria,Corporate,P008,Monitor,Electronics,1800,S00204,7/6/2026,1,1800
+C0050,Customer 050,Setif,Algeria,Professional,P029,Handbag,Fashion,1200,S00205,9/5/2025,1,1200
+C0148,Customer 148,Oran,Algeria,Individual,P009,Keyboard,Electronics,85000,S00206,5/10/2024,3,255000
+C0086,Customer 086,Tunis,Tunisia,Student,P037,Desk Mat,Accessories,22000,S00207,10/16/2026,2,44000
+C0071,Customer 071,Oran,Algeria,Corporate,P008,Monitor,Electronics,1800,S00208,9/26/2026,1,1800
+C0023,Customer 023,Setif,Algeria,Professional,P007,Webcam,Electronics,8900,S00209,9/6/2025,1,8900
+C0132,Customer 132,Lyon,France,Student,P017,Fan,Home,12500,S00210,4/5/2025,2,25000
+C0130,Customer 130,Paris,France,Professional,P007,Webcam,Electronics,8900,S00211,2/24/2024,1,8900
+C0075,Customer 075,Unknown,Algeria,Student,P002,Laptop,Electronics,1200,S00212,1/19/2024,2,2400
+C0025,Customer 025,Oran,Algeria,Individual,P035,Notebook,Accessories,1200,S00213,12/19/2024,1,1200
+C0125,Customer 125,Sfax,Tunisia,Corporate,P028,Shirt,Fashion,85000,S00214,6/15/2025,1,85000
+C0077,Customer 077,Batna,Algeria,Professional,P003,Headphones,Electronics,22000,S00215,4/2/2026,1,22000
+C0040,Customer 040,Tunis,Tunisia,Individual,P005,Tablet,Electronics,22000,S00216,8/6/2024,3,66000
+C0044,Customer 044,Batna,Algeria,Individual,P025,Backpack,Fashion,45000,S00217,2/28/2024,2,90000
+C0018,Customer 018,Sfax,Tunisia,Student,P035,Notebook,Accessories,1200,S00218,6/25/2026,1,1200
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P020,Storage Box,Home,45000,S00219,5/2/2025,2,90000
+C0014,Customer 014,Setif,Algeria,Unknown,P022,Sweater,Fashion,750,S00220,3/17/2024,1,750
+C0049,Customer 049,Oran,Algeria,Individual,P024,Sneakers,Fashion,750,S00221,5/8/2025,2,1500
+C0024,Customer 024,Paris,France,Professional,P006,Bluetooth Speaker,Electronics,22000,S00222,1/4/2026,1,22000
+C0146,Customer 146,Batna,Algeria,Student,P020,Storage Box,Home,45000,S00223,10/14/2024,2,90000
+C0114,Customer 114,Batna,Algeria,Professional,P008,Monitor,Electronics,1800,S00224,2/18/2024,1,1800
+C0004,Customer 004,Sfax,Tunisia,Individual,P018,Toaster,Home,45000,S00225,1/31/2026,1,45000
+C0057,Customer 057,Biskra,Algeria,Student,P028,Shirt,Fashion,85000,S00226,9/8/2024,2,170000
+C0133,Customer 133,Constantine,Algeria,Professional,P018,Toaster,Home,45000,S00227,8/14/2024,1,45000
+C0036,Customer 036,Setif,Algeria,Professional,P004,Smartwatch,Electronics,45000,S00228,3/17/2024,2,90000
+C0028,Customer 028,Lyon,France,Professional,P003,Headphones,Electronics,22000,S00229,12/9/2025,1,22000
+C0063,Customer 063,Sfax,Tunisia,Student,P025,Backpack,Fashion,45000,S00230,6/8/2025,1,45000
+C0076,Customer 076,Constantine,Algeria,Individual,P007,Webcam,Electronics,8900,S00231,1/7/2024,1,8900
+C0022,Customer 022,Tizi Ouzou,Algeria,Student,P005,Tablet,Electronics,22000,S00232,1/28/2024,3,66000
+C0013,Customer 013,Batna,Algeria,Professional,P005,Tablet,Electronics,22000,S00233,2/10/2025,1,22000
+C0009,Customer 009,Unknown,Algeria,Individual,P015,Electric Kettle,Home,1800,S00234,12/21/2024,1,1800
+C0017,Customer 017,Tunis,Tunisia,Professional,P009,Keyboard,Electronics,85000,S00235,10/30/2025,1,85000
+C0052,Customer 052,Algiers,Algeria,Professional,P010,Mouse,Electronics,5400,S00236,2/12/2024,1,5400
+C0130,Customer 130,Paris,France,Professional,P019,Iron,Home,12500,S00237,5/5/2024,1,12500
+C0146,Customer 146,Batna,Algeria,Student,P033,Phone Case,Accessories,5400,S00238,5/20/2026,1,5400
+C0045,Customer 045,Sfax,Tunisia,Individual,P011,Coffee Maker,Home,45000,S00239,8/10/2025,1,45000
+C0129,Customer 129,Constantine,Algeria,Individual,P018,Toaster,Home,45000,S00240,9/23/2026,1,45000
+C0053,Customer 053,Oran,Algeria,Professional,P022,Sweater,Fashion,750,S00241,5/12/2026,1,750
+C0131,Customer 131,Annaba,Algeria,Individual,P023,Jeans,Fashion,85000,S00242,6/19/2024,2,170000
+C0024,Customer 024,Paris,France,Professional,P021,Jacket,Fashion,8900,S00243,1/21/2026,1,8900
+C0097,Customer 097,Biskra,Algeria,Individual,P026,Scarf,Fashion,1800,S00244,9/18/2026,2,3600
+C0029,Customer 029,Algiers,Algeria,Individual,P020,Storage Box,Home,45000,S00245,2/17/2026,1,45000
+C0131,Customer 131,Annaba,Algeria,Individual,P026,Scarf,Fashion,1800,S00246,8/28/2025,1,1800
+C0028,Customer 028,Lyon,France,Professional,P035,Notebook,Accessories,1200,S00247,5/17/2025,4,4800
+C0031,Customer 031,Lyon,France,Student,P040,Laptop Stand,Accessories,12500,S00248,12/18/2024,1,12500
+C0068,Customer 068,Algiers,Algeria,Unknown,P037,Desk Mat,Accessories,22000,S00249,3/22/2024,1,22000
+C0143,Customer 143,Lyon,France,Individual,P010,Mouse,Electronics,5400,S00250,7/24/2025,1,5400
+C0143,Customer 143,Lyon,France,Individual,P008,Monitor,Electronics,1800,S00251,7/8/2026,1,1800
+C0095,Customer 095,Paris,France,Individual,P027,Coat,Fashion,2500,S00252,1/1/2026,1,2500
+C0032,Customer 032,Algiers,Algeria,Student,P013,Desk Lamp,Home,750,S00253,3/13/2025,1,750
+C0049,Customer 049,Oran,Algeria,Individual,P020,Storage Box,Home,45000,S00254,5/20/2024,1,45000
+C0108,Customer 108,Constantine,Algeria,Individual,P002,Laptop,Electronics,1200,S00255,7/22/2026,1,1200
+C0002,Customer 002,Annaba,Algeria,Student,P038,Water Bottle,Accessories,22000,S00256,11/23/2025,1,22000
+C0123,Customer 123,Setif,Algeria,Corporate,P031,USB Cable,Accessories,8900,S00257,8/28/2026,1,8900
+C0039,Customer 039,Algiers,Algeria,Individual,P027,Coat,Fashion,2500,S00258,2/4/2026,1,2500
+C0063,Customer 063,Sfax,Tunisia,Student,P005,Tablet,Electronics,22000,S00259,9/12/2024,1,22000
+C0143,Customer 143,Lyon,France,Individual,P013,Desk Lamp,Home,750,S00260,1/10/2024,3,2250
+C0107,Customer 107,Constantine,Algeria,Professional,P035,Notebook,Accessories,1200,S00261,10/15/2024,1,1200
+C0039,Customer 039,Algiers,Algeria,Individual,P001,Smartphone,Electronics,2500,S00262,10/19/2024,1,2500
+C0030,Customer 030,Unknown,Algeria,Professional,P019,Iron,Home,12500,S00263,3/4/2025,4,50000
+C0008,Customer 008,Lyon,France,Individual,P019,Iron,Home,12500,S00264,1/7/2025,3,37500
+C0033,Customer 033,Paris,France,Individual,P028,Shirt,Fashion,85000,S00265,10/24/2025,2,170000
+C0060,Customer 060,Constantine,Algeria,Individual,P015,Electric Kettle,Home,1800,S00266,5/11/2025,1,1800
+C0039,Customer 039,Algiers,Algeria,Individual,P030,Sportswear,Fashion,750,S00267,1/1/2025,3,2250
+C0130,Customer 130,Paris,France,Professional,P027,Coat,Fashion,2500,S00268,7/21/2025,1,2500
+C0071,Customer 071,Oran,Algeria,Corporate,P032,Power Bank,Accessories,85000,S00269,7/3/2026,2,170000
+C0060,Customer 060,Constantine,Algeria,Individual,P008,Monitor,Electronics,1800,S00270,3/12/2025,1,1800
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P010,Mouse,Electronics,5400,S00271,3/4/2026,1,5400
+C0146,Customer 146,Batna,Algeria,Student,P027,Coat,Fashion,2500,S00272,6/12/2024,1,2500
+C0148,Customer 148,Oran,Algeria,Individual,P016,Blender,Home,85000,S00273,1/22/2025,4,340000
+C0150,Customer 150,Setif,Algeria,Student,P013,Desk Lamp,Home,750,S00274,12/13/2024,2,1500
+C0070,Customer 070,Tunis,Tunisia,Student,P002,Laptop,Electronics,1200,S00275,3/1/2026,1,1200
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional,P027,Coat,Fashion,2500,S00276,6/19/2024,2,5000
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P038,Water Bottle,Accessories,22000,S00277,1/8/2026,1,22000
+C0049,Customer 049,Oran,Algeria,Individual,P025,Backpack,Fashion,45000,S00278,8/9/2024,2,90000
+C0111,Customer 111,Tunis,Tunisia,Individual,P011,Coffee Maker,Home,45000,S00279,3/4/2026,2,90000
+C0075,Customer 075,Unknown,Algeria,Student,P002,Laptop,Electronics,1200,S00280,4/3/2026,1,1200
+C0079,Customer 079,Tunis,Tunisia,Student,P032,Power Bank,Accessories,85000,S00281,5/13/2025,1,85000
+C0014,Customer 014,Setif,Algeria,Unknown,P007,Webcam,Electronics,8900,S00282,1/2/2024,2,17800
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P016,Blender,Home,85000,S00283,5/21/2024,1,85000
+C0035,Customer 035,Setif,Algeria,Professional,P021,Jacket,Fashion,8900,S00284,3/18/2026,1,8900
+C0093,Customer 093,Paris,France,Individual,P021,Jacket,Fashion,8900,S00285,3/14/2025,1,8900
+C0035,Customer 035,Setif,Algeria,Professional,P004,Smartwatch,Electronics,45000,S00286,12/11/2025,2,90000
+C0072,Customer 072,Batna,Algeria,Individual,P023,Jeans,Fashion,85000,S00287,6/22/2026,1,85000
+C0004,Customer 004,Sfax,Tunisia,Individual,P026,Scarf,Fashion,1800,S00288,3/8/2025,3,5400
+C0083,Customer 083,Batna,Algeria,Student,P030,Sportswear,Fashion,750,S00289,7/15/2024,1,750
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P023,Jeans,Fashion,85000,S00290,5/9/2026,1,85000
+C0072,Customer 072,Batna,Algeria,Individual,P020,Storage Box,Home,45000,S00291,3/10/2025,2,90000
+C0129,Customer 129,Constantine,Algeria,Individual,P025,Backpack,Fashion,45000,S00292,3/29/2026,1,45000
+C0095,Customer 095,Paris,France,Individual,P035,Notebook,Accessories,1200,S00293,3/4/2026,1,1200
+C0085,Customer 085,Setif,Algeria,Professional,P001,Smartphone,Electronics,2500,S00294,3/23/2024,1,2500
+C0072,Customer 072,Batna,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00295,9/29/2025,1,22000
+C0104,Customer 104,Annaba,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S00296,4/20/2026,2,2400
+C0070,Customer 070,Tunis,Tunisia,Student,P011,Coffee Maker,Home,45000,S00297,5/29/2025,1,45000
+C0066,Customer 066,Constantine,Algeria,Corporate,P029,Handbag,Fashion,1200,S00298,10/30/2025,2,2400
+C0048,Customer 048,Setif,Algeria,Professional,P016,Blender,Home,85000,S00299,8/27/2025,3,255000
+C0114,Customer 114,Batna,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00300,4/15/2025,1,3900
+C0058,Customer 058,Lyon,France,Professional,P030,Sportswear,Fashion,750,S00301,2/21/2025,2,1500
+C0032,Customer 032,Algiers,Algeria,Student,P033,Phone Case,Accessories,5400,S00302,12/27/2025,1,5400
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P027,Coat,Fashion,2500,S00303,11/20/2024,1,2500
+C0093,Customer 093,Paris,France,Individual,P038,Water Bottle,Accessories,22000,S00304,3/27/2024,1,22000
+C0066,Customer 066,Constantine,Algeria,Corporate,P004,Smartwatch,Electronics,45000,S00305,3/11/2026,2,90000
+C0034,Customer 034,Tunis,Tunisia,Individual,P020,Storage Box,Home,45000,S00306,9/6/2026,1,45000
+C0002,Customer 002,Annaba,Algeria,Student,P009,Keyboard,Electronics,85000,S00307,2/8/2024,1,85000
+C0136,Customer 136,Paris,France,Individual,P035,Notebook,Accessories,1200,S00308,6/4/2024,2,2400
+C0041,Customer 041,Setif,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00309,2/28/2024,1,22000
+C0126,Customer 126,Setif,Algeria,Professional,P008,Monitor,Electronics,1800,S00310,8/28/2025,1,1800
+C0131,Customer 131,Annaba,Algeria,Individual,P005,Tablet,Electronics,22000,S00311,2/6/2026,3,66000
+C0143,Customer 143,Lyon,France,Individual,P002,Laptop,Electronics,1200,S00312,1/20/2026,1,1200
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P031,USB Cable,Accessories,8900,S00313,3/26/2025,1,8900
+C0075,Customer 075,Unknown,Algeria,Student,P023,Jeans,Fashion,85000,S00314,11/15/2024,1,85000
+C0134,Customer 134,Oran,Algeria,Individual,P007,Webcam,Electronics,8900,S00315,12/17/2025,3,26700
+C0113,Customer 113,Biskra,Algeria,Individual,P022,Sweater,Fashion,750,S00316,4/17/2026,1,750
+C0029,Customer 029,Algiers,Algeria,Individual,P025,Backpack,Fashion,45000,S00317,5/13/2025,2,90000
+C0008,Customer 008,Lyon,France,Individual,P007,Webcam,Electronics,8900,S00318,5/3/2025,3,26700
+C0018,Customer 018,Sfax,Tunisia,Student,P030,Sportswear,Fashion,750,S00319,6/26/2024,1,750
+C0059,Customer 059,Annaba,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00320,5/4/2026,1,22000
+C0077,Customer 077,Batna,Algeria,Professional,P010,Mouse,Electronics,5400,S00321,10/23/2026,1,5400
+C0049,Customer 049,Oran,Algeria,Individual,P015,Electric Kettle,Home,1800,S00322,9/30/2025,1,1800
+C0033,Customer 033,Paris,France,Individual,P034,Charger,Accessories,12500,S00323,4/11/2026,1,12500
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P016,Blender,Home,85000,S00324,2/10/2025,1,85000
+C0056,Customer 056,Batna,Algeria,Corporate,P033,Phone Case,Accessories,5400,S00325,5/4/2024,1,5400
+C0050,Customer 050,Setif,Algeria,Professional,P030,Sportswear,Fashion,750,S00326,1/8/2026,1,750
+C0086,Customer 086,Tunis,Tunisia,Student,P011,Coffee Maker,Home,45000,S00327,8/18/2026,1,45000
+C0055,Customer 055,Paris,France,Professional,P017,Fan,Home,12500,S00328,10/24/2024,4,50000
+C0019,Customer 019,Biskra,Algeria,Individual,P014,Air Fryer,Home,45000,S00329,2/11/2026,1,45000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P031,USB Cable,Accessories,8900,S00330,8/20/2026,1,8900
+C0109,Customer 109,Annaba,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00331,5/30/2025,4,88000
+C0012,Customer 012,Constantine,Algeria,Individual,P031,USB Cable,Accessories,8900,S00332,2/4/2024,1,8900
+C0049,Customer 049,Oran,Algeria,Individual,P020,Storage Box,Home,45000,S00333,1/21/2026,1,45000
+C0021,Customer 021,Batna,Algeria,Professional,P020,Storage Box,Home,45000,S00334,7/15/2024,3,135000
+C0073,Customer 073,Algiers,Algeria,Individual,P014,Air Fryer,Home,45000,S00335,7/17/2024,1,45000
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00336,3/3/2024,2,25000
+C0116,Customer 116,Algiers,Algeria,Professional,P032,Power Bank,Accessories,85000,S00337,9/12/2026,2,170000
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P038,Water Bottle,Accessories,22000,S00338,6/5/2025,2,44000
+C0031,Customer 031,Lyon,France,Student,P014,Air Fryer,Home,45000,S00339,3/28/2024,2,90000
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P026,Scarf,Fashion,1800,S00340,7/17/2024,2,3600
+C0099,Customer 099,Constantine,Algeria,Individual,P023,Jeans,Fashion,85000,S00341,2/18/2026,1,85000
+C0117,Customer 117,Oran,Algeria,Professional,P008,Monitor,Electronics,1800,S00342,11/13/2025,3,5400
+C0117,Customer 117,Oran,Algeria,Professional,P021,Jacket,Fashion,8900,S00343,4/14/2025,1,8900
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P020,Storage Box,Home,45000,S00344,9/16/2024,3,135000
+C0047,Customer 047,Algiers,Algeria,Student,P028,Shirt,Fashion,85000,S00345,8/27/2025,1,85000
+C0145,Customer 145,Oran,Algeria,Professional,P022,Sweater,Fashion,750,S00346,7/5/2025,1,750
+C0142,Customer 142,Annaba,Algeria,Professional,P013,Desk Lamp,Home,750,S00347,11/23/2025,1,750
+C0062,Customer 062,Oran,Algeria,Individual,P008,Monitor,Electronics,1800,S00348,7/18/2024,1,1800
+C0014,Customer 014,Setif,Algeria,Unknown,P010,Mouse,Electronics,5400,S00349,12/11/2025,2,10800
+C0074,Customer 074,Oran,Algeria,Student,P038,Water Bottle,Accessories,22000,S00350,4/14/2025,1,22000
+C0002,Customer 002,Annaba,Algeria,Student,P009,Keyboard,Electronics,85000,S00351,5/3/2026,1,85000
+C0044,Customer 044,Batna,Algeria,Individual,P001,Smartphone,Electronics,2500,S00352,5/18/2024,1,2500
+C0054,Customer 054,Batna,Algeria,Professional,P020,Storage Box,Home,45000,S00353,7/4/2024,1,45000
+C0116,Customer 116,Algiers,Algeria,Professional,P013,Desk Lamp,Home,750,S00354,9/13/2026,1,750
+C0024,Customer 024,Paris,France,Professional,P020,Storage Box,Home,45000,S00355,9/17/2024,1,45000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00356,1/18/2024,1,22000
+C0088,Customer 088,Annaba,Algeria,Student,P010,Mouse,Electronics,5400,S00357,7/12/2025,1,5400
+C0106,Customer 106,Paris,France,Student,P036,Pen Set,Accessories,1800,S00358,2/16/2024,2,3600
+C0061,Customer 061,Sfax,Tunisia,Professional,P032,Power Bank,Accessories,85000,S00359,12/27/2025,1,85000
+C0106,Customer 106,Paris,France,Student,P002,Laptop,Electronics,1200,S00360,1/25/2024,1,1200
+C0011,Customer 011,Sfax,Tunisia,Corporate,P040,Laptop Stand,Accessories,12500,S00361,4/28/2026,1,12500
+C0067,Customer 067,Tunis,Tunisia,Individual,P031,USB Cable,Accessories,8900,S00362,2/22/2024,1,8900
+C0114,Customer 114,Batna,Algeria,Professional,P030,Sportswear,Fashion,750,S00363,9/14/2024,2,1500
+C0058,Customer 058,Lyon,France,Professional,P030,Sportswear,Fashion,750,S00364,4/6/2024,2,1500
+C0044,Customer 044,Batna,Algeria,Individual,P037,Desk Mat,Accessories,22000,S00365,7/24/2024,1,22000
+C0057,Customer 057,Biskra,Algeria,Student,P034,Charger,Accessories,12500,S00366,2/15/2026,1,12500
+C0142,Customer 142,Annaba,Algeria,Professional,P034,Charger,Accessories,12500,S00367,1/19/2024,1,12500
+C0067,Customer 067,Tunis,Tunisia,Individual,P031,USB Cable,Accessories,8900,S00368,2/3/2026,1,8900
+C0008,Customer 008,Lyon,France,Individual,P015,Electric Kettle,Home,1800,S00369,2/12/2026,1,1800
+C0103,Customer 103,Algiers,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00370,10/5/2026,3,37500
+C0125,Customer 125,Sfax,Tunisia,Corporate,P011,Coffee Maker,Home,45000,S00371,1/13/2026,2,90000
+C0007,Customer 007,Tunis,Tunisia,Student,P007,Webcam,Electronics,8900,S00372,3/15/2025,1,8900
+C0041,Customer 041,Setif,Algeria,Individual,P022,Sweater,Fashion,750,S00373,2/25/2024,2,1500
+C0047,Customer 047,Algiers,Algeria,Student,P033,Phone Case,Accessories,5400,S00374,8/5/2025,2,10800
+C0046,Customer 046,Sfax,Tunisia,Professional,P024,Sneakers,Fashion,750,S00375,2/9/2024,2,1500
+C0104,Customer 104,Annaba,Algeria,Professional,P035,Notebook,Accessories,1200,S00376,3/4/2024,1,1200
+C0116,Customer 116,Algiers,Algeria,Professional,P035,Notebook,Accessories,1200,S00377,10/26/2025,2,2400
+C0035,Customer 035,Setif,Algeria,Professional,P009,Keyboard,Electronics,85000,S00378,12/13/2025,1,85000
+C0009,Customer 009,Unknown,Algeria,Individual,P037,Desk Mat,Accessories,22000,S00379,1/15/2026,2,44000
+C0007,Customer 007,Tunis,Tunisia,Student,P026,Scarf,Fashion,1800,S00380,2/10/2026,1,1800
+C0079,Customer 079,Tunis,Tunisia,Student,P030,Sportswear,Fashion,750,S00381,10/7/2025,5,3750
+C0030,Customer 030,Unknown,Algeria,Professional,P003,Headphones,Electronics,22000,S00382,7/22/2026,3,66000
+C0131,Customer 131,Annaba,Algeria,Individual,P007,Webcam,Electronics,8900,S00383,7/8/2026,1,8900
+C0132,Customer 132,Lyon,France,Student,P004,Smartwatch,Electronics,45000,S00384,7/20/2025,1,45000
+C0035,Customer 035,Setif,Algeria,Professional,P029,Handbag,Fashion,1200,S00385,9/19/2025,1,1200
+C0004,Customer 004,Sfax,Tunisia,Individual,P027,Coat,Fashion,2500,S00386,8/16/2026,1,2500
+C0071,Customer 071,Oran,Algeria,Corporate,P040,Laptop Stand,Accessories,12500,S00387,4/29/2024,4,50000
+C0062,Customer 062,Oran,Algeria,Individual,P011,Coffee Maker,Home,45000,S00388,5/21/2026,1,45000
+C0051,Customer 051,Oran,Algeria,Individual,P027,Coat,Fashion,2500,S00389,1/15/2024,2,5000
+C0136,Customer 136,Paris,France,Individual,P008,Monitor,Electronics,1800,S00390,6/6/2026,5,9000
+C0117,Customer 117,Oran,Algeria,Professional,P003,Headphones,Electronics,22000,S00391,12/24/2024,3,66000
+C0002,Customer 002,Annaba,Algeria,Student,P017,Fan,Home,12500,S00392,1/3/2026,1,12500
+C0017,Customer 017,Tunis,Tunisia,Professional,P013,Desk Lamp,Home,750,S00393,8/3/2026,1,750
+C0036,Customer 036,Setif,Algeria,Professional,P011,Coffee Maker,Home,45000,S00394,3/20/2025,1,45000
+C0093,Customer 093,Paris,France,Individual,P006,Bluetooth Speaker,Electronics,22000,S00395,2/18/2026,1,22000
+C0017,Customer 017,Tunis,Tunisia,Professional,P007,Webcam,Electronics,8900,S00396,8/31/2025,1,8900
+C0035,Customer 035,Setif,Algeria,Professional,P025,Backpack,Fashion,45000,S00397,5/1/2025,1,45000
+C0084,Customer 084,Biskra,Algeria,Individual,P033,Phone Case,Accessories,5400,S00398,2/5/2025,2,10800
+C0146,Customer 146,Batna,Algeria,Student,P035,Notebook,Accessories,1200,S00399,11/18/2024,1,1200
+C0074,Customer 074,Oran,Algeria,Student,P024,Sneakers,Fashion,750,S00400,5/25/2024,1,750
+C0088,Customer 088,Annaba,Algeria,Student,P021,Jacket,Fashion,8900,S00401,6/1/2024,1,8900
+C0014,Customer 014,Setif,Algeria,Unknown,P032,Power Bank,Accessories,85000,S00402,5/12/2024,1,85000
+C0015,Customer 015,Batna,Algeria,Professional,P031,USB Cable,Accessories,8900,S00403,4/22/2026,1,8900
+C0029,Customer 029,Algiers,Algeria,Individual,P031,USB Cable,Accessories,8900,S00404,8/9/2024,4,35600
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P027,Coat,Fashion,2500,S00405,12/28/2025,1,2500
+C0055,Customer 055,Paris,France,Professional,P010,Mouse,Electronics,5400,S00406,4/1/2025,1,5400
+C0111,Customer 111,Tunis,Tunisia,Individual,P022,Sweater,Fashion,750,S00407,8/24/2026,3,2250
+C0123,Customer 123,Setif,Algeria,Corporate,P017,Fan,Home,12500,S00408,6/22/2024,2,25000
+C0126,Customer 126,Setif,Algeria,Professional,P014,Air Fryer,Home,45000,S00409,1/31/2026,1,45000
+C0064,Customer 064,Setif,Algeria,Individual,P003,Headphones,Electronics,22000,S00410,1/9/2025,1,22000
+C0136,Customer 136,Paris,France,Individual,P018,Toaster,Home,45000,S00411,7/18/2026,1,45000
+C0023,Customer 023,Setif,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S00412,11/23/2025,1,22000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P036,Pen Set,Accessories,1800,S00413,2/27/2025,1,1800
+C0067,Customer 067,Tunis,Tunisia,Individual,P005,Tablet,Electronics,22000,S00414,12/19/2024,1,22000
+C0087,Customer 087,Setif,Algeria,Individual,P027,Coat,Fashion,2500,S00415,4/8/2026,1,2500
+C0071,Customer 071,Oran,Algeria,Corporate,P038,Water Bottle,Accessories,22000,S00416,5/9/2024,1,22000
+C0146,Customer 146,Batna,Algeria,Student,P023,Jeans,Fashion,85000,S00417,12/30/2024,2,170000
+C0047,Customer 047,Algiers,Algeria,Student,P024,Sneakers,Fashion,750,S00418,8/21/2026,1,750
+C0026,Customer 026,Batna,Algeria,Individual,P029,Handbag,Fashion,1200,S00419,5/21/2026,3,3600
+C0048,Customer 048,Setif,Algeria,Professional,P027,Coat,Fashion,2500,S00420,5/7/2024,1,2500
+C0106,Customer 106,Paris,France,Student,P014,Air Fryer,Home,45000,S00421,3/19/2024,1,45000
+C0039,Customer 039,Algiers,Algeria,Individual,P013,Desk Lamp,Home,750,S00422,5/6/2024,2,1500
+C0097,Customer 097,Biskra,Algeria,Individual,P016,Blender,Home,85000,S00423,10/24/2026,2,170000
+C0132,Customer 132,Lyon,France,Student,P016,Blender,Home,85000,S00424,8/17/2025,1,85000
+C0148,Customer 148,Oran,Algeria,Individual,P003,Headphones,Electronics,22000,S00425,6/4/2024,5,110000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00426,1/2/2026,1,22000
+C0055,Customer 055,Paris,France,Professional,P023,Jeans,Fashion,85000,S00427,3/26/2024,1,85000
+C0056,Customer 056,Batna,Algeria,Corporate,P002,Laptop,Electronics,1200,S00428,1/24/2026,3,3600
+C0033,Customer 033,Paris,France,Individual,P030,Sportswear,Fashion,750,S00429,5/25/2026,4,3000
+C0066,Customer 066,Constantine,Algeria,Corporate,P016,Blender,Home,85000,S00430,8/19/2026,2,170000
+C0117,Customer 117,Oran,Algeria,Professional,P004,Smartwatch,Electronics,45000,S00431,9/24/2024,1,45000
+C0044,Customer 044,Batna,Algeria,Individual,P036,Pen Set,Accessories,1800,S00432,12/20/2024,2,3600
+C0093,Customer 093,Paris,France,Individual,P015,Electric Kettle,Home,1800,S00433,3/2/2024,1,1800
+C0005,Customer 005,Algiers,Algeria,Professional,P004,Smartwatch,Electronics,45000,S00434,5/10/2025,1,45000
+C0026,Customer 026,Batna,Algeria,Individual,P017,Fan,Home,12500,S00435,11/13/2024,1,12500
+C0011,Customer 011,Sfax,Tunisia,Corporate,P020,Storage Box,Home,45000,S00436,5/7/2024,1,45000
+C0009,Customer 009,Unknown,Algeria,Individual,P039,Travel Mug,Accessories,3900,S00437,7/1/2024,2,7800
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P030,Sportswear,Fashion,750,S00438,3/12/2024,1,750
+C0029,Customer 029,Algiers,Algeria,Individual,P002,Laptop,Electronics,1200,S00439,4/13/2026,1,1200
+C0048,Customer 048,Setif,Algeria,Professional,P024,Sneakers,Fashion,750,S00440,3/9/2026,1,750
+C0073,Customer 073,Algiers,Algeria,Individual,P009,Keyboard,Electronics,85000,S00441,4/27/2024,1,85000
+C0114,Customer 114,Batna,Algeria,Professional,P021,Jacket,Fashion,8900,S00442,10/26/2024,4,35600
+C0063,Customer 063,Sfax,Tunisia,Student,P026,Scarf,Fashion,1800,S00443,3/1/2026,1,1800
+C0037,Customer 037,Biskra,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00444,8/29/2026,1,12500
+C0007,Customer 007,Tunis,Tunisia,Student,P031,USB Cable,Accessories,8900,S00445,11/16/2024,1,8900
+C0070,Customer 070,Tunis,Tunisia,Student,P039,Travel Mug,Accessories,3900,S00446,3/19/2024,1,3900
+C0139,Customer 139,Annaba,Algeria,Individual,P019,Iron,Home,12500,S00447,2/8/2026,1,12500
+C0014,Customer 014,Setif,Algeria,Unknown,P016,Blender,Home,85000,S00448,9/3/2024,1,85000
+C0041,Customer 041,Setif,Algeria,Individual,P007,Webcam,Electronics,8900,S00449,4/11/2026,4,35600
+C0002,Customer 002,Annaba,Algeria,Student,P038,Water Bottle,Accessories,22000,S00450,9/29/2024,4,88000
+C0002,Customer 002,Annaba,Algeria,Student,P020,Storage Box,Home,45000,S00451,1/5/2026,1,45000
+C0026,Customer 026,Batna,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S00452,1/11/2026,1,1200
+C0007,Customer 007,Tunis,Tunisia,Student,P015,Electric Kettle,Home,1800,S00453,7/11/2025,1,1800
+C0118,Customer 118,Sfax,Tunisia,Individual,P019,Iron,Home,12500,S00454,2/9/2024,4,50000
+C0087,Customer 087,Setif,Algeria,Individual,P005,Tablet,Electronics,22000,S00455,12/11/2025,1,22000
+C0017,Customer 017,Tunis,Tunisia,Professional,P007,Webcam,Electronics,8900,S00456,6/11/2024,1,8900
+C0068,Customer 068,Algiers,Algeria,Unknown,P025,Backpack,Fashion,45000,S00457,7/2/2026,1,45000
+C0063,Customer 063,Sfax,Tunisia,Student,P019,Iron,Home,12500,S00458,12/2/2025,1,12500
+C0128,Customer 128,Biskra,Algeria,Individual,P015,Electric Kettle,Home,1800,S00459,9/22/2026,3,5400
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P010,Mouse,Electronics,5400,S00460,10/12/2024,1,5400
+C0118,Customer 118,Sfax,Tunisia,Individual,P034,Charger,Accessories,12500,S00461,3/19/2025,2,25000
+C0148,Customer 148,Oran,Algeria,Individual,P025,Backpack,Fashion,45000,S00462,6/8/2025,3,135000
+C0025,Customer 025,Oran,Algeria,Individual,P023,Jeans,Fashion,85000,S00463,10/1/2025,1,85000
+C0031,Customer 031,Lyon,France,Student,P019,Iron,Home,12500,S00464,7/8/2025,1,12500
+C0039,Customer 039,Algiers,Algeria,Individual,P032,Power Bank,Accessories,85000,S00465,1/2/2024,1,85000
+C0142,Customer 142,Annaba,Algeria,Professional,P018,Toaster,Home,45000,S00466,4/24/2025,1,45000
+C0065,Customer 065,Annaba,Algeria,Professional,P029,Handbag,Fashion,1200,S00467,10/30/2024,1,1200
+C0025,Customer 025,Oran,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00468,6/4/2024,1,22000
+C0121,Customer 121,Oran,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00469,7/31/2025,1,22000
+C0005,Customer 005,Algiers,Algeria,Professional,P003,Headphones,Electronics,22000,S00470,10/19/2025,2,44000
+C0085,Customer 085,Setif,Algeria,Professional,P037,Desk Mat,Accessories,22000,S00471,7/19/2026,1,22000
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P019,Iron,Home,12500,S00472,5/4/2024,4,50000
+C0087,Customer 087,Setif,Algeria,Individual,P003,Headphones,Electronics,22000,S00473,6/19/2025,1,22000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P008,Monitor,Electronics,1800,S00474,7/9/2024,1,1800
+C0099,Customer 099,Constantine,Algeria,Individual,P010,Mouse,Electronics,5400,S00475,8/1/2026,2,10800
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P026,Scarf,Fashion,1800,S00476,5/2/2026,4,7200
+C0119,Customer 119,Constantine,Algeria,Individual,P031,USB Cable,Accessories,8900,S00477,3/26/2026,1,8900
+C0142,Customer 142,Annaba,Algeria,Professional,P019,Iron,Home,12500,S00478,8/8/2025,1,12500
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S00479,10/22/2025,1,1200
+C0138,Customer 138,Biskra,Algeria,Individual,P002,Laptop,Electronics,1200,S00480,2/9/2024,3,3600
+C0001,Customer 001,Biskra,Algeria,Individual,P002,Laptop,Electronics,1200,S00481,4/26/2025,1,1200
+C0043,Customer 043,Paris,France,Individual,P036,Pen Set,Accessories,1800,S00482,10/31/2025,2,3600
+C0097,Customer 097,Biskra,Algeria,Individual,P034,Charger,Accessories,12500,S00483,2/15/2026,4,50000
+C0006,Customer 006,Annaba,Algeria,Corporate,P026,Scarf,Fashion,1800,S00484,5/25/2025,1,1800
+C0039,Customer 039,Algiers,Algeria,Individual,P005,Tablet,Electronics,22000,S00485,4/21/2026,3,66000
+C0130,Customer 130,Paris,France,Professional,P040,Laptop Stand,Accessories,12500,S00486,8/1/2025,1,12500
+C0148,Customer 148,Oran,Algeria,Individual,P013,Desk Lamp,Home,750,S00487,2/21/2025,3,2250
+C0101,Customer 101,Sfax,Tunisia,Student,P017,Fan,Home,12500,S00488,2/4/2025,2,25000
+C0048,Customer 048,Setif,Algeria,Professional,P035,Notebook,Accessories,1200,S00489,3/5/2026,1,1200
+C0068,Customer 068,Algiers,Algeria,Unknown,P039,Travel Mug,Accessories,3900,S00490,5/20/2026,4,15600
+C0029,Customer 029,Algiers,Algeria,Individual,P024,Sneakers,Fashion,750,S00491,3/30/2024,3,2250
+C0014,Customer 014,Setif,Algeria,Unknown,P001,Smartphone,Electronics,2500,S00492,1/16/2024,1,2500
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P026,Scarf,Fashion,1800,S00493,12/9/2024,1,1800
+C0139,Customer 139,Annaba,Algeria,Individual,P015,Electric Kettle,Home,1800,S00494,10/6/2026,3,5400
+C0059,Customer 059,Annaba,Algeria,Individual,P005,Tablet,Electronics,22000,S00495,1/21/2024,1,22000
+C0029,Customer 029,Algiers,Algeria,Individual,P024,Sneakers,Fashion,750,S00496,4/25/2024,1,750
+C0101,Customer 101,Sfax,Tunisia,Student,P029,Handbag,Fashion,1200,S00497,11/25/2024,1,1200
+C0021,Customer 021,Batna,Algeria,Professional,P022,Sweater,Fashion,750,S00498,1/12/2025,1,750
+C0028,Customer 028,Lyon,France,Professional,P036,Pen Set,Accessories,1800,S00499,9/7/2026,1,1800
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P036,Pen Set,Accessories,1800,S00500,2/5/2026,1,1800
+C0022,Customer 022,Tizi Ouzou,Algeria,Student,P003,Headphones,Electronics,22000,S00501,7/19/2025,1,22000
+C0016,Customer 016,Lyon,France,Professional,P021,Jacket,Fashion,8900,S00502,2/9/2026,1,8900
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P022,Sweater,Fashion,750,S00503,4/29/2024,2,1500
+C0117,Customer 117,Oran,Algeria,Professional,P018,Toaster,Home,45000,S00504,2/9/2025,2,90000
+C0078,Customer 078,Paris,France,Individual,P039,Travel Mug,Accessories,3900,S00505,7/26/2024,1,3900
+C0123,Customer 123,Setif,Algeria,Corporate,P007,Webcam,Electronics,8900,S00506,6/19/2025,2,17800
+C0052,Customer 052,Algiers,Algeria,Professional,P030,Sportswear,Fashion,750,S00507,3/4/2025,2,1500
+C0117,Customer 117,Oran,Algeria,Professional,P027,Coat,Fashion,2500,S00508,8/30/2026,2,5000
+C0014,Customer 014,Setif,Algeria,Unknown,P007,Webcam,Electronics,8900,S00509,2/24/2026,2,17800
+C0142,Customer 142,Annaba,Algeria,Professional,P009,Keyboard,Electronics,85000,S00510,4/3/2024,1,85000
+C0084,Customer 084,Biskra,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00511,9/6/2024,1,22000
+C0127,Customer 127,Oran,Algeria,Individual,P029,Handbag,Fashion,1200,S00512,4/21/2026,1,1200
+C0111,Customer 111,Tunis,Tunisia,Individual,P010,Mouse,Electronics,5400,S00513,3/18/2025,2,10800
+C0072,Customer 072,Batna,Algeria,Individual,P037,Desk Mat,Accessories,22000,S00514,2/26/2025,1,22000
+C0017,Customer 017,Tunis,Tunisia,Professional,P032,Power Bank,Accessories,85000,S00515,9/23/2025,1,85000
+C0074,Customer 074,Oran,Algeria,Student,P015,Electric Kettle,Home,1800,S00516,7/8/2026,2,3600
+C0118,Customer 118,Sfax,Tunisia,Individual,P008,Monitor,Electronics,1800,S00517,10/30/2026,1,1800
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P015,Electric Kettle,Home,1800,S00518,8/8/2025,4,7200
+C0113,Customer 113,Biskra,Algeria,Individual,P024,Sneakers,Fashion,750,S00519,10/29/2025,3,2250
+C0024,Customer 024,Paris,France,Professional,P023,Jeans,Fashion,85000,S00520,2/9/2025,3,255000
+C0053,Customer 053,Oran,Algeria,Professional,P015,Electric Kettle,Home,1800,S00521,4/14/2024,2,3600
+C0135,Customer 135,Setif,Algeria,Individual,P036,Pen Set,Accessories,1800,S00522,1/27/2024,1,1800
+C0020,Customer 020,Paris,France,Individual,P027,Coat,Fashion,2500,S00523,8/15/2024,2,5000
+C0088,Customer 088,Annaba,Algeria,Student,P035,Notebook,Accessories,1200,S00524,4/4/2025,2,2400
+C0111,Customer 111,Tunis,Tunisia,Individual,P025,Backpack,Fashion,45000,S00525,5/29/2025,1,45000
+C0035,Customer 035,Setif,Algeria,Professional,P017,Fan,Home,12500,S00526,3/9/2025,1,12500
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P026,Scarf,Fashion,1800,S00527,11/7/2024,3,5400
+C0071,Customer 071,Oran,Algeria,Corporate,P011,Coffee Maker,Home,45000,S00528,12/5/2025,1,45000
+C0084,Customer 084,Biskra,Algeria,Individual,P017,Fan,Home,12500,S00529,7/14/2025,1,12500
+C0109,Customer 109,Annaba,Algeria,Individual,P001,Smartphone,Electronics,2500,S00530,1/30/2024,2,5000
+C0056,Customer 056,Batna,Algeria,Corporate,P031,USB Cable,Accessories,8900,S00531,12/1/2024,4,35600
+C0123,Customer 123,Setif,Algeria,Corporate,P001,Smartphone,Electronics,2500,S00532,5/26/2025,1,2500
+C0078,Customer 078,Paris,France,Individual,P003,Headphones,Electronics,22000,S00533,5/17/2025,1,22000
+C0021,Customer 021,Batna,Algeria,Professional,P015,Electric Kettle,Home,1800,S00534,1/22/2026,1,1800
+C0125,Customer 125,Sfax,Tunisia,Corporate,P013,Desk Lamp,Home,750,S00535,11/10/2025,1,750
+C0104,Customer 104,Annaba,Algeria,Professional,P033,Phone Case,Accessories,5400,S00536,10/7/2025,1,5400
+C0065,Customer 065,Annaba,Algeria,Professional,P033,Phone Case,Accessories,5400,S00537,8/14/2024,2,10800
+C0015,Customer 015,Batna,Algeria,Professional,P005,Tablet,Electronics,22000,S00538,11/28/2025,2,44000
+C0106,Customer 106,Paris,France,Student,P004,Smartwatch,Electronics,45000,S00539,1/18/2025,2,90000
+C0092,Customer 092,Batna,Algeria,Student,P002,Laptop,Electronics,1200,S00540,4/15/2024,1,1200
+C0036,Customer 036,Setif,Algeria,Professional,P030,Sportswear,Fashion,750,S00541,6/19/2025,1,750
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P004,Smartwatch,Electronics,45000,S00542,4/18/2024,2,90000
+C0050,Customer 050,Setif,Algeria,Professional,P011,Coffee Maker,Home,45000,S00543,3/28/2026,2,90000
+C0135,Customer 135,Setif,Algeria,Individual,P032,Power Bank,Accessories,85000,S00544,12/23/2024,1,85000
+C0017,Customer 017,Tunis,Tunisia,Professional,P013,Desk Lamp,Home,750,S00545,12/20/2025,1,750
+C0045,Customer 045,Sfax,Tunisia,Individual,P007,Webcam,Electronics,8900,S00546,3/10/2026,1,8900
+C0078,Customer 078,Paris,France,Individual,P036,Pen Set,Accessories,1800,S00547,1/25/2024,4,7200
+C0073,Customer 073,Algiers,Algeria,Individual,P022,Sweater,Fashion,750,S00548,10/14/2026,1,750
+C0083,Customer 083,Batna,Algeria,Student,P011,Coffee Maker,Home,45000,S00549,4/29/2024,3,135000
+C0042,Customer 042,Tunis,Tunisia,Professional,P031,USB Cable,Accessories,8900,S00550,6/3/2024,1,8900
+C0012,Customer 012,Constantine,Algeria,Individual,P026,Scarf,Fashion,1800,S00551,4/27/2025,1,1800
+C0112,Customer 112,Annaba,Algeria,Corporate,P035,Notebook,Accessories,1200,S00552,9/8/2026,1,1200
+C0048,Customer 048,Setif,Algeria,Professional,P011,Coffee Maker,Home,45000,S00553,9/22/2025,2,90000
+C0083,Customer 083,Batna,Algeria,Student,P002,Laptop,Electronics,1200,S00554,4/18/2026,1,1200
+C0052,Customer 052,Algiers,Algeria,Professional,P018,Toaster,Home,45000,S00555,2/4/2025,1,45000
+C0045,Customer 045,Sfax,Tunisia,Individual,P013,Desk Lamp,Home,750,S00556,11/7/2025,2,1500
+C0071,Customer 071,Oran,Algeria,Corporate,P020,Storage Box,Home,45000,S00557,4/10/2026,2,90000
+C0056,Customer 056,Batna,Algeria,Corporate,P039,Travel Mug,Accessories,3900,S00558,2/23/2026,1,3900
+C0071,Customer 071,Oran,Algeria,Corporate,P020,Storage Box,Home,45000,S00559,6/11/2024,5,225000
+C0036,Customer 036,Setif,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S00560,12/22/2025,1,22000
+C0006,Customer 006,Annaba,Algeria,Corporate,P010,Mouse,Electronics,5400,S00561,9/4/2025,1,5400
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P040,Laptop Stand,Accessories,12500,S00562,4/8/2026,1,12500
+C0113,Customer 113,Biskra,Algeria,Individual,P015,Electric Kettle,Home,1800,S00563,8/26/2025,4,7200
+C0050,Customer 050,Setif,Algeria,Professional,P024,Sneakers,Fashion,750,S00564,3/16/2026,1,750
+C0120,Customer 120,Unknown,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S00565,6/8/2024,1,1200
+C0051,Customer 051,Oran,Algeria,Individual,P032,Power Bank,Accessories,85000,S00566,5/11/2026,2,170000
+C0064,Customer 064,Setif,Algeria,Individual,P014,Air Fryer,Home,45000,S00567,6/15/2026,1,45000
+C0016,Customer 016,Lyon,France,Professional,P031,USB Cable,Accessories,8900,S00568,6/18/2026,3,26700
+C0010,Customer 010,Sfax,Tunisia,Individual,P014,Air Fryer,Home,45000,S00569,8/30/2024,1,45000
+C0115,Customer 115,Tunis,Tunisia,Professional,P018,Toaster,Home,45000,S00570,12/6/2025,3,135000
+C0118,Customer 118,Sfax,Tunisia,Individual,P022,Sweater,Fashion,750,S00571,12/4/2025,1,750
+C0026,Customer 026,Batna,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00572,9/14/2025,1,22000
+C0025,Customer 025,Oran,Algeria,Individual,P009,Keyboard,Electronics,85000,S00573,7/15/2026,3,255000
+C0017,Customer 017,Tunis,Tunisia,Professional,P004,Smartwatch,Electronics,45000,S00574,4/26/2024,1,45000
+C0116,Customer 116,Algiers,Algeria,Professional,P001,Smartphone,Electronics,2500,S00575,1/16/2026,4,10000
+C0079,Customer 079,Tunis,Tunisia,Student,P026,Scarf,Fashion,1800,S00576,6/6/2026,1,1800
+C0139,Customer 139,Annaba,Algeria,Individual,P027,Coat,Fashion,2500,S00577,5/2/2026,3,7500
+C0127,Customer 127,Oran,Algeria,Individual,P002,Laptop,Electronics,1200,S00578,8/13/2026,1,1200
+C0042,Customer 042,Tunis,Tunisia,Professional,P026,Scarf,Fashion,1800,S00579,6/19/2026,1,1800
+C0146,Customer 146,Batna,Algeria,Student,P037,Desk Mat,Accessories,22000,S00580,9/2/2025,4,88000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P017,Fan,Home,12500,S00581,11/2/2024,2,25000
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P016,Blender,Home,85000,S00582,5/15/2025,1,85000
+C0065,Customer 065,Annaba,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00583,1/10/2024,2,7800
+C0040,Customer 040,Tunis,Tunisia,Individual,P010,Mouse,Electronics,5400,S00584,7/24/2024,1,5400
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P027,Coat,Fashion,2500,S00585,6/1/2024,1,2500
+C0067,Customer 067,Tunis,Tunisia,Individual,P005,Tablet,Electronics,22000,S00586,2/6/2025,3,66000
+C0130,Customer 130,Paris,France,Professional,P035,Notebook,Accessories,1200,S00587,4/5/2025,2,2400
+C0039,Customer 039,Algiers,Algeria,Individual,P024,Sneakers,Fashion,750,S00588,4/4/2024,3,2250
+C0071,Customer 071,Oran,Algeria,Corporate,P001,Smartphone,Electronics,2500,S00589,2/14/2026,2,5000
+C0021,Customer 021,Batna,Algeria,Professional,P008,Monitor,Electronics,1800,S00590,7/9/2026,1,1800
+C0005,Customer 005,Algiers,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00591,11/12/2024,1,3900
+C0083,Customer 083,Batna,Algeria,Student,P025,Backpack,Fashion,45000,S00592,12/9/2025,3,135000
+C0070,Customer 070,Tunis,Tunisia,Student,P013,Desk Lamp,Home,750,S00593,1/17/2024,1,750
+C0122,Customer 122,Oran,Algeria,Individual,P029,Handbag,Fashion,1200,S00594,8/6/2024,1,1200
+C0031,Customer 031,Lyon,France,Student,P011,Coffee Maker,Home,45000,S00595,1/25/2024,1,45000
+C0072,Customer 072,Batna,Algeria,Individual,P039,Travel Mug,Accessories,3900,S00596,6/6/2025,1,3900
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P030,Sportswear,Fashion,750,S00597,4/24/2026,1,750
+C0060,Customer 060,Constantine,Algeria,Individual,P014,Air Fryer,Home,45000,S00598,4/19/2024,1,45000
+C0124,Customer 124,Tunis,Tunisia,Professional,P029,Handbag,Fashion,1200,S00599,5/3/2026,1,1200
+C0027,Customer 027,Batna,Algeria,Student,P002,Laptop,Electronics,1200,S00600,7/5/2024,1,1200
+C0107,Customer 107,Constantine,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S00601,3/8/2026,1,1200
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P010,Mouse,Electronics,5400,S00602,9/11/2026,1,5400
+C0123,Customer 123,Setif,Algeria,Corporate,P037,Desk Mat,Accessories,22000,S00603,7/23/2025,3,66000
+C0092,Customer 092,Batna,Algeria,Student,P030,Sportswear,Fashion,750,S00604,3/15/2026,1,750
+C0143,Customer 143,Lyon,France,Individual,P037,Desk Mat,Accessories,22000,S00605,9/13/2026,1,22000
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P031,USB Cable,Accessories,8900,S00606,9/19/2024,2,17800
+C0070,Customer 070,Tunis,Tunisia,Student,P029,Handbag,Fashion,1200,S00607,2/11/2026,1,1200
+C0005,Customer 005,Algiers,Algeria,Professional,P008,Monitor,Electronics,1800,S00608,9/16/2026,1,1800
+C0141,Customer 141,Algiers,Algeria,Student,P023,Jeans,Fashion,85000,S00609,8/16/2025,1,85000
+C0120,Customer 120,Unknown,Algeria,Professional,P026,Scarf,Fashion,1800,S00610,9/25/2024,1,1800
+C0040,Customer 040,Tunis,Tunisia,Individual,P027,Coat,Fashion,2500,S00611,10/30/2024,1,2500
+C0119,Customer 119,Constantine,Algeria,Individual,P026,Scarf,Fashion,1800,S00612,10/17/2025,1,1800
+C0079,Customer 079,Tunis,Tunisia,Student,P030,Sportswear,Fashion,750,S00613,11/27/2025,1,750
+C0111,Customer 111,Tunis,Tunisia,Individual,P017,Fan,Home,12500,S00614,7/16/2025,2,25000
+C0068,Customer 068,Algiers,Algeria,Unknown,P034,Charger,Accessories,12500,S00615,1/25/2026,1,12500
+C0032,Customer 032,Algiers,Algeria,Student,P031,USB Cable,Accessories,8900,S00616,5/14/2025,3,26700
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00617,2/16/2025,1,3900
+C0049,Customer 049,Oran,Algeria,Individual,P005,Tablet,Electronics,22000,S00618,7/22/2025,1,22000
+C0120,Customer 120,Unknown,Algeria,Professional,P030,Sportswear,Fashion,750,S00619,8/13/2025,1,750
+C0149,Customer 149,Annaba,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S00620,3/24/2025,1,1200
+C0114,Customer 114,Batna,Algeria,Professional,P013,Desk Lamp,Home,750,S00621,8/5/2024,1,750
+C0147,Customer 147,Lyon,France,Individual,P038,Water Bottle,Accessories,22000,S00622,4/22/2025,4,88000
+C0117,Customer 117,Oran,Algeria,Professional,P003,Headphones,Electronics,22000,S00623,8/27/2024,1,22000
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00624,9/20/2025,1,22000
+C0085,Customer 085,Setif,Algeria,Professional,P003,Headphones,Electronics,22000,S00625,6/30/2026,1,22000
+C0013,Customer 013,Batna,Algeria,Professional,P020,Storage Box,Home,45000,S00626,2/13/2026,3,135000
+C0123,Customer 123,Setif,Algeria,Corporate,P040,Laptop Stand,Accessories,12500,S00627,1/14/2024,2,25000
+C0063,Customer 063,Sfax,Tunisia,Student,P016,Blender,Home,85000,S00628,11/23/2025,1,85000
+C0128,Customer 128,Biskra,Algeria,Individual,P023,Jeans,Fashion,85000,S00629,3/12/2024,1,85000
+C0123,Customer 123,Setif,Algeria,Corporate,P040,Laptop Stand,Accessories,12500,S00630,7/23/2026,1,12500
+C0057,Customer 057,Biskra,Algeria,Student,P040,Laptop Stand,Accessories,12500,S00631,4/25/2026,1,12500
+C0040,Customer 040,Tunis,Tunisia,Individual,P028,Shirt,Fashion,85000,S00632,6/28/2024,1,85000
+C0135,Customer 135,Setif,Algeria,Individual,P007,Webcam,Electronics,8900,S00633,3/16/2024,1,8900
+C0014,Customer 014,Setif,Algeria,Unknown,P034,Charger,Accessories,12500,S00634,2/25/2026,2,25000
+C0038,Customer 038,Constantine,Algeria,Individual,P029,Handbag,Fashion,1200,S00635,1/17/2025,1,1200
+C0073,Customer 073,Algiers,Algeria,Individual,P022,Sweater,Fashion,750,S00636,10/12/2026,2,1500
+C0023,Customer 023,Setif,Algeria,Professional,P019,Iron,Home,12500,S00637,9/9/2024,3,37500
+C0056,Customer 056,Batna,Algeria,Corporate,P004,Smartwatch,Electronics,45000,S00638,6/12/2026,1,45000
+C0113,Customer 113,Biskra,Algeria,Individual,P022,Sweater,Fashion,750,S00639,6/13/2026,2,1500
+C0117,Customer 117,Oran,Algeria,Professional,P005,Tablet,Electronics,22000,S00640,12/7/2025,3,66000
+C0077,Customer 077,Batna,Algeria,Professional,P002,Laptop,Electronics,1200,S00641,5/5/2024,2,2400
+C0060,Customer 060,Constantine,Algeria,Individual,P023,Jeans,Fashion,85000,S00642,2/22/2024,1,85000
+C0005,Customer 005,Algiers,Algeria,Professional,P027,Coat,Fashion,2500,S00643,6/20/2025,1,2500
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P027,Coat,Fashion,2500,S00644,8/6/2025,3,7500
+C0113,Customer 113,Biskra,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00645,5/21/2025,1,22000
+C0125,Customer 125,Sfax,Tunisia,Corporate,P003,Headphones,Electronics,22000,S00646,3/26/2024,2,44000
+C0025,Customer 025,Oran,Algeria,Individual,P030,Sportswear,Fashion,750,S00647,8/28/2024,2,1500
+C0106,Customer 106,Paris,France,Student,P031,USB Cable,Accessories,8900,S00648,2/24/2026,1,8900
+C0103,Customer 103,Algiers,Algeria,Individual,P010,Mouse,Electronics,5400,S00649,12/3/2024,2,10800
+C0006,Customer 006,Annaba,Algeria,Corporate,P023,Jeans,Fashion,85000,S00650,3/10/2025,1,85000
+C0063,Customer 063,Sfax,Tunisia,Student,P036,Pen Set,Accessories,1800,S00651,12/23/2024,1,1800
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P029,Handbag,Fashion,1200,S00652,11/10/2025,5,6000
+C0149,Customer 149,Annaba,Algeria,Individual,P025,Backpack,Fashion,45000,S00653,9/20/2025,1,45000
+C0046,Customer 046,Sfax,Tunisia,Professional,P007,Webcam,Electronics,8900,S00654,2/15/2025,1,8900
+C0024,Customer 024,Paris,France,Professional,P006,Bluetooth Speaker,Electronics,22000,S00655,11/16/2024,1,22000
+C0020,Customer 020,Paris,France,Individual,P030,Sportswear,Fashion,750,S00656,3/22/2024,1,750
+C0092,Customer 092,Batna,Algeria,Student,P031,USB Cable,Accessories,8900,S00657,6/12/2026,1,8900
+C0092,Customer 092,Batna,Algeria,Student,P024,Sneakers,Fashion,750,S00658,11/3/2024,1,750
+C0027,Customer 027,Batna,Algeria,Student,P025,Backpack,Fashion,45000,S00659,12/2/2024,2,90000
+C0126,Customer 126,Setif,Algeria,Professional,P030,Sportswear,Fashion,750,S00660,4/18/2024,2,1500
+C0145,Customer 145,Oran,Algeria,Professional,P031,USB Cable,Accessories,8900,S00661,11/29/2025,1,8900
+C0058,Customer 058,Lyon,France,Professional,P024,Sneakers,Fashion,750,S00662,11/12/2025,3,2250
+C0047,Customer 047,Algiers,Algeria,Student,P009,Keyboard,Electronics,85000,S00663,1/13/2025,2,170000
+C0014,Customer 014,Setif,Algeria,Unknown,P029,Handbag,Fashion,1200,S00664,3/18/2025,1,1200
+C0016,Customer 016,Lyon,France,Professional,P022,Sweater,Fashion,750,S00665,9/17/2026,1,750
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P029,Handbag,Fashion,1200,S00666,10/26/2025,1,1200
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00667,2/25/2024,1,22000
+C0085,Customer 085,Setif,Algeria,Professional,P024,Sneakers,Fashion,750,S00668,9/9/2025,2,1500
+C0132,Customer 132,Lyon,France,Student,P024,Sneakers,Fashion,750,S00669,3/15/2024,2,1500
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P037,Desk Mat,Accessories,22000,S00670,4/30/2024,4,88000
+C0123,Customer 123,Setif,Algeria,Corporate,P007,Webcam,Electronics,8900,S00671,10/30/2024,1,8900
+C0008,Customer 008,Lyon,France,Individual,P016,Blender,Home,85000,S00672,5/15/2024,1,85000
+C0006,Customer 006,Annaba,Algeria,Corporate,P023,Jeans,Fashion,85000,S00673,4/1/2024,3,255000
+C0015,Customer 015,Batna,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S00674,12/8/2025,1,22000
+C0150,Customer 150,Setif,Algeria,Student,P028,Shirt,Fashion,85000,S00675,3/10/2024,1,85000
+C0089,Customer 089,Algiers,Algeria,Unknown,P019,Iron,Home,12500,S00676,8/21/2024,4,50000
+C0019,Customer 019,Biskra,Algeria,Individual,P013,Desk Lamp,Home,750,S00677,10/26/2026,1,750
+C0037,Customer 037,Biskra,Algeria,Individual,P031,USB Cable,Accessories,8900,S00678,6/2/2025,2,17800
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P002,Laptop,Electronics,1200,S00679,12/26/2025,1,1200
+C0038,Customer 038,Constantine,Algeria,Individual,P007,Webcam,Electronics,8900,S00680,3/4/2026,2,17800
+C0066,Customer 066,Constantine,Algeria,Corporate,P029,Handbag,Fashion,1200,S00681,12/10/2025,1,1200
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P018,Toaster,Home,45000,S00682,1/21/2026,2,90000
+C0114,Customer 114,Batna,Algeria,Professional,P017,Fan,Home,12500,S00683,7/13/2026,1,12500
+C0111,Customer 111,Tunis,Tunisia,Individual,P021,Jacket,Fashion,8900,S00684,4/16/2024,2,17800
+C0111,Customer 111,Tunis,Tunisia,Individual,P029,Handbag,Fashion,1200,S00685,6/28/2025,1,1200
+C0121,Customer 121,Oran,Algeria,Individual,P018,Toaster,Home,45000,S00686,5/11/2026,4,180000
+C0078,Customer 078,Paris,France,Individual,P024,Sneakers,Fashion,750,S00687,3/6/2025,1,750
+C0018,Customer 018,Sfax,Tunisia,Student,P016,Blender,Home,85000,S00688,10/17/2025,2,170000
+C0031,Customer 031,Lyon,France,Student,P018,Toaster,Home,45000,S00689,3/18/2026,3,135000
+C0011,Customer 011,Sfax,Tunisia,Corporate,P026,Scarf,Fashion,1800,S00690,6/22/2024,4,7200
+C0016,Customer 016,Lyon,France,Professional,P008,Monitor,Electronics,1800,S00691,8/28/2025,2,3600
+C0019,Customer 019,Biskra,Algeria,Individual,P033,Phone Case,Accessories,5400,S00692,10/16/2025,1,5400
+C0076,Customer 076,Constantine,Algeria,Individual,P018,Toaster,Home,45000,S00693,5/8/2024,2,90000
+C0074,Customer 074,Oran,Algeria,Student,P024,Sneakers,Fashion,750,S00694,2/6/2025,1,750
+C0040,Customer 040,Tunis,Tunisia,Individual,P007,Webcam,Electronics,8900,S00695,4/6/2024,3,26700
+C0106,Customer 106,Paris,France,Student,P033,Phone Case,Accessories,5400,S00696,9/21/2026,1,5400
+C0011,Customer 011,Sfax,Tunisia,Corporate,P018,Toaster,Home,45000,S00697,4/24/2026,1,45000
+C0148,Customer 148,Oran,Algeria,Individual,P010,Mouse,Electronics,5400,S00698,3/6/2024,1,5400
+C0120,Customer 120,Unknown,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00699,3/29/2024,1,3900
+C0126,Customer 126,Setif,Algeria,Professional,P019,Iron,Home,12500,S00700,4/24/2025,1,12500
+C0047,Customer 047,Algiers,Algeria,Student,P031,USB Cable,Accessories,8900,S00701,3/16/2026,1,8900
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P005,Tablet,Electronics,22000,S00702,4/23/2025,1,22000
+C0119,Customer 119,Constantine,Algeria,Individual,P023,Jeans,Fashion,85000,S00703,4/3/2024,1,85000
+C0125,Customer 125,Sfax,Tunisia,Corporate,P021,Jacket,Fashion,8900,S00704,2/28/2026,2,17800
+C0055,Customer 055,Paris,France,Professional,P020,Storage Box,Home,45000,S00705,3/27/2024,3,135000
+C0043,Customer 043,Paris,France,Individual,P004,Smartwatch,Electronics,45000,S00706,6/22/2025,1,45000
+C0053,Customer 053,Oran,Algeria,Professional,P011,Coffee Maker,Home,45000,S00707,9/17/2024,1,45000
+C0111,Customer 111,Tunis,Tunisia,Individual,P006,Bluetooth Speaker,Electronics,22000,S00708,5/7/2024,1,22000
+C0078,Customer 078,Paris,France,Individual,P035,Notebook,Accessories,1200,S00709,6/21/2024,1,1200
+C0053,Customer 053,Oran,Algeria,Professional,P014,Air Fryer,Home,45000,S00710,11/23/2024,1,45000
+C0063,Customer 063,Sfax,Tunisia,Student,P012,Vacuum Cleaner,Home,1200,S00711,5/27/2026,1,1200
+C0078,Customer 078,Paris,France,Individual,P012,Vacuum Cleaner,Home,1200,S00712,4/9/2024,1,1200
+C0138,Customer 138,Biskra,Algeria,Individual,P019,Iron,Home,12500,S00713,5/31/2025,2,25000
+C0054,Customer 054,Batna,Algeria,Professional,P019,Iron,Home,12500,S00714,8/29/2024,1,12500
+C0045,Customer 045,Sfax,Tunisia,Individual,P018,Toaster,Home,45000,S00715,1/13/2024,1,45000
+C0095,Customer 095,Paris,France,Individual,P038,Water Bottle,Accessories,22000,S00716,7/20/2025,2,44000
+C0001,Customer 001,Biskra,Algeria,Individual,P022,Sweater,Fashion,750,S00717,4/15/2025,1,750
+C0103,Customer 103,Algiers,Algeria,Individual,P037,Desk Mat,Accessories,22000,S00718,11/18/2025,1,22000
+C0111,Customer 111,Tunis,Tunisia,Individual,P010,Mouse,Electronics,5400,S00719,4/10/2025,2,10800
+C0019,Customer 019,Biskra,Algeria,Individual,P032,Power Bank,Accessories,85000,S00720,8/15/2026,1,85000
+C0077,Customer 077,Batna,Algeria,Professional,P008,Monitor,Electronics,1800,S00721,7/2/2026,1,1800
+C0047,Customer 047,Algiers,Algeria,Student,P038,Water Bottle,Accessories,22000,S00722,5/6/2026,4,88000
+C0083,Customer 083,Batna,Algeria,Student,P034,Charger,Accessories,12500,S00723,4/8/2026,1,12500
+C0002,Customer 002,Annaba,Algeria,Student,P039,Travel Mug,Accessories,3900,S00724,10/6/2024,1,3900
+C0064,Customer 064,Setif,Algeria,Individual,P030,Sportswear,Fashion,750,S00725,5/17/2024,1,750
+C0005,Customer 005,Algiers,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S00726,9/12/2026,1,22000
+C0059,Customer 059,Annaba,Algeria,Individual,P023,Jeans,Fashion,85000,S00727,8/14/2025,1,85000
+C0088,Customer 088,Annaba,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S00728,6/12/2026,1,1200
+C0045,Customer 045,Sfax,Tunisia,Individual,P034,Charger,Accessories,12500,S00729,9/22/2024,1,12500
+C0009,Customer 009,Unknown,Algeria,Individual,P009,Keyboard,Electronics,85000,S00730,3/2/2025,1,85000
+C0015,Customer 015,Batna,Algeria,Professional,P016,Blender,Home,85000,S00731,11/5/2025,1,85000
+C0146,Customer 146,Batna,Algeria,Student,P014,Air Fryer,Home,45000,S00732,2/2/2024,2,90000
+C0144,Customer 144,Sfax,Tunisia,Individual,P032,Power Bank,Accessories,85000,S00733,8/1/2026,1,85000
+C0062,Customer 062,Oran,Algeria,Individual,P007,Webcam,Electronics,8900,S00734,12/13/2025,1,8900
+C0127,Customer 127,Oran,Algeria,Individual,P007,Webcam,Electronics,8900,S00735,11/19/2024,2,17800
+C0052,Customer 052,Algiers,Algeria,Professional,P036,Pen Set,Accessories,1800,S00736,3/9/2026,1,1800
+C0061,Customer 061,Sfax,Tunisia,Professional,P002,Laptop,Electronics,1200,S00737,2/19/2025,1,1200
+C0045,Customer 045,Sfax,Tunisia,Individual,P031,USB Cable,Accessories,8900,S00738,3/3/2024,1,8900
+C0101,Customer 101,Sfax,Tunisia,Student,P039,Travel Mug,Accessories,3900,S00739,10/25/2026,1,3900
+C0148,Customer 148,Oran,Algeria,Individual,P020,Storage Box,Home,45000,S00740,9/23/2025,3,135000
+C0095,Customer 095,Paris,France,Individual,P040,Laptop Stand,Accessories,12500,S00741,4/3/2024,1,12500
+C0133,Customer 133,Constantine,Algeria,Professional,P014,Air Fryer,Home,45000,S00742,4/5/2026,1,45000
+C0067,Customer 067,Tunis,Tunisia,Individual,P003,Headphones,Electronics,22000,S00743,4/12/2025,1,22000
+C0063,Customer 063,Sfax,Tunisia,Student,P035,Notebook,Accessories,1200,S00744,6/9/2026,4,4800
+C0084,Customer 084,Biskra,Algeria,Individual,P011,Coffee Maker,Home,45000,S00745,9/17/2025,1,45000
+C0070,Customer 070,Tunis,Tunisia,Student,P022,Sweater,Fashion,750,S00746,4/9/2025,3,2250
+C0016,Customer 016,Lyon,France,Professional,P036,Pen Set,Accessories,1800,S00747,2/5/2024,1,1800
+C0098,Customer 098,Constantine,Algeria,Student,P040,Laptop Stand,Accessories,12500,S00748,10/10/2024,1,12500
+C0128,Customer 128,Biskra,Algeria,Individual,P036,Pen Set,Accessories,1800,S00749,2/5/2026,1,1800
+C0113,Customer 113,Biskra,Algeria,Individual,P031,USB Cable,Accessories,8900,S00750,8/23/2025,1,8900
+C0001,Customer 001,Biskra,Algeria,Individual,P030,Sportswear,Fashion,750,S00751,9/25/2025,3,2250
+C0097,Customer 097,Biskra,Algeria,Individual,P022,Sweater,Fashion,750,S00752,8/17/2024,2,1500
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P025,Backpack,Fashion,45000,S00753,10/12/2024,1,45000
+C0016,Customer 016,Lyon,France,Professional,P012,Vacuum Cleaner,Home,1200,S00754,7/22/2024,2,2400
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P036,Pen Set,Accessories,1800,S00755,9/21/2026,1,1800
+C0068,Customer 068,Algiers,Algeria,Unknown,P022,Sweater,Fashion,750,S00756,3/28/2025,1,750
+C0070,Customer 070,Tunis,Tunisia,Student,P010,Mouse,Electronics,5400,S00757,12/18/2024,1,5400
+C0001,Customer 001,Biskra,Algeria,Individual,P010,Mouse,Electronics,5400,S00758,4/5/2025,1,5400
+C0139,Customer 139,Annaba,Algeria,Individual,P013,Desk Lamp,Home,750,S00759,2/9/2024,1,750
+C0043,Customer 043,Paris,France,Individual,P024,Sneakers,Fashion,750,S00760,12/22/2025,1,750
+C0134,Customer 134,Oran,Algeria,Individual,P020,Storage Box,Home,45000,S00761,5/11/2025,1,45000
+C0052,Customer 052,Algiers,Algeria,Professional,P005,Tablet,Electronics,22000,S00762,11/6/2024,1,22000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00763,7/20/2026,2,25000
+C0056,Customer 056,Batna,Algeria,Corporate,P008,Monitor,Electronics,1800,S00764,8/16/2025,2,3600
+C0056,Customer 056,Batna,Algeria,Corporate,P040,Laptop Stand,Accessories,12500,S00765,10/31/2026,2,25000
+C0028,Customer 028,Lyon,France,Professional,P024,Sneakers,Fashion,750,S00766,3/21/2024,1,750
+C0135,Customer 135,Setif,Algeria,Individual,P004,Smartwatch,Electronics,45000,S00767,5/8/2026,1,45000
+C0147,Customer 147,Lyon,France,Individual,P022,Sweater,Fashion,750,S00768,11/24/2024,1,750
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P001,Smartphone,Electronics,2500,S00769,7/20/2026,1,2500
+C0019,Customer 019,Biskra,Algeria,Individual,P015,Electric Kettle,Home,1800,S00770,11/18/2024,1,1800
+C0095,Customer 095,Paris,France,Individual,P010,Mouse,Electronics,5400,S00771,4/19/2026,1,5400
+C0068,Customer 068,Algiers,Algeria,Unknown,P038,Water Bottle,Accessories,22000,S00772,10/19/2024,1,22000
+C0035,Customer 035,Setif,Algeria,Professional,P037,Desk Mat,Accessories,22000,S00773,9/21/2024,3,66000
+C0120,Customer 120,Unknown,Algeria,Professional,P027,Coat,Fashion,2500,S00774,5/13/2025,3,7500
+C0103,Customer 103,Algiers,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00775,2/16/2025,1,22000
+C0119,Customer 119,Constantine,Algeria,Individual,P029,Handbag,Fashion,1200,S00776,9/9/2025,1,1200
+C0021,Customer 021,Batna,Algeria,Professional,P010,Mouse,Electronics,5400,S00777,8/12/2026,1,5400
+C0145,Customer 145,Oran,Algeria,Professional,P025,Backpack,Fashion,45000,S00778,9/7/2026,3,135000
+C0044,Customer 044,Batna,Algeria,Individual,P018,Toaster,Home,45000,S00779,4/3/2024,1,45000
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P021,Jacket,Fashion,8900,S00780,12/24/2024,1,8900
+C0056,Customer 056,Batna,Algeria,Corporate,P037,Desk Mat,Accessories,22000,S00781,1/2/2026,1,22000
+C0052,Customer 052,Algiers,Algeria,Professional,P028,Shirt,Fashion,85000,S00782,10/6/2026,1,85000
+C0112,Customer 112,Annaba,Algeria,Corporate,P010,Mouse,Electronics,5400,S00783,6/19/2025,1,5400
+C0064,Customer 064,Setif,Algeria,Individual,P029,Handbag,Fashion,1200,S00784,12/13/2024,2,2400
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P029,Handbag,Fashion,1200,S00785,5/1/2024,2,2400
+C0095,Customer 095,Paris,France,Individual,P007,Webcam,Electronics,8900,S00786,10/14/2024,1,8900
+C0047,Customer 047,Algiers,Algeria,Student,P007,Webcam,Electronics,8900,S00787,3/2/2024,1,8900
+C0117,Customer 117,Oran,Algeria,Professional,P020,Storage Box,Home,45000,S00788,8/17/2026,1,45000
+C0129,Customer 129,Constantine,Algeria,Individual,P024,Sneakers,Fashion,750,S00789,7/16/2026,1,750
+C0025,Customer 025,Oran,Algeria,Individual,P031,USB Cable,Accessories,8900,S00790,11/9/2024,1,8900
+C0027,Customer 027,Batna,Algeria,Student,P005,Tablet,Electronics,22000,S00791,10/6/2024,1,22000
+C0034,Customer 034,Tunis,Tunisia,Individual,P022,Sweater,Fashion,750,S00792,9/3/2025,1,750
+C0070,Customer 070,Tunis,Tunisia,Student,P031,USB Cable,Accessories,8900,S00793,3/12/2024,1,8900
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P001,Smartphone,Electronics,2500,S00794,8/29/2026,1,2500
+C0023,Customer 023,Setif,Algeria,Professional,P002,Laptop,Electronics,1200,S00795,5/5/2025,2,2400
+C0023,Customer 023,Setif,Algeria,Professional,P032,Power Bank,Accessories,85000,S00796,6/24/2025,2,170000
+C0120,Customer 120,Unknown,Algeria,Professional,P030,Sportswear,Fashion,750,S00797,6/24/2024,1,750
+C0109,Customer 109,Annaba,Algeria,Individual,P015,Electric Kettle,Home,1800,S00798,8/24/2026,1,1800
+C0024,Customer 024,Paris,France,Professional,P002,Laptop,Electronics,1200,S00799,11/2/2025,1,1200
+C0066,Customer 066,Constantine,Algeria,Corporate,P029,Handbag,Fashion,1200,S00800,8/1/2026,2,2400
+C0149,Customer 149,Annaba,Algeria,Individual,P034,Charger,Accessories,12500,S00801,7/4/2024,1,12500
+C0019,Customer 019,Biskra,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00802,11/27/2025,2,25000
+C0056,Customer 056,Batna,Algeria,Corporate,P035,Notebook,Accessories,1200,S00803,9/25/2026,3,3600
+C0012,Customer 012,Constantine,Algeria,Individual,P018,Toaster,Home,45000,S00804,9/29/2026,1,45000
+C0049,Customer 049,Oran,Algeria,Individual,P001,Smartphone,Electronics,2500,S00805,9/13/2026,1,2500
+C0149,Customer 149,Annaba,Algeria,Individual,P013,Desk Lamp,Home,750,S00806,8/27/2024,1,750
+C0085,Customer 085,Setif,Algeria,Professional,P038,Water Bottle,Accessories,22000,S00807,4/9/2024,1,22000
+C0064,Customer 064,Setif,Algeria,Individual,P024,Sneakers,Fashion,750,S00808,1/30/2026,1,750
+C0129,Customer 129,Constantine,Algeria,Individual,P009,Keyboard,Electronics,85000,S00809,5/22/2024,2,170000
+C0122,Customer 122,Oran,Algeria,Individual,P005,Tablet,Electronics,22000,S00810,9/29/2025,2,44000
+C0074,Customer 074,Oran,Algeria,Student,P027,Coat,Fashion,2500,S00811,7/23/2025,4,10000
+C0009,Customer 009,Unknown,Algeria,Individual,P028,Shirt,Fashion,85000,S00812,4/12/2024,1,85000
+C0111,Customer 111,Tunis,Tunisia,Individual,P023,Jeans,Fashion,85000,S00813,8/19/2024,1,85000
+C0033,Customer 033,Paris,France,Individual,P019,Iron,Home,12500,S00814,4/1/2026,1,12500
+C0036,Customer 036,Setif,Algeria,Professional,P028,Shirt,Fashion,85000,S00815,10/21/2025,2,170000
+C0011,Customer 011,Sfax,Tunisia,Corporate,P037,Desk Mat,Accessories,22000,S00816,7/7/2026,1,22000
+C0134,Customer 134,Oran,Algeria,Individual,P002,Laptop,Electronics,1200,S00817,4/25/2025,1,1200
+C0060,Customer 060,Constantine,Algeria,Individual,P026,Scarf,Fashion,1800,S00818,9/4/2025,1,1800
+C0010,Customer 010,Sfax,Tunisia,Individual,P024,Sneakers,Fashion,750,S00819,7/28/2025,2,1500
+C0128,Customer 128,Biskra,Algeria,Individual,P030,Sportswear,Fashion,750,S00820,8/5/2024,2,1500
+C0079,Customer 079,Tunis,Tunisia,Student,P019,Iron,Home,12500,S00821,1/13/2026,1,12500
+C0113,Customer 113,Biskra,Algeria,Individual,P025,Backpack,Fashion,45000,S00822,2/5/2026,1,45000
+C0032,Customer 032,Algiers,Algeria,Student,P030,Sportswear,Fashion,750,S00823,7/26/2024,1,750
+C0148,Customer 148,Oran,Algeria,Individual,P023,Jeans,Fashion,85000,S00824,6/17/2024,1,85000
+C0039,Customer 039,Algiers,Algeria,Individual,P004,Smartwatch,Electronics,45000,S00825,10/30/2026,1,45000
+C0147,Customer 147,Lyon,France,Individual,P013,Desk Lamp,Home,750,S00826,5/27/2024,1,750
+C0041,Customer 041,Setif,Algeria,Individual,P026,Scarf,Fashion,1800,S00827,12/7/2025,1,1800
+C0068,Customer 068,Algiers,Algeria,Unknown,P007,Webcam,Electronics,8900,S00828,2/15/2025,1,8900
+C0085,Customer 085,Setif,Algeria,Professional,P019,Iron,Home,12500,S00829,8/10/2025,2,25000
+C0133,Customer 133,Constantine,Algeria,Professional,P027,Coat,Fashion,2500,S00830,11/24/2025,1,2500
+C0105,Customer 105,Algiers,Algeria,Individual,P032,Power Bank,Accessories,85000,S00831,6/8/2025,1,85000
+C0125,Customer 125,Sfax,Tunisia,Corporate,P004,Smartwatch,Electronics,45000,S00832,2/5/2026,3,135000
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P031,USB Cable,Accessories,8900,S00833,2/8/2025,1,8900
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P023,Jeans,Fashion,85000,S00834,7/2/2025,3,255000
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P003,Headphones,Electronics,22000,S00835,9/18/2024,1,22000
+C0129,Customer 129,Constantine,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00836,2/12/2024,4,88000
+C0011,Customer 011,Sfax,Tunisia,Corporate,P003,Headphones,Electronics,22000,S00837,7/16/2026,1,22000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P039,Travel Mug,Accessories,3900,S00838,12/22/2025,1,3900
+C0114,Customer 114,Batna,Algeria,Professional,P010,Mouse,Electronics,5400,S00839,10/27/2026,3,16200
+C0111,Customer 111,Tunis,Tunisia,Individual,P009,Keyboard,Electronics,85000,S00840,1/7/2026,1,85000
+C0089,Customer 089,Algiers,Algeria,Unknown,P002,Laptop,Electronics,1200,S00841,3/2/2026,1,1200
+C0087,Customer 087,Setif,Algeria,Individual,P017,Fan,Home,12500,S00842,2/20/2024,1,12500
+C0048,Customer 048,Setif,Algeria,Professional,P025,Backpack,Fashion,45000,S00843,12/18/2024,1,45000
+C0071,Customer 071,Oran,Algeria,Corporate,P007,Webcam,Electronics,8900,S00844,6/19/2025,1,8900
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P025,Backpack,Fashion,45000,S00845,8/5/2025,1,45000
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional,P037,Desk Mat,Accessories,22000,S00846,4/20/2026,1,22000
+C0050,Customer 050,Setif,Algeria,Professional,P019,Iron,Home,12500,S00847,6/23/2026,1,12500
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P018,Toaster,Home,45000,S00848,8/25/2024,1,45000
+C0070,Customer 070,Tunis,Tunisia,Student,P021,Jacket,Fashion,8900,S00849,5/15/2026,1,8900
+C0072,Customer 072,Batna,Algeria,Individual,P031,USB Cable,Accessories,8900,S00850,8/4/2024,1,8900
+C0029,Customer 029,Algiers,Algeria,Individual,P023,Jeans,Fashion,85000,S00851,2/12/2024,1,85000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P020,Storage Box,Home,45000,S00852,8/8/2025,1,45000
+C0023,Customer 023,Setif,Algeria,Professional,P028,Shirt,Fashion,85000,S00853,2/18/2024,4,340000
+C0074,Customer 074,Oran,Algeria,Student,P030,Sportswear,Fashion,750,S00854,4/28/2026,1,750
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P007,Webcam,Electronics,8900,S00855,11/5/2025,2,17800
+C0071,Customer 071,Oran,Algeria,Corporate,P010,Mouse,Electronics,5400,S00856,12/27/2025,3,16200
+C0114,Customer 114,Batna,Algeria,Professional,P021,Jacket,Fashion,8900,S00857,10/3/2026,1,8900
+C0027,Customer 027,Batna,Algeria,Student,P018,Toaster,Home,45000,S00858,1/24/2025,1,45000
+C0016,Customer 016,Lyon,France,Professional,P037,Desk Mat,Accessories,22000,S00859,4/30/2025,1,22000
+C0002,Customer 002,Annaba,Algeria,Student,P017,Fan,Home,12500,S00860,10/9/2024,1,12500
+C0105,Customer 105,Algiers,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S00861,4/15/2026,1,12500
+C0001,Customer 001,Biskra,Algeria,Individual,P027,Coat,Fashion,2500,S00862,11/16/2024,2,5000
+C0064,Customer 064,Setif,Algeria,Individual,P023,Jeans,Fashion,85000,S00863,10/15/2025,2,170000
+C0065,Customer 065,Annaba,Algeria,Professional,P002,Laptop,Electronics,1200,S00864,2/9/2026,1,1200
+C0013,Customer 013,Batna,Algeria,Professional,P040,Laptop Stand,Accessories,12500,S00865,9/2/2024,3,37500
+C0050,Customer 050,Setif,Algeria,Professional,P023,Jeans,Fashion,85000,S00866,6/21/2024,2,170000
+C0034,Customer 034,Tunis,Tunisia,Individual,P033,Phone Case,Accessories,5400,S00867,8/23/2024,1,5400
+C0016,Customer 016,Lyon,France,Professional,P030,Sportswear,Fashion,750,S00868,3/1/2024,1,750
+C0066,Customer 066,Constantine,Algeria,Corporate,P007,Webcam,Electronics,8900,S00869,6/8/2026,2,17800
+C0113,Customer 113,Biskra,Algeria,Individual,P034,Charger,Accessories,12500,S00870,5/8/2024,3,37500
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P016,Blender,Home,85000,S00871,3/4/2024,1,85000
+C0078,Customer 078,Paris,France,Individual,P011,Coffee Maker,Home,45000,S00872,4/21/2026,3,135000
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P034,Charger,Accessories,12500,S00873,3/21/2026,2,25000
+C0098,Customer 098,Constantine,Algeria,Student,P034,Charger,Accessories,12500,S00874,10/27/2025,1,12500
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P010,Mouse,Electronics,5400,S00875,7/28/2026,1,5400
+C0111,Customer 111,Tunis,Tunisia,Individual,P039,Travel Mug,Accessories,3900,S00876,1/3/2025,1,3900
+C0101,Customer 101,Sfax,Tunisia,Student,P003,Headphones,Electronics,22000,S00877,10/22/2024,4,88000
+C0030,Customer 030,Unknown,Algeria,Professional,P003,Headphones,Electronics,22000,S00878,12/10/2024,1,22000
+C0143,Customer 143,Lyon,France,Individual,P038,Water Bottle,Accessories,22000,S00879,6/1/2025,1,22000
+C0087,Customer 087,Setif,Algeria,Individual,P028,Shirt,Fashion,85000,S00880,8/24/2025,1,85000
+C0033,Customer 033,Paris,France,Individual,P006,Bluetooth Speaker,Electronics,22000,S00881,2/22/2025,2,44000
+C0051,Customer 051,Oran,Algeria,Individual,P019,Iron,Home,12500,S00882,7/6/2025,1,12500
+C0036,Customer 036,Setif,Algeria,Professional,P013,Desk Lamp,Home,750,S00883,5/22/2026,1,750
+C0107,Customer 107,Constantine,Algeria,Professional,P004,Smartwatch,Electronics,45000,S00884,10/2/2025,1,45000
+C0060,Customer 060,Constantine,Algeria,Individual,P008,Monitor,Electronics,1800,S00885,5/27/2025,2,3600
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P009,Keyboard,Electronics,85000,S00886,6/19/2025,4,340000
+C0089,Customer 089,Algiers,Algeria,Unknown,P040,Laptop Stand,Accessories,12500,S00887,11/18/2025,1,12500
+C0070,Customer 070,Tunis,Tunisia,Student,P024,Sneakers,Fashion,750,S00888,3/14/2026,1,750
+C0131,Customer 131,Annaba,Algeria,Individual,P034,Charger,Accessories,12500,S00889,6/10/2026,2,25000
+C0103,Customer 103,Algiers,Algeria,Individual,P016,Blender,Home,85000,S00890,7/4/2024,2,170000
+C0146,Customer 146,Batna,Algeria,Student,P018,Toaster,Home,45000,S00891,11/1/2025,1,45000
+C0015,Customer 015,Batna,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00892,5/5/2026,1,3900
+C0105,Customer 105,Algiers,Algeria,Individual,P022,Sweater,Fashion,750,S00893,8/17/2024,1,750
+C0120,Customer 120,Unknown,Algeria,Professional,P034,Charger,Accessories,12500,S00894,10/10/2024,1,12500
+C0028,Customer 028,Lyon,France,Professional,P014,Air Fryer,Home,45000,S00895,1/2/2026,1,45000
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P030,Sportswear,Fashion,750,S00896,2/27/2024,1,750
+C0022,Customer 022,Tizi Ouzou,Algeria,Student,P010,Mouse,Electronics,5400,S00897,1/24/2024,1,5400
+C0088,Customer 088,Annaba,Algeria,Student,P035,Notebook,Accessories,1200,S00898,7/28/2026,3,3600
+C0145,Customer 145,Oran,Algeria,Professional,P007,Webcam,Electronics,8900,S00899,1/19/2026,1,8900
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P001,Smartphone,Electronics,2500,S00900,6/1/2026,1,2500
+C0012,Customer 012,Constantine,Algeria,Individual,P033,Phone Case,Accessories,5400,S00901,10/25/2025,2,10800
+C0058,Customer 058,Lyon,France,Professional,P037,Desk Mat,Accessories,22000,S00902,4/27/2025,2,44000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P017,Fan,Home,12500,S00903,12/26/2024,2,25000
+C0019,Customer 019,Biskra,Algeria,Individual,P018,Toaster,Home,45000,S00904,12/3/2025,1,45000
+C0117,Customer 117,Oran,Algeria,Professional,P013,Desk Lamp,Home,750,S00905,7/26/2025,2,1500
+C0136,Customer 136,Paris,France,Individual,P001,Smartphone,Electronics,2500,S00906,11/1/2024,2,5000
+C0085,Customer 085,Setif,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S00907,1/10/2025,1,1200
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P026,Scarf,Fashion,1800,S00908,2/21/2024,1,1800
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P032,Power Bank,Accessories,85000,S00909,3/9/2026,2,170000
+C0068,Customer 068,Algiers,Algeria,Unknown,P028,Shirt,Fashion,85000,S00910,6/15/2024,3,255000
+C0104,Customer 104,Annaba,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00911,3/26/2026,1,3900
+C0029,Customer 029,Algiers,Algeria,Individual,P038,Water Bottle,Accessories,22000,S00912,2/24/2026,2,44000
+C0087,Customer 087,Setif,Algeria,Individual,P016,Blender,Home,85000,S00913,10/4/2024,1,85000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P017,Fan,Home,12500,S00914,7/30/2025,2,25000
+C0099,Customer 099,Constantine,Algeria,Individual,P019,Iron,Home,12500,S00915,5/20/2026,2,25000
+C0054,Customer 054,Batna,Algeria,Professional,P003,Headphones,Electronics,22000,S00916,5/14/2025,1,22000
+C0057,Customer 057,Biskra,Algeria,Student,P025,Backpack,Fashion,45000,S00917,8/29/2026,1,45000
+C0017,Customer 017,Tunis,Tunisia,Professional,P001,Smartphone,Electronics,2500,S00918,1/5/2025,1,2500
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P005,Tablet,Electronics,22000,S00919,4/29/2024,2,44000
+C0092,Customer 092,Batna,Algeria,Student,P028,Shirt,Fashion,85000,S00920,8/13/2024,1,85000
+C0120,Customer 120,Unknown,Algeria,Professional,P015,Electric Kettle,Home,1800,S00921,3/8/2025,1,1800
+C0007,Customer 007,Tunis,Tunisia,Student,P031,USB Cable,Accessories,8900,S00922,3/29/2024,2,17800
+C0079,Customer 079,Tunis,Tunisia,Student,P031,USB Cable,Accessories,8900,S00923,10/11/2026,1,8900
+C0131,Customer 131,Annaba,Algeria,Individual,P030,Sportswear,Fashion,750,S00924,7/15/2024,1,750
+C0104,Customer 104,Annaba,Algeria,Professional,P037,Desk Mat,Accessories,22000,S00925,3/20/2026,1,22000
+C0101,Customer 101,Sfax,Tunisia,Student,P001,Smartphone,Electronics,2500,S00926,4/28/2025,1,2500
+C0098,Customer 098,Constantine,Algeria,Student,P021,Jacket,Fashion,8900,S00927,12/19/2025,1,8900
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P005,Tablet,Electronics,22000,S00928,4/6/2024,1,22000
+C0053,Customer 053,Oran,Algeria,Professional,P001,Smartphone,Electronics,2500,S00929,4/20/2024,1,2500
+C0047,Customer 047,Algiers,Algeria,Student,P013,Desk Lamp,Home,750,S00930,6/25/2026,1,750
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P017,Fan,Home,12500,S00931,7/23/2025,2,25000
+C0109,Customer 109,Annaba,Algeria,Individual,P014,Air Fryer,Home,45000,S00932,12/26/2024,2,90000
+C0075,Customer 075,Unknown,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S00933,12/22/2024,1,1200
+C0129,Customer 129,Constantine,Algeria,Individual,P013,Desk Lamp,Home,750,S00934,1/21/2024,1,750
+C0004,Customer 004,Sfax,Tunisia,Individual,P030,Sportswear,Fashion,750,S00935,8/17/2025,4,3000
+C0015,Customer 015,Batna,Algeria,Professional,P032,Power Bank,Accessories,85000,S00936,7/1/2024,1,85000
+C0144,Customer 144,Sfax,Tunisia,Individual,P036,Pen Set,Accessories,1800,S00937,2/8/2026,1,1800
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P016,Blender,Home,85000,S00938,6/12/2024,1,85000
+C0123,Customer 123,Setif,Algeria,Corporate,P014,Air Fryer,Home,45000,S00939,6/10/2024,1,45000
+C0042,Customer 042,Tunis,Tunisia,Professional,P015,Electric Kettle,Home,1800,S00940,1/11/2025,2,3600
+C0038,Customer 038,Constantine,Algeria,Individual,P010,Mouse,Electronics,5400,S00941,6/30/2024,1,5400
+C0114,Customer 114,Batna,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S00942,1/31/2024,4,88000
+C0053,Customer 053,Oran,Algeria,Professional,P039,Travel Mug,Accessories,3900,S00943,10/30/2026,1,3900
+C0085,Customer 085,Setif,Algeria,Professional,P018,Toaster,Home,45000,S00944,4/22/2024,1,45000
+C0010,Customer 010,Sfax,Tunisia,Individual,P007,Webcam,Electronics,8900,S00945,6/28/2026,1,8900
+C0116,Customer 116,Algiers,Algeria,Professional,P034,Charger,Accessories,12500,S00946,12/26/2024,1,12500
+C0133,Customer 133,Constantine,Algeria,Professional,P011,Coffee Maker,Home,45000,S00947,8/26/2025,1,45000
+C0146,Customer 146,Batna,Algeria,Student,P039,Travel Mug,Accessories,3900,S00948,5/8/2026,2,7800
+C0032,Customer 032,Algiers,Algeria,Student,P014,Air Fryer,Home,45000,S00949,3/19/2025,3,135000
+C0070,Customer 070,Tunis,Tunisia,Student,P014,Air Fryer,Home,45000,S00950,10/18/2026,1,45000
+C0034,Customer 034,Tunis,Tunisia,Individual,P022,Sweater,Fashion,750,S00951,8/1/2026,1,750
+C0149,Customer 149,Annaba,Algeria,Individual,P018,Toaster,Home,45000,S00952,8/25/2026,1,45000
+C0007,Customer 007,Tunis,Tunisia,Student,P026,Scarf,Fashion,1800,S00953,12/9/2025,4,7200
+C0064,Customer 064,Setif,Algeria,Individual,P005,Tablet,Electronics,22000,S00954,6/27/2024,4,88000
+C0058,Customer 058,Lyon,France,Professional,P024,Sneakers,Fashion,750,S00955,12/5/2025,1,750
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P014,Air Fryer,Home,45000,S00956,7/30/2024,2,90000
+C0011,Customer 011,Sfax,Tunisia,Corporate,P014,Air Fryer,Home,45000,S00957,9/8/2026,3,135000
+C0138,Customer 138,Biskra,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S00958,3/17/2024,2,44000
+C0071,Customer 071,Oran,Algeria,Corporate,P008,Monitor,Electronics,1800,S00959,1/29/2026,4,7200
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P020,Storage Box,Home,45000,S00960,5/29/2024,1,45000
+C0037,Customer 037,Biskra,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S00961,10/7/2026,1,1200
+C0009,Customer 009,Unknown,Algeria,Individual,P035,Notebook,Accessories,1200,S00962,4/20/2024,1,1200
+C0112,Customer 112,Annaba,Algeria,Corporate,P009,Keyboard,Electronics,85000,S00963,9/12/2024,1,85000
+C0107,Customer 107,Constantine,Algeria,Professional,P035,Notebook,Accessories,1200,S00964,2/2/2026,1,1200
+C0009,Customer 009,Unknown,Algeria,Individual,P039,Travel Mug,Accessories,3900,S00965,4/13/2026,3,11700
+C0146,Customer 146,Batna,Algeria,Student,P019,Iron,Home,12500,S00966,6/14/2025,2,25000
+C0143,Customer 143,Lyon,France,Individual,P007,Webcam,Electronics,8900,S00967,2/27/2026,2,17800
+C0145,Customer 145,Oran,Algeria,Professional,P003,Headphones,Electronics,22000,S00968,3/7/2024,2,44000
+C0112,Customer 112,Annaba,Algeria,Corporate,P012,Vacuum Cleaner,Home,1200,S00969,3/16/2024,1,1200
+C0123,Customer 123,Setif,Algeria,Corporate,P025,Backpack,Fashion,45000,S00970,7/2/2025,1,45000
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional,P013,Desk Lamp,Home,750,S00971,11/24/2024,2,1500
+C0039,Customer 039,Algiers,Algeria,Individual,P016,Blender,Home,85000,S00972,8/6/2024,1,85000
+C0077,Customer 077,Batna,Algeria,Professional,P003,Headphones,Electronics,22000,S00973,4/24/2024,1,22000
+C0113,Customer 113,Biskra,Algeria,Individual,P001,Smartphone,Electronics,2500,S00974,7/21/2025,1,2500
+C0011,Customer 011,Sfax,Tunisia,Corporate,P027,Coat,Fashion,2500,S00975,9/9/2026,3,7500
+C0113,Customer 113,Biskra,Algeria,Individual,P003,Headphones,Electronics,22000,S00976,6/28/2024,1,22000
+C0136,Customer 136,Paris,France,Individual,P015,Electric Kettle,Home,1800,S00977,7/24/2026,1,1800
+C0145,Customer 145,Oran,Algeria,Professional,P014,Air Fryer,Home,45000,S00978,9/2/2026,1,45000
+C0147,Customer 147,Lyon,France,Individual,P005,Tablet,Electronics,22000,S00979,8/27/2025,2,44000
+C0131,Customer 131,Annaba,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S00980,4/29/2025,3,3600
+C0143,Customer 143,Lyon,France,Individual,P031,USB Cable,Accessories,8900,S00981,7/24/2025,1,8900
+C0065,Customer 065,Annaba,Algeria,Professional,P023,Jeans,Fashion,85000,S00982,5/6/2024,2,170000
+C0106,Customer 106,Paris,France,Student,P031,USB Cable,Accessories,8900,S00983,5/12/2024,5,44500
+C0103,Customer 103,Algiers,Algeria,Individual,P015,Electric Kettle,Home,1800,S00984,2/6/2025,1,1800
+C0020,Customer 020,Paris,France,Individual,P032,Power Bank,Accessories,85000,S00985,12/4/2025,1,85000
+C0065,Customer 065,Annaba,Algeria,Professional,P020,Storage Box,Home,45000,S00986,7/25/2026,1,45000
+C0088,Customer 088,Annaba,Algeria,Student,P027,Coat,Fashion,2500,S00987,2/25/2025,1,2500
+C0047,Customer 047,Algiers,Algeria,Student,P007,Webcam,Electronics,8900,S00988,10/21/2025,1,8900
+C0124,Customer 124,Tunis,Tunisia,Professional,P028,Shirt,Fashion,85000,S00989,10/29/2024,1,85000
+C0126,Customer 126,Setif,Algeria,Professional,P036,Pen Set,Accessories,1800,S00990,2/21/2025,1,1800
+C0059,Customer 059,Annaba,Algeria,Individual,P002,Laptop,Electronics,1200,S00991,4/30/2024,1,1200
+C0076,Customer 076,Constantine,Algeria,Individual,P024,Sneakers,Fashion,750,S00992,11/21/2024,1,750
+C0043,Customer 043,Paris,France,Individual,P034,Charger,Accessories,12500,S00993,5/20/2026,1,12500
+C0131,Customer 131,Annaba,Algeria,Individual,P033,Phone Case,Accessories,5400,S00994,8/31/2025,1,5400
+C0006,Customer 006,Annaba,Algeria,Corporate,P024,Sneakers,Fashion,750,S00995,11/30/2024,1,750
+C0034,Customer 034,Tunis,Tunisia,Individual,P003,Headphones,Electronics,22000,S00996,7/18/2025,1,22000
+C0086,Customer 086,Tunis,Tunisia,Student,P035,Notebook,Accessories,1200,S00997,10/16/2026,1,1200
+C0128,Customer 128,Biskra,Algeria,Individual,P029,Handbag,Fashion,1200,S00998,5/23/2025,1,1200
+C0020,Customer 020,Paris,France,Individual,P010,Mouse,Electronics,5400,S00999,10/28/2024,1,5400
+C0123,Customer 123,Setif,Algeria,Corporate,P037,Desk Mat,Accessories,22000,S01000,10/25/2026,1,22000
+C0111,Customer 111,Tunis,Tunisia,Individual,P029,Handbag,Fashion,1200,S01001,1/22/2024,1,1200
+C0141,Customer 141,Algiers,Algeria,Student,P006,Bluetooth Speaker,Electronics,22000,S01002,9/15/2026,2,44000
+C0133,Customer 133,Constantine,Algeria,Professional,P007,Webcam,Electronics,8900,S01003,4/1/2024,3,26700
+C0148,Customer 148,Oran,Algeria,Individual,P022,Sweater,Fashion,750,S01004,11/26/2025,1,750
+C0144,Customer 144,Sfax,Tunisia,Individual,P027,Coat,Fashion,2500,S01005,2/6/2025,3,7500
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01006,11/29/2025,2,25000
+C0130,Customer 130,Paris,France,Professional,P015,Electric Kettle,Home,1800,S01007,7/7/2026,1,1800
+C0109,Customer 109,Annaba,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01008,5/23/2026,1,22000
+C0075,Customer 075,Unknown,Algeria,Student,P027,Coat,Fashion,2500,S01009,9/10/2026,1,2500
+C0050,Customer 050,Setif,Algeria,Professional,P004,Smartwatch,Electronics,45000,S01010,3/14/2025,1,45000
+C0042,Customer 042,Tunis,Tunisia,Professional,P034,Charger,Accessories,12500,S01011,7/22/2026,2,25000
+C0075,Customer 075,Unknown,Algeria,Student,P040,Laptop Stand,Accessories,12500,S01012,9/21/2026,2,25000
+C0131,Customer 131,Annaba,Algeria,Individual,P001,Smartphone,Electronics,2500,S01013,11/27/2024,1,2500
+C0132,Customer 132,Lyon,France,Student,P025,Backpack,Fashion,45000,S01014,8/1/2024,1,45000
+C0019,Customer 019,Biskra,Algeria,Individual,P031,USB Cable,Accessories,8900,S01015,6/7/2024,1,8900
+C0026,Customer 026,Batna,Algeria,Individual,P029,Handbag,Fashion,1200,S01016,5/27/2026,1,1200
+C0108,Customer 108,Constantine,Algeria,Individual,P026,Scarf,Fashion,1800,S01017,8/27/2026,1,1800
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P019,Iron,Home,12500,S01018,10/10/2026,1,12500
+C0079,Customer 079,Tunis,Tunisia,Student,P025,Backpack,Fashion,45000,S01019,12/27/2024,1,45000
+C0116,Customer 116,Algiers,Algeria,Professional,P033,Phone Case,Accessories,5400,S01020,3/22/2025,1,5400
+C0129,Customer 129,Constantine,Algeria,Individual,P019,Iron,Home,12500,S01021,6/7/2026,1,12500
+C0087,Customer 087,Setif,Algeria,Individual,P004,Smartwatch,Electronics,45000,S01022,8/7/2024,1,45000
+C0144,Customer 144,Sfax,Tunisia,Individual,P010,Mouse,Electronics,5400,S01023,11/28/2024,3,16200
+C0002,Customer 002,Annaba,Algeria,Student,P029,Handbag,Fashion,1200,S01024,3/19/2025,3,3600
+C0118,Customer 118,Sfax,Tunisia,Individual,P004,Smartwatch,Electronics,45000,S01025,3/10/2026,1,45000
+C0016,Customer 016,Lyon,France,Professional,P001,Smartphone,Electronics,2500,S01026,3/5/2026,2,5000
+C0014,Customer 014,Setif,Algeria,Unknown,P017,Fan,Home,12500,S01027,10/10/2026,1,12500
+C0038,Customer 038,Constantine,Algeria,Individual,P002,Laptop,Electronics,1200,S01028,7/14/2025,1,1200
+C0143,Customer 143,Lyon,France,Individual,P035,Notebook,Accessories,1200,S01029,2/23/2025,2,2400
+C0007,Customer 007,Tunis,Tunisia,Student,P001,Smartphone,Electronics,2500,S01030,7/18/2025,3,7500
+C0127,Customer 127,Oran,Algeria,Individual,P030,Sportswear,Fashion,750,S01031,12/20/2024,2,1500
+C0033,Customer 033,Paris,France,Individual,P040,Laptop Stand,Accessories,12500,S01032,5/8/2025,3,37500
+C0086,Customer 086,Tunis,Tunisia,Student,P034,Charger,Accessories,12500,S01033,10/15/2025,1,12500
+C0001,Customer 001,Biskra,Algeria,Individual,P018,Toaster,Home,45000,S01034,8/11/2026,1,45000
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P018,Toaster,Home,45000,S01035,6/8/2025,1,45000
+C0020,Customer 020,Paris,France,Individual,P035,Notebook,Accessories,1200,S01036,10/3/2026,1,1200
+C0058,Customer 058,Lyon,France,Professional,P016,Blender,Home,85000,S01037,2/8/2026,1,85000
+C0109,Customer 109,Annaba,Algeria,Individual,P034,Charger,Accessories,12500,S01038,3/26/2025,1,12500
+C0027,Customer 027,Batna,Algeria,Student,P017,Fan,Home,12500,S01039,10/26/2026,1,12500
+C0142,Customer 142,Annaba,Algeria,Professional,P021,Jacket,Fashion,8900,S01040,3/15/2025,1,8900
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P026,Scarf,Fashion,1800,S01041,9/29/2024,1,1800
+C0123,Customer 123,Setif,Algeria,Corporate,P013,Desk Lamp,Home,750,S01042,10/7/2024,1,750
+C0008,Customer 008,Lyon,France,Individual,P021,Jacket,Fashion,8900,S01043,12/28/2025,2,17800
+C0109,Customer 109,Annaba,Algeria,Individual,P037,Desk Mat,Accessories,22000,S01044,12/29/2024,1,22000
+C0139,Customer 139,Annaba,Algeria,Individual,P026,Scarf,Fashion,1800,S01045,2/16/2026,2,3600
+C0009,Customer 009,Unknown,Algeria,Individual,P019,Iron,Home,12500,S01046,4/20/2026,1,12500
+C0002,Customer 002,Annaba,Algeria,Student,P039,Travel Mug,Accessories,3900,S01047,12/24/2025,3,11700
+C0138,Customer 138,Biskra,Algeria,Individual,P020,Storage Box,Home,45000,S01048,10/2/2025,1,45000
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P022,Sweater,Fashion,750,S01049,1/6/2026,1,750
+C0032,Customer 032,Algiers,Algeria,Student,P034,Charger,Accessories,12500,S01050,8/1/2025,1,12500
+C0106,Customer 106,Paris,France,Student,P004,Smartwatch,Electronics,45000,S01051,5/3/2025,1,45000
+C0066,Customer 066,Constantine,Algeria,Corporate,P012,Vacuum Cleaner,Home,1200,S01052,6/30/2024,3,3600
+C0116,Customer 116,Algiers,Algeria,Professional,P008,Monitor,Electronics,1800,S01053,8/3/2024,3,5400
+C0117,Customer 117,Oran,Algeria,Professional,P030,Sportswear,Fashion,750,S01054,10/25/2024,1,750
+C0026,Customer 026,Batna,Algeria,Individual,P031,USB Cable,Accessories,8900,S01055,4/23/2025,1,8900
+C0148,Customer 148,Oran,Algeria,Individual,P033,Phone Case,Accessories,5400,S01056,11/23/2025,3,16200
+C0032,Customer 032,Algiers,Algeria,Student,P023,Jeans,Fashion,85000,S01057,8/2/2024,1,85000
+C0132,Customer 132,Lyon,France,Student,P025,Backpack,Fashion,45000,S01058,1/20/2025,1,45000
+C0109,Customer 109,Annaba,Algeria,Individual,P007,Webcam,Electronics,8900,S01059,3/6/2025,1,8900
+C0145,Customer 145,Oran,Algeria,Professional,P005,Tablet,Electronics,22000,S01060,2/2/2026,2,44000
+C0049,Customer 049,Oran,Algeria,Individual,P005,Tablet,Electronics,22000,S01061,10/20/2025,1,22000
+C0093,Customer 093,Paris,France,Individual,P014,Air Fryer,Home,45000,S01062,8/30/2026,1,45000
+C0126,Customer 126,Setif,Algeria,Professional,P003,Headphones,Electronics,22000,S01063,10/14/2024,3,66000
+C0067,Customer 067,Tunis,Tunisia,Individual,P012,Vacuum Cleaner,Home,1200,S01064,11/18/2025,1,1200
+C0125,Customer 125,Sfax,Tunisia,Corporate,P012,Vacuum Cleaner,Home,1200,S01065,7/19/2024,2,2400
+C0071,Customer 071,Oran,Algeria,Corporate,P016,Blender,Home,85000,S01066,11/2/2024,1,85000
+C0044,Customer 044,Batna,Algeria,Individual,P036,Pen Set,Accessories,1800,S01067,12/3/2024,2,3600
+C0063,Customer 063,Sfax,Tunisia,Student,P017,Fan,Home,12500,S01068,6/10/2025,1,12500
+C0089,Customer 089,Algiers,Algeria,Unknown,P021,Jacket,Fashion,8900,S01069,3/2/2025,1,8900
+C0101,Customer 101,Sfax,Tunisia,Student,P004,Smartwatch,Electronics,45000,S01070,9/27/2026,1,45000
+C0086,Customer 086,Tunis,Tunisia,Student,P020,Storage Box,Home,45000,S01071,7/17/2024,4,180000
+C0093,Customer 093,Paris,France,Individual,P037,Desk Mat,Accessories,22000,S01072,6/11/2025,1,22000
+C0034,Customer 034,Tunis,Tunisia,Individual,P030,Sportswear,Fashion,750,S01073,10/7/2024,1,750
+C0031,Customer 031,Lyon,France,Student,P002,Laptop,Electronics,1200,S01074,3/15/2025,1,1200
+C0146,Customer 146,Batna,Algeria,Student,P038,Water Bottle,Accessories,22000,S01075,8/26/2024,4,88000
+C0055,Customer 055,Paris,France,Professional,P004,Smartwatch,Electronics,45000,S01076,10/21/2024,2,90000
+C0047,Customer 047,Algiers,Algeria,Student,P010,Mouse,Electronics,5400,S01077,11/24/2025,3,16200
+C0147,Customer 147,Lyon,France,Individual,P008,Monitor,Electronics,1800,S01078,10/26/2024,1,1800
+C0017,Customer 017,Tunis,Tunisia,Professional,P017,Fan,Home,12500,S01079,4/21/2025,2,25000
+C0037,Customer 037,Biskra,Algeria,Individual,P018,Toaster,Home,45000,S01080,9/15/2025,2,90000
+C0123,Customer 123,Setif,Algeria,Corporate,P017,Fan,Home,12500,S01081,10/6/2024,1,12500
+C0065,Customer 065,Annaba,Algeria,Professional,P011,Coffee Maker,Home,45000,S01082,7/12/2025,1,45000
+C0097,Customer 097,Biskra,Algeria,Individual,P009,Keyboard,Electronics,85000,S01083,11/15/2024,5,425000
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P035,Notebook,Accessories,1200,S01084,3/26/2025,1,1200
+C0085,Customer 085,Setif,Algeria,Professional,P015,Electric Kettle,Home,1800,S01085,11/11/2024,1,1800
+C0023,Customer 023,Setif,Algeria,Professional,P002,Laptop,Electronics,1200,S01086,6/30/2025,1,1200
+C0107,Customer 107,Constantine,Algeria,Professional,P001,Smartphone,Electronics,2500,S01087,8/9/2025,3,7500
+C0126,Customer 126,Setif,Algeria,Professional,P005,Tablet,Electronics,22000,S01088,5/23/2026,2,44000
+C0036,Customer 036,Setif,Algeria,Professional,P017,Fan,Home,12500,S01089,4/11/2026,4,50000
+C0070,Customer 070,Tunis,Tunisia,Student,P020,Storage Box,Home,45000,S01090,7/18/2025,1,45000
+C0146,Customer 146,Batna,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S01091,9/14/2026,1,1200
+C0035,Customer 035,Setif,Algeria,Professional,P021,Jacket,Fashion,8900,S01092,8/1/2026,1,8900
+C0085,Customer 085,Setif,Algeria,Professional,P038,Water Bottle,Accessories,22000,S01093,4/4/2026,1,22000
+C0037,Customer 037,Biskra,Algeria,Individual,P029,Handbag,Fashion,1200,S01094,2/12/2026,3,3600
+C0101,Customer 101,Sfax,Tunisia,Student,P027,Coat,Fashion,2500,S01095,8/12/2026,1,2500
+C0075,Customer 075,Unknown,Algeria,Student,P013,Desk Lamp,Home,750,S01096,6/18/2026,1,750
+C0026,Customer 026,Batna,Algeria,Individual,P014,Air Fryer,Home,45000,S01097,4/16/2024,1,45000
+C0063,Customer 063,Sfax,Tunisia,Student,P035,Notebook,Accessories,1200,S01098,6/14/2025,3,3600
+C0002,Customer 002,Annaba,Algeria,Student,P009,Keyboard,Electronics,85000,S01099,4/17/2024,1,85000
+C0034,Customer 034,Tunis,Tunisia,Individual,P017,Fan,Home,12500,S01100,2/20/2025,4,50000
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P026,Scarf,Fashion,1800,S01101,1/1/2025,2,3600
+C0132,Customer 132,Lyon,France,Student,P003,Headphones,Electronics,22000,S01102,6/23/2026,1,22000
+C0075,Customer 075,Unknown,Algeria,Student,P016,Blender,Home,85000,S01103,12/27/2024,1,85000
+C0134,Customer 134,Oran,Algeria,Individual,P011,Coffee Maker,Home,45000,S01104,11/9/2024,2,90000
+C0114,Customer 114,Batna,Algeria,Professional,P033,Phone Case,Accessories,5400,S01105,12/7/2025,1,5400
+C0133,Customer 133,Constantine,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S01106,7/6/2025,2,2400
+C0075,Customer 075,Unknown,Algeria,Student,P010,Mouse,Electronics,5400,S01107,4/11/2026,3,16200
+C0131,Customer 131,Annaba,Algeria,Individual,P017,Fan,Home,12500,S01108,10/28/2026,1,12500
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P034,Charger,Accessories,12500,S01109,8/29/2025,1,12500
+C0136,Customer 136,Paris,France,Individual,P014,Air Fryer,Home,45000,S01110,2/5/2025,2,90000
+C0031,Customer 031,Lyon,France,Student,P021,Jacket,Fashion,8900,S01111,5/10/2026,1,8900
+C0050,Customer 050,Setif,Algeria,Professional,P022,Sweater,Fashion,750,S01112,3/25/2025,3,2250
+C0008,Customer 008,Lyon,France,Individual,P031,USB Cable,Accessories,8900,S01113,6/9/2024,2,17800
+C0055,Customer 055,Paris,France,Professional,P002,Laptop,Electronics,1200,S01114,4/17/2024,1,1200
+C0002,Customer 002,Annaba,Algeria,Student,P001,Smartphone,Electronics,2500,S01115,3/1/2026,1,2500
+C0042,Customer 042,Tunis,Tunisia,Professional,P034,Charger,Accessories,12500,S01116,6/11/2024,4,50000
+C0004,Customer 004,Sfax,Tunisia,Individual,P011,Coffee Maker,Home,45000,S01117,9/19/2024,1,45000
+C0132,Customer 132,Lyon,France,Student,P011,Coffee Maker,Home,45000,S01118,7/31/2025,1,45000
+C0028,Customer 028,Lyon,France,Professional,P018,Toaster,Home,45000,S01119,10/22/2024,2,90000
+C0132,Customer 132,Lyon,France,Student,P029,Handbag,Fashion,1200,S01120,9/30/2024,2,2400
+C0065,Customer 065,Annaba,Algeria,Professional,P037,Desk Mat,Accessories,22000,S01121,9/18/2026,1,22000
+C0018,Customer 018,Sfax,Tunisia,Student,P031,USB Cable,Accessories,8900,S01122,9/16/2026,3,26700
+C0150,Customer 150,Setif,Algeria,Student,P021,Jacket,Fashion,8900,S01123,1/20/2025,1,8900
+C0032,Customer 032,Algiers,Algeria,Student,P022,Sweater,Fashion,750,S01124,6/5/2026,2,1500
+C0024,Customer 024,Paris,France,Professional,P028,Shirt,Fashion,85000,S01125,10/24/2024,1,85000
+C0101,Customer 101,Sfax,Tunisia,Student,P026,Scarf,Fashion,1800,S01126,12/26/2025,1,1800
+C0130,Customer 130,Paris,France,Professional,P003,Headphones,Electronics,22000,S01127,6/6/2026,1,22000
+C0066,Customer 066,Constantine,Algeria,Corporate,P008,Monitor,Electronics,1800,S01128,11/17/2024,3,5400
+C0135,Customer 135,Setif,Algeria,Individual,P009,Keyboard,Electronics,85000,S01129,7/2/2026,1,85000
+C0087,Customer 087,Setif,Algeria,Individual,P024,Sneakers,Fashion,750,S01130,6/22/2024,1,750
+C0023,Customer 023,Setif,Algeria,Professional,P019,Iron,Home,12500,S01131,3/16/2025,1,12500
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P026,Scarf,Fashion,1800,S01132,11/13/2025,2,3600
+C0053,Customer 053,Oran,Algeria,Professional,P007,Webcam,Electronics,8900,S01133,1/6/2025,1,8900
+C0034,Customer 034,Tunis,Tunisia,Individual,P010,Mouse,Electronics,5400,S01134,12/4/2024,2,10800
+C0011,Customer 011,Sfax,Tunisia,Corporate,P034,Charger,Accessories,12500,S01135,5/25/2024,1,12500
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P034,Charger,Accessories,12500,S01136,1/13/2025,1,12500
+C0022,Customer 022,Tizi Ouzou,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S01137,7/13/2024,1,1200
+C0077,Customer 077,Batna,Algeria,Professional,P003,Headphones,Electronics,22000,S01138,4/4/2026,1,22000
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01139,12/21/2025,2,25000
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P031,USB Cable,Accessories,8900,S01140,5/25/2026,1,8900
+C0016,Customer 016,Lyon,France,Professional,P023,Jeans,Fashion,85000,S01141,10/23/2025,1,85000
+C0009,Customer 009,Unknown,Algeria,Individual,P018,Toaster,Home,45000,S01142,5/25/2025,1,45000
+C0150,Customer 150,Setif,Algeria,Student,P026,Scarf,Fashion,1800,S01143,6/17/2026,2,3600
+C0123,Customer 123,Setif,Algeria,Corporate,P030,Sportswear,Fashion,750,S01144,5/15/2026,1,750
+C0049,Customer 049,Oran,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01145,6/16/2024,1,22000
+C0127,Customer 127,Oran,Algeria,Individual,P001,Smartphone,Electronics,2500,S01146,6/18/2026,1,2500
+C0123,Customer 123,Setif,Algeria,Corporate,P004,Smartwatch,Electronics,45000,S01147,3/20/2026,2,90000
+C0119,Customer 119,Constantine,Algeria,Individual,P008,Monitor,Electronics,1800,S01148,1/11/2026,3,5400
+C0085,Customer 085,Setif,Algeria,Professional,P023,Jeans,Fashion,85000,S01149,3/1/2024,2,170000
+C0052,Customer 052,Algiers,Algeria,Professional,P029,Handbag,Fashion,1200,S01150,3/4/2026,1,1200
+C0006,Customer 006,Annaba,Algeria,Corporate,P016,Blender,Home,85000,S01151,8/31/2024,1,85000
+C0028,Customer 028,Lyon,France,Professional,P031,USB Cable,Accessories,8900,S01152,7/4/2025,1,8900
+C0057,Customer 057,Biskra,Algeria,Student,P018,Toaster,Home,45000,S01153,11/19/2025,1,45000
+C0013,Customer 013,Batna,Algeria,Professional,P036,Pen Set,Accessories,1800,S01154,10/13/2025,2,3600
+C0147,Customer 147,Lyon,France,Individual,P033,Phone Case,Accessories,5400,S01155,1/9/2026,3,16200
+C0118,Customer 118,Sfax,Tunisia,Individual,P020,Storage Box,Home,45000,S01156,3/13/2024,1,45000
+C0057,Customer 057,Biskra,Algeria,Student,P010,Mouse,Electronics,5400,S01157,3/7/2025,1,5400
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P001,Smartphone,Electronics,2500,S01158,3/17/2024,1,2500
+C0072,Customer 072,Batna,Algeria,Individual,P003,Headphones,Electronics,22000,S01159,1/6/2025,3,66000
+C0028,Customer 028,Lyon,France,Professional,P008,Monitor,Electronics,1800,S01160,9/24/2026,1,1800
+C0031,Customer 031,Lyon,France,Student,P011,Coffee Maker,Home,45000,S01161,11/10/2024,1,45000
+C0027,Customer 027,Batna,Algeria,Student,P022,Sweater,Fashion,750,S01162,6/23/2024,1,750
+C0078,Customer 078,Paris,France,Individual,P011,Coffee Maker,Home,45000,S01163,11/2/2025,3,135000
+C0106,Customer 106,Paris,France,Student,P029,Handbag,Fashion,1200,S01164,4/25/2024,1,1200
+C0062,Customer 062,Oran,Algeria,Individual,P017,Fan,Home,12500,S01165,10/4/2024,2,25000
+C0006,Customer 006,Annaba,Algeria,Corporate,P012,Vacuum Cleaner,Home,1200,S01166,5/30/2024,2,2400
+C0040,Customer 040,Tunis,Tunisia,Individual,P011,Coffee Maker,Home,45000,S01167,3/5/2026,1,45000
+C0075,Customer 075,Unknown,Algeria,Student,P017,Fan,Home,12500,S01168,5/22/2024,1,12500
+C0088,Customer 088,Annaba,Algeria,Student,P003,Headphones,Electronics,22000,S01169,2/1/2024,1,22000
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P006,Bluetooth Speaker,Electronics,22000,S01170,1/29/2026,3,66000
+C0143,Customer 143,Lyon,France,Individual,P028,Shirt,Fashion,85000,S01171,7/29/2025,1,85000
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01172,1/2/2026,1,12500
+C0018,Customer 018,Sfax,Tunisia,Student,P004,Smartwatch,Electronics,45000,S01173,5/9/2025,2,90000
+C0047,Customer 047,Algiers,Algeria,Student,P036,Pen Set,Accessories,1800,S01174,9/24/2024,1,1800
+C0021,Customer 021,Batna,Algeria,Professional,P001,Smartphone,Electronics,2500,S01175,3/6/2026,3,7500
+C0114,Customer 114,Batna,Algeria,Professional,P026,Scarf,Fashion,1800,S01176,1/10/2024,1,1800
+C0055,Customer 055,Paris,France,Professional,P038,Water Bottle,Accessories,22000,S01177,4/4/2025,2,44000
+C0131,Customer 131,Annaba,Algeria,Individual,P010,Mouse,Electronics,5400,S01178,1/2/2025,2,10800
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P005,Tablet,Electronics,22000,S01179,1/25/2026,1,22000
+C0123,Customer 123,Setif,Algeria,Corporate,P018,Toaster,Home,45000,S01180,2/11/2026,1,45000
+C0127,Customer 127,Oran,Algeria,Individual,P021,Jacket,Fashion,8900,S01181,7/23/2026,1,8900
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P011,Coffee Maker,Home,45000,S01182,1/2/2026,4,180000
+C0011,Customer 011,Sfax,Tunisia,Corporate,P005,Tablet,Electronics,22000,S01183,5/25/2025,1,22000
+C0066,Customer 066,Constantine,Algeria,Corporate,P021,Jacket,Fashion,8900,S01184,3/12/2025,3,26700
+C0146,Customer 146,Batna,Algeria,Student,P023,Jeans,Fashion,85000,S01185,5/23/2025,2,170000
+C0004,Customer 004,Sfax,Tunisia,Individual,P017,Fan,Home,12500,S01186,7/30/2026,1,12500
+C0141,Customer 141,Algiers,Algeria,Student,P035,Notebook,Accessories,1200,S01187,8/7/2025,2,2400
+C0084,Customer 084,Biskra,Algeria,Individual,P017,Fan,Home,12500,S01188,10/16/2024,2,25000
+C0147,Customer 147,Lyon,France,Individual,P026,Scarf,Fashion,1800,S01189,8/17/2024,3,5400
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P008,Monitor,Electronics,1800,S01190,4/1/2026,1,1800
+C0147,Customer 147,Lyon,France,Individual,P013,Desk Lamp,Home,750,S01191,8/22/2026,1,750
+C0116,Customer 116,Algiers,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01192,9/10/2025,3,66000
+C0109,Customer 109,Annaba,Algeria,Individual,P014,Air Fryer,Home,45000,S01193,2/19/2024,1,45000
+C0099,Customer 099,Constantine,Algeria,Individual,P002,Laptop,Electronics,1200,S01194,10/13/2025,1,1200
+C0107,Customer 107,Constantine,Algeria,Professional,P019,Iron,Home,12500,S01195,5/17/2026,1,12500
+C0018,Customer 018,Sfax,Tunisia,Student,P015,Electric Kettle,Home,1800,S01196,7/24/2026,3,5400
+C0085,Customer 085,Setif,Algeria,Professional,P020,Storage Box,Home,45000,S01197,6/1/2025,4,180000
+C0112,Customer 112,Annaba,Algeria,Corporate,P037,Desk Mat,Accessories,22000,S01198,10/16/2026,2,44000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P013,Desk Lamp,Home,750,S01199,10/15/2024,4,3000
+C0053,Customer 053,Oran,Algeria,Professional,P034,Charger,Accessories,12500,S01200,12/8/2024,1,12500
+C0020,Customer 020,Paris,France,Individual,P037,Desk Mat,Accessories,22000,S01201,8/21/2026,3,66000
+C0052,Customer 052,Algiers,Algeria,Professional,P019,Iron,Home,12500,S01202,5/31/2024,1,12500
+C0040,Customer 040,Tunis,Tunisia,Individual,P028,Shirt,Fashion,85000,S01203,12/17/2025,2,170000
+C0049,Customer 049,Oran,Algeria,Individual,P013,Desk Lamp,Home,750,S01204,1/27/2026,3,2250
+C0127,Customer 127,Oran,Algeria,Individual,P034,Charger,Accessories,12500,S01205,4/10/2026,1,12500
+C0097,Customer 097,Biskra,Algeria,Individual,P019,Iron,Home,12500,S01206,2/12/2026,1,12500
+C0128,Customer 128,Biskra,Algeria,Individual,P005,Tablet,Electronics,22000,S01207,5/1/2024,5,110000
+C0063,Customer 063,Sfax,Tunisia,Student,P018,Toaster,Home,45000,S01208,5/15/2024,2,90000
+C0097,Customer 097,Biskra,Algeria,Individual,P011,Coffee Maker,Home,45000,S01209,7/26/2026,1,45000
+C0113,Customer 113,Biskra,Algeria,Individual,P021,Jacket,Fashion,8900,S01210,7/2/2026,1,8900
+C0047,Customer 047,Algiers,Algeria,Student,P006,Bluetooth Speaker,Electronics,22000,S01211,4/23/2025,2,44000
+C0059,Customer 059,Annaba,Algeria,Individual,P019,Iron,Home,12500,S01212,2/19/2025,1,12500
+C0113,Customer 113,Biskra,Algeria,Individual,P039,Travel Mug,Accessories,3900,S01213,1/26/2026,2,7800
+C0150,Customer 150,Setif,Algeria,Student,P032,Power Bank,Accessories,85000,S01214,8/25/2026,2,170000
+C0063,Customer 063,Sfax,Tunisia,Student,P034,Charger,Accessories,12500,S01215,6/11/2026,5,62500
+C0097,Customer 097,Biskra,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S01216,8/27/2026,2,44000
+C0067,Customer 067,Tunis,Tunisia,Individual,P015,Electric Kettle,Home,1800,S01217,9/2/2025,2,3600
+C0132,Customer 132,Lyon,France,Student,P029,Handbag,Fashion,1200,S01218,2/13/2025,1,1200
+C0104,Customer 104,Annaba,Algeria,Professional,P021,Jacket,Fashion,8900,S01219,9/21/2026,1,8900
+C0093,Customer 093,Paris,France,Individual,P031,USB Cable,Accessories,8900,S01220,12/14/2025,1,8900
+C0142,Customer 142,Annaba,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S01221,7/31/2025,1,1200
+C0026,Customer 026,Batna,Algeria,Individual,P021,Jacket,Fashion,8900,S01222,12/23/2025,1,8900
+C0109,Customer 109,Annaba,Algeria,Individual,P017,Fan,Home,12500,S01223,10/20/2024,1,12500
+C0093,Customer 093,Paris,France,Individual,P002,Laptop,Electronics,1200,S01224,3/24/2024,1,1200
+C0130,Customer 130,Paris,France,Professional,P015,Electric Kettle,Home,1800,S01225,2/3/2024,1,1800
+C0066,Customer 066,Constantine,Algeria,Corporate,P036,Pen Set,Accessories,1800,S01226,1/11/2026,1,1800
+C0023,Customer 023,Setif,Algeria,Professional,P038,Water Bottle,Accessories,22000,S01227,2/2/2026,2,44000
+C0017,Customer 017,Tunis,Tunisia,Professional,P024,Sneakers,Fashion,750,S01228,7/16/2026,5,3750
+C0095,Customer 095,Paris,France,Individual,P031,USB Cable,Accessories,8900,S01229,12/4/2025,1,8900
+C0150,Customer 150,Setif,Algeria,Student,P018,Toaster,Home,45000,S01230,5/22/2024,1,45000
+C0007,Customer 007,Tunis,Tunisia,Student,P031,USB Cable,Accessories,8900,S01231,7/11/2024,3,26700
+C0141,Customer 141,Algiers,Algeria,Student,P010,Mouse,Electronics,5400,S01232,11/19/2024,1,5400
+C0063,Customer 063,Sfax,Tunisia,Student,P034,Charger,Accessories,12500,S01233,5/16/2025,2,25000
+C0059,Customer 059,Annaba,Algeria,Individual,P010,Mouse,Electronics,5400,S01234,5/28/2026,1,5400
+C0071,Customer 071,Oran,Algeria,Corporate,P016,Blender,Home,85000,S01235,9/8/2025,1,85000
+C0134,Customer 134,Oran,Algeria,Individual,P026,Scarf,Fashion,1800,S01236,5/2/2025,1,1800
+C0134,Customer 134,Oran,Algeria,Individual,P003,Headphones,Electronics,22000,S01237,7/6/2025,1,22000
+C0023,Customer 023,Setif,Algeria,Professional,P018,Toaster,Home,45000,S01238,1/13/2024,2,90000
+C0117,Customer 117,Oran,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01239,4/28/2025,1,22000
+C0020,Customer 020,Paris,France,Individual,P017,Fan,Home,12500,S01240,9/16/2025,1,12500
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P015,Electric Kettle,Home,1800,S01241,1/22/2025,1,1800
+C0007,Customer 007,Tunis,Tunisia,Student,P038,Water Bottle,Accessories,22000,S01242,7/26/2024,2,44000
+C0028,Customer 028,Lyon,France,Professional,P024,Sneakers,Fashion,750,S01243,11/17/2025,1,750
+C0002,Customer 002,Annaba,Algeria,Student,P029,Handbag,Fashion,1200,S01244,11/27/2024,1,1200
+C0107,Customer 107,Constantine,Algeria,Professional,P030,Sportswear,Fashion,750,S01245,6/27/2025,1,750
+C0087,Customer 087,Setif,Algeria,Individual,P039,Travel Mug,Accessories,3900,S01246,1/14/2026,1,3900
+C0120,Customer 120,Unknown,Algeria,Professional,P039,Travel Mug,Accessories,3900,S01247,2/24/2024,2,7800
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional,P017,Fan,Home,12500,S01248,2/2/2026,1,12500
+C0112,Customer 112,Annaba,Algeria,Corporate,P009,Keyboard,Electronics,85000,S01249,6/30/2024,1,85000
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S01250,8/14/2024,1,1200
+C0093,Customer 093,Paris,France,Individual,P006,Bluetooth Speaker,Electronics,22000,S01251,4/25/2026,1,22000
+C0026,Customer 026,Batna,Algeria,Individual,P003,Headphones,Electronics,22000,S01252,11/21/2024,5,110000
+C0014,Customer 014,Setif,Algeria,Unknown,P021,Jacket,Fashion,8900,S01253,8/25/2024,1,8900
+C0129,Customer 129,Constantine,Algeria,Individual,P003,Headphones,Electronics,22000,S01254,10/19/2024,1,22000
+C0077,Customer 077,Batna,Algeria,Professional,P011,Coffee Maker,Home,45000,S01255,8/30/2025,2,90000
+C0148,Customer 148,Oran,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S01256,11/5/2025,2,44000
+C0014,Customer 014,Setif,Algeria,Unknown,P021,Jacket,Fashion,8900,S01257,10/2/2025,1,8900
+C0145,Customer 145,Oran,Algeria,Professional,P013,Desk Lamp,Home,750,S01258,2/15/2024,1,750
+C0120,Customer 120,Unknown,Algeria,Professional,P017,Fan,Home,12500,S01259,10/8/2024,1,12500
+C0115,Customer 115,Tunis,Tunisia,Professional,P013,Desk Lamp,Home,750,S01260,1/16/2024,2,1500
+C0143,Customer 143,Lyon,France,Individual,P016,Blender,Home,85000,S01261,6/17/2024,1,85000
+C0055,Customer 055,Paris,France,Professional,P034,Charger,Accessories,12500,S01262,1/20/2025,1,12500
+C0009,Customer 009,Unknown,Algeria,Individual,P027,Coat,Fashion,2500,S01263,12/26/2025,1,2500
+C0083,Customer 083,Batna,Algeria,Student,P024,Sneakers,Fashion,750,S01264,9/1/2026,2,1500
+C0057,Customer 057,Biskra,Algeria,Student,P001,Smartphone,Electronics,2500,S01265,8/26/2024,1,2500
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P010,Mouse,Electronics,5400,S01266,5/27/2026,1,5400
+C0044,Customer 044,Batna,Algeria,Individual,P024,Sneakers,Fashion,750,S01267,7/26/2025,2,1500
+C0021,Customer 021,Batna,Algeria,Professional,P027,Coat,Fashion,2500,S01268,10/28/2026,2,5000
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P025,Backpack,Fashion,45000,S01269,6/9/2026,1,45000
+C0004,Customer 004,Sfax,Tunisia,Individual,P002,Laptop,Electronics,1200,S01270,5/2/2024,1,1200
+C0129,Customer 129,Constantine,Algeria,Individual,P027,Coat,Fashion,2500,S01271,12/23/2024,2,5000
+C0114,Customer 114,Batna,Algeria,Professional,P010,Mouse,Electronics,5400,S01272,8/14/2024,4,21600
+C0001,Customer 001,Biskra,Algeria,Individual,P035,Notebook,Accessories,1200,S01273,9/6/2024,1,1200
+C0144,Customer 144,Sfax,Tunisia,Individual,P030,Sportswear,Fashion,750,S01274,8/9/2025,1,750
+C0031,Customer 031,Lyon,France,Student,P008,Monitor,Electronics,1800,S01275,1/24/2026,1,1800
+C0058,Customer 058,Lyon,France,Professional,P040,Laptop Stand,Accessories,12500,S01276,5/1/2026,1,12500
+C0084,Customer 084,Biskra,Algeria,Individual,P005,Tablet,Electronics,22000,S01277,9/18/2024,1,22000
+C0136,Customer 136,Paris,France,Individual,P016,Blender,Home,85000,S01278,6/24/2024,3,255000
+C0048,Customer 048,Setif,Algeria,Professional,P001,Smartphone,Electronics,2500,S01279,4/22/2024,2,5000
+C0058,Customer 058,Lyon,France,Professional,P032,Power Bank,Accessories,85000,S01280,12/23/2024,3,255000
+C0117,Customer 117,Oran,Algeria,Professional,P003,Headphones,Electronics,22000,S01281,9/10/2026,4,88000
+C0026,Customer 026,Batna,Algeria,Individual,P036,Pen Set,Accessories,1800,S01282,11/4/2025,3,5400
+C0083,Customer 083,Batna,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S01283,4/13/2024,1,1200
+C0074,Customer 074,Oran,Algeria,Student,P024,Sneakers,Fashion,750,S01284,7/10/2024,2,1500
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P036,Pen Set,Accessories,1800,S01285,9/3/2026,1,1800
+C0039,Customer 039,Algiers,Algeria,Individual,P029,Handbag,Fashion,1200,S01286,6/30/2025,1,1200
+C0041,Customer 041,Setif,Algeria,Individual,P008,Monitor,Electronics,1800,S01287,8/23/2026,2,3600
+C0103,Customer 103,Algiers,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01288,8/19/2024,1,12500
+C0033,Customer 033,Paris,France,Individual,P016,Blender,Home,85000,S01289,3/4/2026,1,85000
+C0117,Customer 117,Oran,Algeria,Professional,P033,Phone Case,Accessories,5400,S01290,9/26/2025,2,10800
+C0109,Customer 109,Annaba,Algeria,Individual,P001,Smartphone,Electronics,2500,S01291,6/16/2025,2,5000
+C0013,Customer 013,Batna,Algeria,Professional,P036,Pen Set,Accessories,1800,S01292,9/6/2026,2,3600
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P037,Desk Mat,Accessories,22000,S01293,8/7/2025,1,22000
+C0036,Customer 036,Setif,Algeria,Professional,P027,Coat,Fashion,2500,S01294,7/11/2024,1,2500
+C0127,Customer 127,Oran,Algeria,Individual,P039,Travel Mug,Accessories,3900,S01295,4/19/2025,2,7800
+C0035,Customer 035,Setif,Algeria,Professional,P031,USB Cable,Accessories,8900,S01296,1/12/2025,2,17800
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P007,Webcam,Electronics,8900,S01297,2/29/2024,3,26700
+C0059,Customer 059,Annaba,Algeria,Individual,P036,Pen Set,Accessories,1800,S01298,12/27/2024,1,1800
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P006,Bluetooth Speaker,Electronics,22000,S01299,3/1/2025,3,66000
+C0148,Customer 148,Oran,Algeria,Individual,P007,Webcam,Electronics,8900,S01300,6/21/2024,4,35600
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P007,Webcam,Electronics,8900,S01301,3/3/2025,1,8900
+C0067,Customer 067,Tunis,Tunisia,Individual,P029,Handbag,Fashion,1200,S01302,7/12/2026,1,1200
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P002,Laptop,Electronics,1200,S01303,10/9/2024,4,4800
+C0031,Customer 031,Lyon,France,Student,P024,Sneakers,Fashion,750,S01304,3/21/2025,1,750
+C0041,Customer 041,Setif,Algeria,Individual,P027,Coat,Fashion,2500,S01305,7/30/2025,1,2500
+C0105,Customer 105,Algiers,Algeria,Individual,P003,Headphones,Electronics,22000,S01306,10/29/2024,2,44000
+C0048,Customer 048,Setif,Algeria,Professional,P027,Coat,Fashion,2500,S01307,12/4/2024,2,5000
+C0012,Customer 012,Constantine,Algeria,Individual,P009,Keyboard,Electronics,85000,S01308,2/1/2026,1,85000
+C0009,Customer 009,Unknown,Algeria,Individual,P016,Blender,Home,85000,S01309,3/20/2026,1,85000
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P005,Tablet,Electronics,22000,S01310,7/1/2025,1,22000
+C0084,Customer 084,Biskra,Algeria,Individual,P036,Pen Set,Accessories,1800,S01311,4/15/2026,2,3600
+C0084,Customer 084,Biskra,Algeria,Individual,P035,Notebook,Accessories,1200,S01312,3/5/2025,1,1200
+C0023,Customer 023,Setif,Algeria,Professional,P007,Webcam,Electronics,8900,S01313,3/18/2026,1,8900
+C0139,Customer 139,Annaba,Algeria,Individual,P017,Fan,Home,12500,S01314,1/18/2024,4,50000
+C0050,Customer 050,Setif,Algeria,Professional,P040,Laptop Stand,Accessories,12500,S01315,11/3/2024,2,25000
+C0030,Customer 030,Unknown,Algeria,Professional,P027,Coat,Fashion,2500,S01316,2/26/2024,1,2500
+C0085,Customer 085,Setif,Algeria,Professional,P005,Tablet,Electronics,22000,S01317,5/10/2025,1,22000
+C0098,Customer 098,Constantine,Algeria,Student,P010,Mouse,Electronics,5400,S01318,3/26/2025,1,5400
+C0051,Customer 051,Oran,Algeria,Individual,P017,Fan,Home,12500,S01319,12/9/2025,2,25000
+C0034,Customer 034,Tunis,Tunisia,Individual,P027,Coat,Fashion,2500,S01320,11/15/2025,4,10000
+C0089,Customer 089,Algiers,Algeria,Unknown,P024,Sneakers,Fashion,750,S01321,6/8/2024,1,750
+C0063,Customer 063,Sfax,Tunisia,Student,P038,Water Bottle,Accessories,22000,S01322,9/19/2024,2,44000
+C0053,Customer 053,Oran,Algeria,Professional,P025,Backpack,Fashion,45000,S01323,7/13/2024,1,45000
+C0036,Customer 036,Setif,Algeria,Professional,P001,Smartphone,Electronics,2500,S01324,9/12/2026,1,2500
+C0123,Customer 123,Setif,Algeria,Corporate,P033,Phone Case,Accessories,5400,S01325,7/11/2026,2,10800
+C0150,Customer 150,Setif,Algeria,Student,P013,Desk Lamp,Home,750,S01326,10/28/2026,3,2250
+C0083,Customer 083,Batna,Algeria,Student,P040,Laptop Stand,Accessories,12500,S01327,8/11/2026,2,25000
+C0034,Customer 034,Tunis,Tunisia,Individual,P011,Coffee Maker,Home,45000,S01328,8/4/2026,1,45000
+C0075,Customer 075,Unknown,Algeria,Student,P010,Mouse,Electronics,5400,S01329,2/14/2024,1,5400
+C0063,Customer 063,Sfax,Tunisia,Student,P036,Pen Set,Accessories,1800,S01330,11/3/2024,1,1800
+C0042,Customer 042,Tunis,Tunisia,Professional,P032,Power Bank,Accessories,85000,S01331,4/15/2026,1,85000
+C0043,Customer 043,Paris,France,Individual,P036,Pen Set,Accessories,1800,S01332,1/3/2025,1,1800
+C0118,Customer 118,Sfax,Tunisia,Individual,P027,Coat,Fashion,2500,S01333,4/25/2026,1,2500
+C0066,Customer 066,Constantine,Algeria,Corporate,P031,USB Cable,Accessories,8900,S01334,5/13/2026,1,8900
+C0126,Customer 126,Setif,Algeria,Professional,P036,Pen Set,Accessories,1800,S01335,8/9/2025,2,3600
+C0062,Customer 062,Oran,Algeria,Individual,P014,Air Fryer,Home,45000,S01336,10/24/2024,1,45000
+C0085,Customer 085,Setif,Algeria,Professional,P022,Sweater,Fashion,750,S01337,6/6/2025,5,3750
+C0077,Customer 077,Batna,Algeria,Professional,P019,Iron,Home,12500,S01338,2/16/2026,2,25000
+C0112,Customer 112,Annaba,Algeria,Corporate,P013,Desk Lamp,Home,750,S01339,8/8/2025,2,1500
+C0043,Customer 043,Paris,France,Individual,P019,Iron,Home,12500,S01340,11/25/2025,1,12500
+C0059,Customer 059,Annaba,Algeria,Individual,P013,Desk Lamp,Home,750,S01341,6/29/2024,3,2250
+C0024,Customer 024,Paris,France,Professional,P027,Coat,Fashion,2500,S01342,1/26/2024,1,2500
+C0106,Customer 106,Paris,France,Student,P025,Backpack,Fashion,45000,S01343,7/3/2024,3,135000
+C0023,Customer 023,Setif,Algeria,Professional,P022,Sweater,Fashion,750,S01344,11/10/2025,3,2250
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P005,Tablet,Electronics,22000,S01345,3/31/2026,4,88000
+C0119,Customer 119,Constantine,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01346,3/11/2024,1,12500
+C0055,Customer 055,Paris,France,Professional,P018,Toaster,Home,45000,S01347,6/3/2026,1,45000
+C0136,Customer 136,Paris,France,Individual,P010,Mouse,Electronics,5400,S01348,7/28/2026,1,5400
+C0147,Customer 147,Lyon,France,Individual,P017,Fan,Home,12500,S01349,7/8/2026,3,37500
+C0050,Customer 050,Setif,Algeria,Professional,P015,Electric Kettle,Home,1800,S01350,10/24/2024,1,1800
+C0019,Customer 019,Biskra,Algeria,Individual,P021,Jacket,Fashion,8900,S01351,6/26/2025,2,17800
+C0143,Customer 143,Lyon,France,Individual,P018,Toaster,Home,45000,S01352,6/8/2024,2,90000
+C0025,Customer 025,Oran,Algeria,Individual,P008,Monitor,Electronics,1800,S01353,1/24/2024,1,1800
+C0134,Customer 134,Oran,Algeria,Individual,P035,Notebook,Accessories,1200,S01354,9/20/2026,2,2400
+C0043,Customer 043,Paris,France,Individual,P018,Toaster,Home,45000,S01355,4/2/2026,4,180000
+C0104,Customer 104,Annaba,Algeria,Professional,P008,Monitor,Electronics,1800,S01356,4/15/2025,1,1800
+C0037,Customer 037,Biskra,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S01357,1/12/2024,1,1200
+C0046,Customer 046,Sfax,Tunisia,Professional,P026,Scarf,Fashion,1800,S01358,4/29/2024,1,1800
+C0034,Customer 034,Tunis,Tunisia,Individual,P023,Jeans,Fashion,85000,S01359,4/25/2025,1,85000
+C0129,Customer 129,Constantine,Algeria,Individual,P015,Electric Kettle,Home,1800,S01360,12/29/2024,1,1800
+C0011,Customer 011,Sfax,Tunisia,Corporate,P018,Toaster,Home,45000,S01361,4/12/2024,1,45000
+C0078,Customer 078,Paris,France,Individual,P011,Coffee Maker,Home,45000,S01362,3/27/2024,2,90000
+C0033,Customer 033,Paris,France,Individual,P021,Jacket,Fashion,8900,S01363,5/9/2025,1,8900
+C0145,Customer 145,Oran,Algeria,Professional,P001,Smartphone,Electronics,2500,S01364,4/20/2026,3,7500
+C0092,Customer 092,Batna,Algeria,Student,P035,Notebook,Accessories,1200,S01365,6/22/2024,3,3600
+C0002,Customer 002,Annaba,Algeria,Student,P011,Coffee Maker,Home,45000,S01366,12/12/2024,1,45000
+C0030,Customer 030,Unknown,Algeria,Professional,P015,Electric Kettle,Home,1800,S01367,3/29/2026,2,3600
+C0029,Customer 029,Algiers,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01368,9/21/2026,1,22000
+C0059,Customer 059,Annaba,Algeria,Individual,P013,Desk Lamp,Home,750,S01369,7/2/2026,2,1500
+C0037,Customer 037,Biskra,Algeria,Individual,P018,Toaster,Home,45000,S01370,8/16/2025,1,45000
+C0013,Customer 013,Batna,Algeria,Professional,P031,USB Cable,Accessories,8900,S01371,2/13/2024,1,8900
+C0041,Customer 041,Setif,Algeria,Individual,P031,USB Cable,Accessories,8900,S01372,8/2/2025,1,8900
+C0057,Customer 057,Biskra,Algeria,Student,P016,Blender,Home,85000,S01373,9/13/2024,1,85000
+C0063,Customer 063,Sfax,Tunisia,Student,P022,Sweater,Fashion,750,S01374,7/3/2024,1,750
+C0148,Customer 148,Oran,Algeria,Individual,P002,Laptop,Electronics,1200,S01375,5/15/2026,1,1200
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P017,Fan,Home,12500,S01376,9/29/2025,3,37500
+C0133,Customer 133,Constantine,Algeria,Professional,P020,Storage Box,Home,45000,S01377,10/12/2024,2,90000
+C0112,Customer 112,Annaba,Algeria,Corporate,P009,Keyboard,Electronics,85000,S01378,7/28/2025,1,85000
+C0095,Customer 095,Paris,France,Individual,P019,Iron,Home,12500,S01379,12/8/2025,1,12500
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P031,USB Cable,Accessories,8900,S01380,4/6/2026,3,26700
+C0007,Customer 007,Tunis,Tunisia,Student,P001,Smartphone,Electronics,2500,S01381,12/30/2024,1,2500
+C0061,Customer 061,Sfax,Tunisia,Professional,P032,Power Bank,Accessories,85000,S01382,11/18/2025,1,85000
+C0058,Customer 058,Lyon,France,Professional,P034,Charger,Accessories,12500,S01383,12/20/2024,1,12500
+C0131,Customer 131,Annaba,Algeria,Individual,P019,Iron,Home,12500,S01384,6/25/2026,1,12500
+C0007,Customer 007,Tunis,Tunisia,Student,P036,Pen Set,Accessories,1800,S01385,9/28/2024,1,1800
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P034,Charger,Accessories,12500,S01386,4/17/2026,1,12500
+C0125,Customer 125,Sfax,Tunisia,Corporate,P014,Air Fryer,Home,45000,S01387,7/7/2025,5,225000
+C0075,Customer 075,Unknown,Algeria,Student,P019,Iron,Home,12500,S01388,5/2/2026,1,12500
+C0127,Customer 127,Oran,Algeria,Individual,P026,Scarf,Fashion,1800,S01389,4/19/2026,1,1800
+C0141,Customer 141,Algiers,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S01390,8/6/2025,1,1200
+C0086,Customer 086,Tunis,Tunisia,Student,P039,Travel Mug,Accessories,3900,S01391,4/23/2026,2,7800
+C0133,Customer 133,Constantine,Algeria,Professional,P004,Smartwatch,Electronics,45000,S01392,1/14/2025,1,45000
+C0105,Customer 105,Algiers,Algeria,Individual,P018,Toaster,Home,45000,S01393,4/23/2024,2,90000
+C0145,Customer 145,Oran,Algeria,Professional,P038,Water Bottle,Accessories,22000,S01394,2/25/2026,1,22000
+C0125,Customer 125,Sfax,Tunisia,Corporate,P007,Webcam,Electronics,8900,S01395,9/28/2026,3,26700
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P024,Sneakers,Fashion,750,S01396,7/6/2026,1,750
+C0032,Customer 032,Algiers,Algeria,Student,P019,Iron,Home,12500,S01397,7/22/2026,2,25000
+C0088,Customer 088,Annaba,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S01398,4/28/2024,1,1200
+C0144,Customer 144,Sfax,Tunisia,Individual,P031,USB Cable,Accessories,8900,S01399,5/27/2024,2,17800
+C0104,Customer 104,Annaba,Algeria,Professional,P003,Headphones,Electronics,22000,S01400,5/17/2024,2,44000
+C0073,Customer 073,Algiers,Algeria,Individual,P037,Desk Mat,Accessories,22000,S01401,8/14/2024,1,22000
+C0135,Customer 135,Setif,Algeria,Individual,P032,Power Bank,Accessories,85000,S01402,2/23/2024,3,255000
+C0012,Customer 012,Constantine,Algeria,Individual,P003,Headphones,Electronics,22000,S01403,3/6/2024,1,22000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P031,USB Cable,Accessories,8900,S01404,6/28/2026,5,44500
+C0084,Customer 084,Biskra,Algeria,Individual,P027,Coat,Fashion,2500,S01405,1/29/2024,2,5000
+C0136,Customer 136,Paris,France,Individual,P012,Vacuum Cleaner,Home,1200,S01406,6/22/2024,1,1200
+C0109,Customer 109,Annaba,Algeria,Individual,P011,Coffee Maker,Home,45000,S01407,10/21/2026,2,90000
+C0093,Customer 093,Paris,France,Individual,P002,Laptop,Electronics,1200,S01408,6/1/2024,1,1200
+C0052,Customer 052,Algiers,Algeria,Professional,P038,Water Bottle,Accessories,22000,S01409,7/3/2026,1,22000
+C0121,Customer 121,Oran,Algeria,Individual,P010,Mouse,Electronics,5400,S01410,9/3/2026,1,5400
+C0065,Customer 065,Annaba,Algeria,Professional,P005,Tablet,Electronics,22000,S01411,5/2/2025,1,22000
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P013,Desk Lamp,Home,750,S01412,7/10/2025,1,750
+C0052,Customer 052,Algiers,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S01413,2/5/2026,1,1200
+C0058,Customer 058,Lyon,France,Professional,P024,Sneakers,Fashion,750,S01414,4/21/2026,1,750
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual,P030,Sportswear,Fashion,750,S01415,11/6/2024,1,750
+C0093,Customer 093,Paris,France,Individual,P033,Phone Case,Accessories,5400,S01416,2/3/2024,1,5400
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P026,Scarf,Fashion,1800,S01417,12/30/2024,1,1800
+C0148,Customer 148,Oran,Algeria,Individual,P025,Backpack,Fashion,45000,S01418,8/18/2024,3,135000
+C0011,Customer 011,Sfax,Tunisia,Corporate,P036,Pen Set,Accessories,1800,S01419,1/17/2025,1,1800
+C0011,Customer 011,Sfax,Tunisia,Corporate,P011,Coffee Maker,Home,45000,S01420,7/30/2025,1,45000
+C0108,Customer 108,Constantine,Algeria,Individual,P023,Jeans,Fashion,85000,S01421,4/14/2024,1,85000
+C0060,Customer 060,Constantine,Algeria,Individual,P008,Monitor,Electronics,1800,S01422,6/6/2024,2,3600
+C0008,Customer 008,Lyon,France,Individual,P014,Air Fryer,Home,45000,S01423,10/6/2025,1,45000
+C0051,Customer 051,Oran,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01424,2/3/2025,1,22000
+C0068,Customer 068,Algiers,Algeria,Unknown,P018,Toaster,Home,45000,S01425,9/19/2025,1,45000
+C0001,Customer 001,Biskra,Algeria,Individual,P034,Charger,Accessories,12500,S01426,8/5/2024,2,25000
+C0129,Customer 129,Constantine,Algeria,Individual,P032,Power Bank,Accessories,85000,S01427,12/5/2024,1,85000
+C0046,Customer 046,Sfax,Tunisia,Professional,P024,Sneakers,Fashion,750,S01428,2/28/2026,1,750
+C0125,Customer 125,Sfax,Tunisia,Corporate,P032,Power Bank,Accessories,85000,S01429,10/27/2025,3,255000
+C0026,Customer 026,Batna,Algeria,Individual,P007,Webcam,Electronics,8900,S01430,1/23/2026,1,8900
+C0106,Customer 106,Paris,France,Student,P033,Phone Case,Accessories,5400,S01431,3/24/2025,4,21600
+C0001,Customer 001,Biskra,Algeria,Individual,P014,Air Fryer,Home,45000,S01432,3/14/2025,1,45000
+C0097,Customer 097,Biskra,Algeria,Individual,P036,Pen Set,Accessories,1800,S01433,8/29/2025,2,3600
+C0108,Customer 108,Constantine,Algeria,Individual,P036,Pen Set,Accessories,1800,S01434,12/14/2024,1,1800
+C0056,Customer 056,Batna,Algeria,Corporate,P015,Electric Kettle,Home,1800,S01435,10/9/2024,4,7200
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P020,Storage Box,Home,45000,S01436,3/23/2024,1,45000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P029,Handbag,Fashion,1200,S01437,6/17/2024,1,1200
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P025,Backpack,Fashion,45000,S01438,9/28/2025,1,45000
+C0006,Customer 006,Annaba,Algeria,Corporate,P008,Monitor,Electronics,1800,S01439,10/30/2024,1,1800
+C0035,Customer 035,Setif,Algeria,Professional,P026,Scarf,Fashion,1800,S01440,2/13/2026,1,1800
+C0050,Customer 050,Setif,Algeria,Professional,P007,Webcam,Electronics,8900,S01441,9/17/2025,1,8900
+C0095,Customer 095,Paris,France,Individual,P003,Headphones,Electronics,22000,S01442,8/14/2026,2,44000
+C0127,Customer 127,Oran,Algeria,Individual,P032,Power Bank,Accessories,85000,S01443,8/16/2026,1,85000
+C0134,Customer 134,Oran,Algeria,Individual,P018,Toaster,Home,45000,S01444,9/21/2026,2,90000
+C0023,Customer 023,Setif,Algeria,Professional,P003,Headphones,Electronics,22000,S01445,12/8/2024,3,66000
+C0016,Customer 016,Lyon,France,Professional,P026,Scarf,Fashion,1800,S01446,4/6/2025,1,1800
+C0022,Customer 022,Tizi Ouzou,Algeria,Student,P016,Blender,Home,85000,S01447,10/30/2024,3,255000
+C0148,Customer 148,Oran,Algeria,Individual,P030,Sportswear,Fashion,750,S01448,9/8/2026,1,750
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P005,Tablet,Electronics,22000,S01449,9/8/2025,1,22000
+C0150,Customer 150,Setif,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S01450,2/4/2025,2,2400
+C0050,Customer 050,Setif,Algeria,Professional,P027,Coat,Fashion,2500,S01451,3/7/2025,1,2500
+C0125,Customer 125,Sfax,Tunisia,Corporate,P009,Keyboard,Electronics,85000,S01452,12/29/2024,2,170000
+C0122,Customer 122,Oran,Algeria,Individual,P015,Electric Kettle,Home,1800,S01453,8/14/2025,1,1800
+C0058,Customer 058,Lyon,France,Professional,P033,Phone Case,Accessories,5400,S01454,9/13/2025,2,10800
+C0093,Customer 093,Paris,France,Individual,P036,Pen Set,Accessories,1800,S01455,12/14/2025,1,1800
+C0036,Customer 036,Setif,Algeria,Professional,P002,Laptop,Electronics,1200,S01456,12/15/2024,1,1200
+C0088,Customer 088,Annaba,Algeria,Student,P011,Coffee Maker,Home,45000,S01457,1/11/2026,1,45000
+C0123,Customer 123,Setif,Algeria,Corporate,P024,Sneakers,Fashion,750,S01458,6/16/2024,1,750
+C0033,Customer 033,Paris,France,Individual,P020,Storage Box,Home,45000,S01459,3/24/2026,2,90000
+C0005,Customer 005,Algiers,Algeria,Professional,P009,Keyboard,Electronics,85000,S01460,7/18/2025,1,85000
+C0048,Customer 048,Setif,Algeria,Professional,P010,Mouse,Electronics,5400,S01461,4/5/2024,4,21600
+C0048,Customer 048,Setif,Algeria,Professional,P023,Jeans,Fashion,85000,S01462,11/13/2025,1,85000
+C0145,Customer 145,Oran,Algeria,Professional,P002,Laptop,Electronics,1200,S01463,5/22/2025,1,1200
+C0068,Customer 068,Algiers,Algeria,Unknown,P016,Blender,Home,85000,S01464,7/2/2025,1,85000
+C0060,Customer 060,Constantine,Algeria,Individual,P036,Pen Set,Accessories,1800,S01465,8/26/2026,1,1800
+C0070,Customer 070,Tunis,Tunisia,Student,P020,Storage Box,Home,45000,S01466,9/25/2024,4,180000
+C0054,Customer 054,Batna,Algeria,Professional,P026,Scarf,Fashion,1800,S01467,9/26/2025,1,1800
+C0019,Customer 019,Biskra,Algeria,Individual,P013,Desk Lamp,Home,750,S01468,5/14/2025,1,750
+C0116,Customer 116,Algiers,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01469,10/14/2025,1,22000
+C0062,Customer 062,Oran,Algeria,Individual,P034,Charger,Accessories,12500,S01470,5/17/2025,5,62500
+C0013,Customer 013,Batna,Algeria,Professional,P005,Tablet,Electronics,22000,S01471,11/2/2024,1,22000
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P023,Jeans,Fashion,85000,S01472,7/7/2024,3,255000
+C0114,Customer 114,Batna,Algeria,Professional,P021,Jacket,Fashion,8900,S01473,3/12/2026,2,17800
+C0051,Customer 051,Oran,Algeria,Individual,P005,Tablet,Electronics,22000,S01474,12/2/2024,3,66000
+C0087,Customer 087,Setif,Algeria,Individual,P030,Sportswear,Fashion,750,S01475,5/4/2026,1,750
+C0148,Customer 148,Oran,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01476,9/11/2024,3,66000
+C0111,Customer 111,Tunis,Tunisia,Individual,P013,Desk Lamp,Home,750,S01477,8/27/2026,1,750
+C0086,Customer 086,Tunis,Tunisia,Student,P022,Sweater,Fashion,750,S01478,5/7/2026,1,750
+C0098,Customer 098,Constantine,Algeria,Student,P017,Fan,Home,12500,S01479,1/31/2025,1,12500
+C0049,Customer 049,Oran,Algeria,Individual,P008,Monitor,Electronics,1800,S01480,3/23/2025,2,3600
+C0059,Customer 059,Annaba,Algeria,Individual,P031,USB Cable,Accessories,8900,S01481,7/29/2026,1,8900
+C0015,Customer 015,Batna,Algeria,Professional,P009,Keyboard,Electronics,85000,S01482,9/6/2024,4,340000
+C0142,Customer 142,Annaba,Algeria,Professional,P031,USB Cable,Accessories,8900,S01483,4/26/2025,1,8900
+C0016,Customer 016,Lyon,France,Professional,P040,Laptop Stand,Accessories,12500,S01484,9/13/2026,3,37500
+C0117,Customer 117,Oran,Algeria,Professional,P019,Iron,Home,12500,S01485,11/27/2024,1,12500
+C0116,Customer 116,Algiers,Algeria,Professional,P030,Sportswear,Fashion,750,S01486,1/16/2025,2,1500
+C0111,Customer 111,Tunis,Tunisia,Individual,P026,Scarf,Fashion,1800,S01487,6/7/2026,1,1800
+C0050,Customer 050,Setif,Algeria,Professional,P040,Laptop Stand,Accessories,12500,S01488,9/1/2024,1,12500
+C0115,Customer 115,Tunis,Tunisia,Professional,P007,Webcam,Electronics,8900,S01489,6/15/2025,1,8900
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional,P011,Coffee Maker,Home,45000,S01490,9/12/2025,3,135000
+C0058,Customer 058,Lyon,France,Professional,P025,Backpack,Fashion,45000,S01491,3/6/2024,1,45000
+C0038,Customer 038,Constantine,Algeria,Individual,P011,Coffee Maker,Home,45000,S01492,12/18/2024,1,45000
+C0107,Customer 107,Constantine,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01493,6/12/2025,1,22000
+C0068,Customer 068,Algiers,Algeria,Unknown,P025,Backpack,Fashion,45000,S01494,5/27/2024,1,45000
+C0114,Customer 114,Batna,Algeria,Professional,P008,Monitor,Electronics,1800,S01495,12/9/2025,1,1800
+C0150,Customer 150,Setif,Algeria,Student,P026,Scarf,Fashion,1800,S01496,8/21/2025,1,1800
+C0008,Customer 008,Lyon,France,Individual,P028,Shirt,Fashion,85000,S01497,2/14/2025,3,255000
+C0099,Customer 099,Constantine,Algeria,Individual,P016,Blender,Home,85000,S01498,5/23/2026,2,170000
+C0035,Customer 035,Setif,Algeria,Professional,P021,Jacket,Fashion,8900,S01499,6/15/2025,1,8900
+C0128,Customer 128,Biskra,Algeria,Individual,P036,Pen Set,Accessories,1800,S01500,9/22/2025,1,1800
+C0055,Customer 055,Paris,France,Professional,P032,Power Bank,Accessories,85000,S01501,7/20/2024,1,85000
+C0084,Customer 084,Biskra,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01502,1/8/2024,1,12500
+C0125,Customer 125,Sfax,Tunisia,Corporate,P036,Pen Set,Accessories,1800,S01503,5/21/2025,1,1800
+C0091,Customer 091,Tizi Ouzou,Algeria,Student,P016,Blender,Home,85000,S01504,8/19/2026,1,85000
+C0075,Customer 075,Unknown,Algeria,Student,P002,Laptop,Electronics,1200,S01505,12/21/2025,1,1200
+C0064,Customer 064,Setif,Algeria,Individual,P009,Keyboard,Electronics,85000,S01506,10/3/2026,1,85000
+C0074,Customer 074,Oran,Algeria,Student,P029,Handbag,Fashion,1200,S01507,6/23/2025,1,1200
+C0114,Customer 114,Batna,Algeria,Professional,P039,Travel Mug,Accessories,3900,S01508,3/27/2024,1,3900
+C0051,Customer 051,Oran,Algeria,Individual,P018,Toaster,Home,45000,S01509,5/4/2026,1,45000
+C0059,Customer 059,Annaba,Algeria,Individual,P015,Electric Kettle,Home,1800,S01510,11/12/2025,2,3600
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P035,Notebook,Accessories,1200,S01511,12/18/2025,1,1200
+C0055,Customer 055,Paris,France,Professional,P033,Phone Case,Accessories,5400,S01512,5/24/2024,2,10800
+C0120,Customer 120,Unknown,Algeria,Professional,P009,Keyboard,Electronics,85000,S01513,12/28/2024,1,85000
+C0139,Customer 139,Annaba,Algeria,Individual,P003,Headphones,Electronics,22000,S01514,7/26/2025,1,22000
+C0012,Customer 012,Constantine,Algeria,Individual,P024,Sneakers,Fashion,750,S01515,10/21/2025,1,750
+C0005,Customer 005,Algiers,Algeria,Professional,P019,Iron,Home,12500,S01516,2/29/2024,2,25000
+C0065,Customer 065,Annaba,Algeria,Professional,P019,Iron,Home,12500,S01517,5/14/2026,1,12500
+C0125,Customer 125,Sfax,Tunisia,Corporate,P035,Notebook,Accessories,1200,S01518,9/23/2025,1,1200
+C0123,Customer 123,Setif,Algeria,Corporate,P009,Keyboard,Electronics,85000,S01519,12/2/2025,1,85000
+C0034,Customer 034,Tunis,Tunisia,Individual,P028,Shirt,Fashion,85000,S01520,3/8/2026,1,85000
+C0045,Customer 045,Sfax,Tunisia,Individual,P030,Sportswear,Fashion,750,S01521,11/17/2025,1,750
+C0035,Customer 035,Setif,Algeria,Professional,P002,Laptop,Electronics,1200,S01522,4/10/2025,1,1200
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P026,Scarf,Fashion,1800,S01523,1/24/2024,1,1800
+C0101,Customer 101,Sfax,Tunisia,Student,P032,Power Bank,Accessories,85000,S01524,1/7/2025,2,170000
+C0146,Customer 146,Batna,Algeria,Student,P020,Storage Box,Home,45000,S01525,4/5/2024,1,45000
+C0065,Customer 065,Annaba,Algeria,Professional,P020,Storage Box,Home,45000,S01526,3/6/2025,1,45000
+C0007,Customer 007,Tunis,Tunisia,Student,P040,Laptop Stand,Accessories,12500,S01527,7/13/2025,2,25000
+C0019,Customer 019,Biskra,Algeria,Individual,P028,Shirt,Fashion,85000,S01528,1/27/2025,3,255000
+C0088,Customer 088,Annaba,Algeria,Student,P022,Sweater,Fashion,750,S01529,6/25/2026,1,750
+C0065,Customer 065,Annaba,Algeria,Professional,P032,Power Bank,Accessories,85000,S01530,6/1/2024,1,85000
+C0147,Customer 147,Lyon,France,Individual,P033,Phone Case,Accessories,5400,S01531,8/15/2025,1,5400
+C0050,Customer 050,Setif,Algeria,Professional,P036,Pen Set,Accessories,1800,S01532,8/28/2024,1,1800
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P016,Blender,Home,85000,S01533,10/20/2025,2,170000
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P031,USB Cable,Accessories,8900,S01534,4/23/2026,2,17800
+C0108,Customer 108,Constantine,Algeria,Individual,P017,Fan,Home,12500,S01535,4/22/2026,1,12500
+C0047,Customer 047,Algiers,Algeria,Student,P034,Charger,Accessories,12500,S01536,6/21/2025,1,12500
+C0018,Customer 018,Sfax,Tunisia,Student,P022,Sweater,Fashion,750,S01537,12/26/2024,1,750
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P032,Power Bank,Accessories,85000,S01538,1/1/2024,3,255000
+C0023,Customer 023,Setif,Algeria,Professional,P028,Shirt,Fashion,85000,S01539,5/14/2026,1,85000
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P001,Smartphone,Electronics,2500,S01540,10/5/2024,1,2500
+C0123,Customer 123,Setif,Algeria,Corporate,P023,Jeans,Fashion,85000,S01541,1/6/2026,1,85000
+C0065,Customer 065,Annaba,Algeria,Professional,P011,Coffee Maker,Home,45000,S01542,7/3/2026,1,45000
+C0080,Customer 080,Tizi Ouzou,Algeria,Student,P021,Jacket,Fashion,8900,S01543,3/27/2025,1,8900
+C0143,Customer 143,Lyon,France,Individual,P012,Vacuum Cleaner,Home,1200,S01544,8/5/2024,1,1200
+C0073,Customer 073,Algiers,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S01545,9/9/2026,1,1200
+C0121,Customer 121,Oran,Algeria,Individual,P024,Sneakers,Fashion,750,S01546,9/9/2026,1,750
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P033,Phone Case,Accessories,5400,S01547,7/4/2026,2,10800
+C0006,Customer 006,Annaba,Algeria,Corporate,P003,Headphones,Electronics,22000,S01548,8/15/2026,1,22000
+C0033,Customer 033,Paris,France,Individual,P024,Sneakers,Fashion,750,S01549,7/26/2026,1,750
+C0079,Customer 079,Tunis,Tunisia,Student,P008,Monitor,Electronics,1800,S01550,11/3/2025,1,1800
+C0148,Customer 148,Oran,Algeria,Individual,P020,Storage Box,Home,45000,S01551,3/22/2024,3,135000
+C0030,Customer 030,Unknown,Algeria,Professional,P010,Mouse,Electronics,5400,S01552,4/9/2024,3,16200
+C0052,Customer 052,Algiers,Algeria,Professional,P016,Blender,Home,85000,S01553,6/1/2026,1,85000
+C0050,Customer 050,Setif,Algeria,Professional,P035,Notebook,Accessories,1200,S01554,2/4/2024,1,1200
+C0108,Customer 108,Constantine,Algeria,Individual,P021,Jacket,Fashion,8900,S01555,3/16/2025,3,26700
+C0083,Customer 083,Batna,Algeria,Student,P009,Keyboard,Electronics,85000,S01556,12/28/2025,4,340000
+C0067,Customer 067,Tunis,Tunisia,Individual,P029,Handbag,Fashion,1200,S01557,3/2/2026,1,1200
+C0048,Customer 048,Setif,Algeria,Professional,P016,Blender,Home,85000,S01558,6/5/2024,1,85000
+C0093,Customer 093,Paris,France,Individual,P006,Bluetooth Speaker,Electronics,22000,S01559,8/6/2026,1,22000
+C0131,Customer 131,Annaba,Algeria,Individual,P023,Jeans,Fashion,85000,S01560,6/10/2024,3,255000
+C0031,Customer 031,Lyon,France,Student,P018,Toaster,Home,45000,S01561,1/2/2025,1,45000
+C0124,Customer 124,Tunis,Tunisia,Professional,P006,Bluetooth Speaker,Electronics,22000,S01562,12/13/2025,3,66000
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P009,Keyboard,Electronics,85000,S01563,3/20/2024,1,85000
+C0019,Customer 019,Biskra,Algeria,Individual,P010,Mouse,Electronics,5400,S01564,8/2/2024,2,10800
+C0131,Customer 131,Annaba,Algeria,Individual,P037,Desk Mat,Accessories,22000,S01565,2/6/2026,1,22000
+C0101,Customer 101,Sfax,Tunisia,Student,P016,Blender,Home,85000,S01566,2/8/2026,1,85000
+C0060,Customer 060,Constantine,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01567,12/21/2025,1,22000
+C0044,Customer 044,Batna,Algeria,Individual,P027,Coat,Fashion,2500,S01568,3/11/2024,1,2500
+C0143,Customer 143,Lyon,France,Individual,P032,Power Bank,Accessories,85000,S01569,9/5/2024,1,85000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P029,Handbag,Fashion,1200,S01570,9/10/2026,1,1200
+C0105,Customer 105,Algiers,Algeria,Individual,P002,Laptop,Electronics,1200,S01571,10/20/2025,2,2400
+C0111,Customer 111,Tunis,Tunisia,Individual,P012,Vacuum Cleaner,Home,1200,S01572,8/19/2025,2,2400
+C0075,Customer 075,Unknown,Algeria,Student,P027,Coat,Fashion,2500,S01573,10/24/2025,1,2500
+C0016,Customer 016,Lyon,France,Professional,P031,USB Cable,Accessories,8900,S01574,5/24/2024,1,8900
+C0055,Customer 055,Paris,France,Professional,P019,Iron,Home,12500,S01575,5/26/2025,2,25000
+C0124,Customer 124,Tunis,Tunisia,Professional,P015,Electric Kettle,Home,1800,S01576,12/17/2025,3,5400
+C0063,Customer 063,Sfax,Tunisia,Student,P003,Headphones,Electronics,22000,S01577,12/23/2025,1,22000
+C0013,Customer 013,Batna,Algeria,Professional,P017,Fan,Home,12500,S01578,8/14/2026,2,25000
+C0058,Customer 058,Lyon,France,Professional,P022,Sweater,Fashion,750,S01579,7/23/2024,3,2250
+C0019,Customer 019,Biskra,Algeria,Individual,P031,USB Cable,Accessories,8900,S01580,8/3/2026,2,17800
+C0008,Customer 008,Lyon,France,Individual,P001,Smartphone,Electronics,2500,S01581,3/10/2026,1,2500
+C0012,Customer 012,Constantine,Algeria,Individual,P026,Scarf,Fashion,1800,S01582,6/26/2026,1,1800
+C0043,Customer 043,Paris,France,Individual,P014,Air Fryer,Home,45000,S01583,3/31/2024,1,45000
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual,P033,Phone Case,Accessories,5400,S01584,7/27/2026,1,5400
+C0019,Customer 019,Biskra,Algeria,Individual,P002,Laptop,Electronics,1200,S01585,11/25/2025,2,2400
+C0062,Customer 062,Oran,Algeria,Individual,P016,Blender,Home,85000,S01586,3/10/2025,2,170000
+C0128,Customer 128,Biskra,Algeria,Individual,P032,Power Bank,Accessories,85000,S01587,3/14/2024,1,85000
+C0067,Customer 067,Tunis,Tunisia,Individual,P030,Sportswear,Fashion,750,S01588,6/13/2024,1,750
+C0127,Customer 127,Oran,Algeria,Individual,P023,Jeans,Fashion,85000,S01589,6/13/2025,1,85000
+C0005,Customer 005,Algiers,Algeria,Professional,P013,Desk Lamp,Home,750,S01590,2/10/2024,1,750
+C0010,Customer 010,Sfax,Tunisia,Individual,P027,Coat,Fashion,2500,S01591,6/28/2024,2,5000
+C0141,Customer 141,Algiers,Algeria,Student,P029,Handbag,Fashion,1200,S01592,4/1/2026,1,1200
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P026,Scarf,Fashion,1800,S01593,2/18/2026,1,1800
+C0025,Customer 025,Oran,Algeria,Individual,P003,Headphones,Electronics,22000,S01594,9/24/2024,1,22000
+C0051,Customer 051,Oran,Algeria,Individual,P024,Sneakers,Fashion,750,S01595,11/11/2025,1,750
+C0122,Customer 122,Oran,Algeria,Individual,P027,Coat,Fashion,2500,S01596,12/5/2025,2,5000
+C0070,Customer 070,Tunis,Tunisia,Student,P032,Power Bank,Accessories,85000,S01597,2/5/2026,4,340000
+C0034,Customer 034,Tunis,Tunisia,Individual,P021,Jacket,Fashion,8900,S01598,1/12/2026,1,8900
+C0150,Customer 150,Setif,Algeria,Student,P009,Keyboard,Electronics,85000,S01599,6/1/2024,1,85000
+C0109,Customer 109,Annaba,Algeria,Individual,P035,Notebook,Accessories,1200,S01600,8/28/2025,1,1200
+C0135,Customer 135,Setif,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01601,9/29/2026,2,25000
+C0066,Customer 066,Constantine,Algeria,Corporate,P032,Power Bank,Accessories,85000,S01602,10/3/2025,1,85000
+C0036,Customer 036,Setif,Algeria,Professional,P014,Air Fryer,Home,45000,S01603,1/11/2025,2,90000
+C0019,Customer 019,Biskra,Algeria,Individual,P013,Desk Lamp,Home,750,S01604,8/30/2026,1,750
+C0074,Customer 074,Oran,Algeria,Student,P033,Phone Case,Accessories,5400,S01605,12/2/2024,3,16200
+C0073,Customer 073,Algiers,Algeria,Individual,P025,Backpack,Fashion,45000,S01606,8/9/2025,3,135000
+C0048,Customer 048,Setif,Algeria,Professional,P034,Charger,Accessories,12500,S01607,7/20/2025,1,12500
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P029,Handbag,Fashion,1200,S01608,5/31/2024,4,4800
+C0119,Customer 119,Constantine,Algeria,Individual,P029,Handbag,Fashion,1200,S01609,3/1/2025,4,4800
+C0025,Customer 025,Oran,Algeria,Individual,P021,Jacket,Fashion,8900,S01610,3/4/2025,1,8900
+C0077,Customer 077,Batna,Algeria,Professional,P008,Monitor,Electronics,1800,S01611,10/28/2024,1,1800
+C0075,Customer 075,Unknown,Algeria,Student,P005,Tablet,Electronics,22000,S01612,4/11/2025,1,22000
+C0049,Customer 049,Oran,Algeria,Individual,P027,Coat,Fashion,2500,S01613,7/28/2024,2,5000
+C0061,Customer 061,Sfax,Tunisia,Professional,P026,Scarf,Fashion,1800,S01614,4/28/2024,5,9000
+C0141,Customer 141,Algiers,Algeria,Student,P015,Electric Kettle,Home,1800,S01615,8/2/2026,2,3600
+C0057,Customer 057,Biskra,Algeria,Student,P004,Smartwatch,Electronics,45000,S01616,7/24/2025,1,45000
+C0143,Customer 143,Lyon,France,Individual,P033,Phone Case,Accessories,5400,S01617,10/25/2025,2,10800
+C0092,Customer 092,Batna,Algeria,Student,P040,Laptop Stand,Accessories,12500,S01618,12/5/2025,1,12500
+C0001,Customer 001,Biskra,Algeria,Individual,P035,Notebook,Accessories,1200,S01619,6/10/2025,2,2400
+C0043,Customer 043,Paris,France,Individual,P019,Iron,Home,12500,S01620,1/6/2026,1,12500
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual,P039,Travel Mug,Accessories,3900,S01621,3/18/2024,1,3900
+C0061,Customer 061,Sfax,Tunisia,Professional,P006,Bluetooth Speaker,Electronics,22000,S01622,4/29/2024,2,44000
+C0044,Customer 044,Batna,Algeria,Individual,P020,Storage Box,Home,45000,S01623,10/21/2025,1,45000
+C0025,Customer 025,Oran,Algeria,Individual,P028,Shirt,Fashion,85000,S01624,2/19/2026,1,85000
+C0108,Customer 108,Constantine,Algeria,Individual,P026,Scarf,Fashion,1800,S01625,5/6/2025,3,5400
+C0115,Customer 115,Tunis,Tunisia,Professional,P025,Backpack,Fashion,45000,S01626,11/5/2024,2,90000
+C0021,Customer 021,Batna,Algeria,Professional,P024,Sneakers,Fashion,750,S01627,7/5/2026,1,750
+C0079,Customer 079,Tunis,Tunisia,Student,P003,Headphones,Electronics,22000,S01628,7/20/2025,2,44000
+C0042,Customer 042,Tunis,Tunisia,Professional,P038,Water Bottle,Accessories,22000,S01629,6/10/2024,5,110000
+C0052,Customer 052,Algiers,Algeria,Professional,P022,Sweater,Fashion,750,S01630,1/31/2024,3,2250
+C0149,Customer 149,Annaba,Algeria,Individual,P025,Backpack,Fashion,45000,S01631,6/5/2025,1,45000
+C0135,Customer 135,Setif,Algeria,Individual,P005,Tablet,Electronics,22000,S01632,2/25/2026,1,22000
+C0011,Customer 011,Sfax,Tunisia,Corporate,P002,Laptop,Electronics,1200,S01633,6/17/2026,3,3600
+C0056,Customer 056,Batna,Algeria,Corporate,P039,Travel Mug,Accessories,3900,S01634,9/22/2026,1,3900
+C0068,Customer 068,Algiers,Algeria,Unknown,P018,Toaster,Home,45000,S01635,6/14/2026,1,45000
+C0074,Customer 074,Oran,Algeria,Student,P003,Headphones,Electronics,22000,S01636,7/18/2025,3,66000
+C0092,Customer 092,Batna,Algeria,Student,P034,Charger,Accessories,12500,S01637,7/28/2024,1,12500
+C0045,Customer 045,Sfax,Tunisia,Individual,P006,Bluetooth Speaker,Electronics,22000,S01638,2/16/2025,4,88000
+C0045,Customer 045,Sfax,Tunisia,Individual,P037,Desk Mat,Accessories,22000,S01639,9/1/2026,1,22000
+C0038,Customer 038,Constantine,Algeria,Individual,P036,Pen Set,Accessories,1800,S01640,3/6/2026,1,1800
+C0064,Customer 064,Setif,Algeria,Individual,P003,Headphones,Electronics,22000,S01641,8/8/2025,2,44000
+C0024,Customer 024,Paris,France,Professional,P008,Monitor,Electronics,1800,S01642,8/9/2024,1,1800
+C0129,Customer 129,Constantine,Algeria,Individual,P027,Coat,Fashion,2500,S01643,3/28/2024,1,2500
+C0052,Customer 052,Algiers,Algeria,Professional,P040,Laptop Stand,Accessories,12500,S01644,12/21/2025,1,12500
+C0031,Customer 031,Lyon,France,Student,P020,Storage Box,Home,45000,S01645,9/30/2025,2,90000
+C0013,Customer 013,Batna,Algeria,Professional,P023,Jeans,Fashion,85000,S01646,10/7/2026,1,85000
+C0023,Customer 023,Setif,Algeria,Professional,P025,Backpack,Fashion,45000,S01647,4/8/2024,1,45000
+C0061,Customer 061,Sfax,Tunisia,Professional,P001,Smartphone,Electronics,2500,S01648,5/18/2026,1,2500
+C0053,Customer 053,Oran,Algeria,Professional,P015,Electric Kettle,Home,1800,S01649,8/18/2025,2,3600
+C0117,Customer 117,Oran,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01650,8/16/2025,1,22000
+C0087,Customer 087,Setif,Algeria,Individual,P020,Storage Box,Home,45000,S01651,5/25/2026,5,225000
+C0065,Customer 065,Annaba,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01652,7/31/2024,3,66000
+C0055,Customer 055,Paris,France,Professional,P028,Shirt,Fashion,85000,S01653,9/16/2025,2,170000
+C0076,Customer 076,Constantine,Algeria,Individual,P004,Smartwatch,Electronics,45000,S01654,12/26/2025,3,135000
+C0032,Customer 032,Algiers,Algeria,Student,P034,Charger,Accessories,12500,S01655,1/26/2026,4,50000
+C0083,Customer 083,Batna,Algeria,Student,P035,Notebook,Accessories,1200,S01656,8/19/2025,4,4800
+C0085,Customer 085,Setif,Algeria,Professional,P017,Fan,Home,12500,S01657,7/18/2024,2,25000
+C0019,Customer 019,Biskra,Algeria,Individual,P037,Desk Mat,Accessories,22000,S01658,9/2/2024,1,22000
+C0010,Customer 010,Sfax,Tunisia,Individual,P019,Iron,Home,12500,S01659,8/5/2024,1,12500
+C0101,Customer 101,Sfax,Tunisia,Student,P019,Iron,Home,12500,S01660,7/3/2026,1,12500
+C0051,Customer 051,Oran,Algeria,Individual,P013,Desk Lamp,Home,750,S01661,6/9/2024,1,750
+C0128,Customer 128,Biskra,Algeria,Individual,P028,Shirt,Fashion,85000,S01662,8/23/2026,2,170000
+C0033,Customer 033,Paris,France,Individual,P032,Power Bank,Accessories,85000,S01663,4/2/2026,1,85000
+C0121,Customer 121,Oran,Algeria,Individual,P009,Keyboard,Electronics,85000,S01664,11/21/2025,1,85000
+C0049,Customer 049,Oran,Algeria,Individual,P027,Coat,Fashion,2500,S01665,5/30/2025,1,2500
+C0130,Customer 130,Paris,France,Professional,P005,Tablet,Electronics,22000,S01666,7/31/2025,1,22000
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P022,Sweater,Fashion,750,S01667,10/17/2026,2,1500
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional,P024,Sneakers,Fashion,750,S01668,9/19/2026,1,750
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual,P040,Laptop Stand,Accessories,12500,S01669,2/27/2024,1,12500
+C0073,Customer 073,Algiers,Algeria,Individual,P027,Coat,Fashion,2500,S01670,3/11/2024,1,2500
+C0083,Customer 083,Batna,Algeria,Student,P006,Bluetooth Speaker,Electronics,22000,S01671,9/18/2024,1,22000
+C0029,Customer 029,Algiers,Algeria,Individual,P015,Electric Kettle,Home,1800,S01672,4/17/2026,1,1800
+C0129,Customer 129,Constantine,Algeria,Individual,P030,Sportswear,Fashion,750,S01673,7/29/2026,3,2250
+C0044,Customer 044,Batna,Algeria,Individual,P019,Iron,Home,12500,S01674,1/19/2026,4,50000
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P004,Smartwatch,Electronics,45000,S01675,3/25/2025,1,45000
+C0115,Customer 115,Tunis,Tunisia,Professional,P010,Mouse,Electronics,5400,S01676,4/20/2026,1,5400
+C0123,Customer 123,Setif,Algeria,Corporate,P036,Pen Set,Accessories,1800,S01677,9/6/2025,1,1800
+C0143,Customer 143,Lyon,France,Individual,P029,Handbag,Fashion,1200,S01678,1/21/2024,1,1200
+C0149,Customer 149,Annaba,Algeria,Individual,P017,Fan,Home,12500,S01679,7/15/2025,4,50000
+C0061,Customer 061,Sfax,Tunisia,Professional,P035,Notebook,Accessories,1200,S01680,5/11/2025,1,1200
+C0144,Customer 144,Sfax,Tunisia,Individual,P010,Mouse,Electronics,5400,S01681,11/6/2025,1,5400
+C0117,Customer 117,Oran,Algeria,Professional,P038,Water Bottle,Accessories,22000,S01682,2/20/2026,1,22000
+C0063,Customer 063,Sfax,Tunisia,Student,P007,Webcam,Electronics,8900,S01683,9/28/2024,1,8900
+C0111,Customer 111,Tunis,Tunisia,Individual,P009,Keyboard,Electronics,85000,S01684,7/26/2024,1,85000
+C0077,Customer 077,Batna,Algeria,Professional,P015,Electric Kettle,Home,1800,S01685,4/19/2024,1,1800
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P025,Backpack,Fashion,45000,S01686,7/9/2026,1,45000
+C0056,Customer 056,Batna,Algeria,Corporate,P035,Notebook,Accessories,1200,S01687,6/1/2025,1,1200
+C0141,Customer 141,Algiers,Algeria,Student,P031,USB Cable,Accessories,8900,S01688,10/24/2024,1,8900
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P013,Desk Lamp,Home,750,S01689,11/4/2025,1,750
+C0077,Customer 077,Batna,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S01690,7/25/2024,1,1200
+C0083,Customer 083,Batna,Algeria,Student,P038,Water Bottle,Accessories,22000,S01691,10/31/2026,2,44000
+C0063,Customer 063,Sfax,Tunisia,Student,P024,Sneakers,Fashion,750,S01692,5/20/2026,1,750
+C0057,Customer 057,Biskra,Algeria,Student,P016,Blender,Home,85000,S01693,11/19/2025,1,85000
+C0067,Customer 067,Tunis,Tunisia,Individual,P023,Jeans,Fashion,85000,S01694,2/22/2025,1,85000
+C0076,Customer 076,Constantine,Algeria,Individual,P022,Sweater,Fashion,750,S01695,1/8/2025,1,750
+C0051,Customer 051,Oran,Algeria,Individual,P026,Scarf,Fashion,1800,S01696,1/10/2026,1,1800
+C0056,Customer 056,Batna,Algeria,Corporate,P016,Blender,Home,85000,S01697,5/11/2026,5,425000
+C0035,Customer 035,Setif,Algeria,Professional,P023,Jeans,Fashion,85000,S01698,2/4/2025,2,170000
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual,P004,Smartwatch,Electronics,45000,S01699,7/28/2025,1,45000
+C0071,Customer 071,Oran,Algeria,Corporate,P028,Shirt,Fashion,85000,S01700,3/4/2024,1,85000
+C0123,Customer 123,Setif,Algeria,Corporate,P023,Jeans,Fashion,85000,S01701,4/18/2026,2,170000
+C0025,Customer 025,Oran,Algeria,Individual,P039,Travel Mug,Accessories,3900,S01702,8/7/2026,1,3900
+C0134,Customer 134,Oran,Algeria,Individual,P012,Vacuum Cleaner,Home,1200,S01703,6/23/2024,2,2400
+C0015,Customer 015,Batna,Algeria,Professional,P010,Mouse,Electronics,5400,S01704,6/8/2025,2,10800
+C0148,Customer 148,Oran,Algeria,Individual,P003,Headphones,Electronics,22000,S01705,12/7/2024,4,88000
+C0024,Customer 024,Paris,France,Professional,P025,Backpack,Fashion,45000,S01706,2/21/2024,2,90000
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P023,Jeans,Fashion,85000,S01707,10/5/2024,1,85000
+C0053,Customer 053,Oran,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01708,10/9/2025,1,22000
+C0103,Customer 103,Algiers,Algeria,Individual,P004,Smartwatch,Electronics,45000,S01709,5/22/2024,1,45000
+C0083,Customer 083,Batna,Algeria,Student,P003,Headphones,Electronics,22000,S01710,10/13/2026,1,22000
+C0109,Customer 109,Annaba,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01711,3/24/2026,2,44000
+C0136,Customer 136,Paris,France,Individual,P012,Vacuum Cleaner,Home,1200,S01712,1/27/2025,1,1200
+C0077,Customer 077,Batna,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01713,11/15/2024,1,22000
+C0089,Customer 089,Algiers,Algeria,Unknown,P013,Desk Lamp,Home,750,S01714,12/7/2024,1,750
+C0010,Customer 010,Sfax,Tunisia,Individual,P033,Phone Case,Accessories,5400,S01715,8/14/2024,2,10800
+C0034,Customer 034,Tunis,Tunisia,Individual,P026,Scarf,Fashion,1800,S01716,10/15/2025,1,1800
+C0066,Customer 066,Constantine,Algeria,Corporate,P024,Sneakers,Fashion,750,S01717,1/4/2025,1,750
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional,P006,Bluetooth Speaker,Electronics,22000,S01718,7/22/2026,1,22000
+C0143,Customer 143,Lyon,France,Individual,P039,Travel Mug,Accessories,3900,S01719,4/5/2025,1,3900
+C0040,Customer 040,Tunis,Tunisia,Individual,P008,Monitor,Electronics,1800,S01720,2/15/2026,2,3600
+C0124,Customer 124,Tunis,Tunisia,Professional,P023,Jeans,Fashion,85000,S01721,5/2/2026,1,85000
+C0068,Customer 068,Algiers,Algeria,Unknown,P006,Bluetooth Speaker,Electronics,22000,S01722,6/10/2024,1,22000
+C0084,Customer 084,Biskra,Algeria,Individual,P026,Scarf,Fashion,1800,S01723,12/4/2024,1,1800
+C0017,Customer 017,Tunis,Tunisia,Professional,P025,Backpack,Fashion,45000,S01724,7/14/2025,1,45000
+C0088,Customer 088,Annaba,Algeria,Student,P007,Webcam,Electronics,8900,S01725,6/2/2026,1,8900
+C0101,Customer 101,Sfax,Tunisia,Student,P002,Laptop,Electronics,1200,S01726,11/12/2024,1,1200
+C0051,Customer 051,Oran,Algeria,Individual,P019,Iron,Home,12500,S01727,1/18/2026,1,12500
+C0108,Customer 108,Constantine,Algeria,Individual,P022,Sweater,Fashion,750,S01728,3/15/2024,2,1500
+C0049,Customer 049,Oran,Algeria,Individual,P027,Coat,Fashion,2500,S01729,4/27/2024,1,2500
+C0070,Customer 070,Tunis,Tunisia,Student,P009,Keyboard,Electronics,85000,S01730,1/25/2026,1,85000
+C0049,Customer 049,Oran,Algeria,Individual,P029,Handbag,Fashion,1200,S01731,2/2/2025,1,1200
+C0083,Customer 083,Batna,Algeria,Student,P008,Monitor,Electronics,1800,S01732,6/23/2024,1,1800
+C0111,Customer 111,Tunis,Tunisia,Individual,P023,Jeans,Fashion,85000,S01733,5/15/2024,2,170000
+C0086,Customer 086,Tunis,Tunisia,Student,P034,Charger,Accessories,12500,S01734,1/29/2025,1,12500
+C0032,Customer 032,Algiers,Algeria,Student,P039,Travel Mug,Accessories,3900,S01735,6/19/2025,2,7800
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual,P008,Monitor,Electronics,1800,S01736,4/27/2026,1,1800
+C0057,Customer 057,Biskra,Algeria,Student,P002,Laptop,Electronics,1200,S01737,11/6/2024,1,1200
+C0035,Customer 035,Setif,Algeria,Professional,P008,Monitor,Electronics,1800,S01738,8/28/2024,1,1800
+C0001,Customer 001,Biskra,Algeria,Individual,P030,Sportswear,Fashion,750,S01739,7/22/2025,2,1500
+C0115,Customer 115,Tunis,Tunisia,Professional,P011,Coffee Maker,Home,45000,S01740,5/19/2024,1,45000
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P035,Notebook,Accessories,1200,S01741,11/12/2024,1,1200
+C0018,Customer 018,Sfax,Tunisia,Student,P009,Keyboard,Electronics,85000,S01742,7/30/2024,1,85000
+C0095,Customer 095,Paris,France,Individual,P027,Coat,Fashion,2500,S01743,3/20/2024,2,5000
+C0015,Customer 015,Batna,Algeria,Professional,P015,Electric Kettle,Home,1800,S01744,10/9/2026,1,1800
+C0092,Customer 092,Batna,Algeria,Student,P023,Jeans,Fashion,85000,S01745,3/7/2024,1,85000
+C0149,Customer 149,Annaba,Algeria,Individual,P010,Mouse,Electronics,5400,S01746,3/29/2026,1,5400
+C0118,Customer 118,Sfax,Tunisia,Individual,P003,Headphones,Electronics,22000,S01747,6/27/2026,1,22000
+C0125,Customer 125,Sfax,Tunisia,Corporate,P040,Laptop Stand,Accessories,12500,S01748,4/22/2024,2,25000
+C0135,Customer 135,Setif,Algeria,Individual,P013,Desk Lamp,Home,750,S01749,10/19/2026,2,1500
+C0123,Customer 123,Setif,Algeria,Corporate,P013,Desk Lamp,Home,750,S01750,4/8/2024,1,750
+C0124,Customer 124,Tunis,Tunisia,Professional,P032,Power Bank,Accessories,85000,S01751,4/30/2025,1,85000
+C0061,Customer 061,Sfax,Tunisia,Professional,P030,Sportswear,Fashion,750,S01752,5/29/2025,1,750
+C0047,Customer 047,Algiers,Algeria,Student,P023,Jeans,Fashion,85000,S01753,9/12/2025,1,85000
+C0083,Customer 083,Batna,Algeria,Student,P040,Laptop Stand,Accessories,12500,S01754,6/16/2024,4,50000
+C0042,Customer 042,Tunis,Tunisia,Professional,P010,Mouse,Electronics,5400,S01755,12/21/2025,1,5400
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P035,Notebook,Accessories,1200,S01756,5/9/2024,3,3600
+C0015,Customer 015,Batna,Algeria,Professional,P029,Handbag,Fashion,1200,S01757,1/4/2025,3,3600
+C0034,Customer 034,Tunis,Tunisia,Individual,P015,Electric Kettle,Home,1800,S01758,12/20/2025,1,1800
+C0078,Customer 078,Paris,France,Individual,P002,Laptop,Electronics,1200,S01759,8/19/2025,1,1200
+C0038,Customer 038,Constantine,Algeria,Individual,P002,Laptop,Electronics,1200,S01760,3/3/2026,1,1200
+C0034,Customer 034,Tunis,Tunisia,Individual,P025,Backpack,Fashion,45000,S01761,6/5/2026,3,135000
+C0035,Customer 035,Setif,Algeria,Professional,P012,Vacuum Cleaner,Home,1200,S01762,10/25/2024,1,1200
+C0074,Customer 074,Oran,Algeria,Student,P015,Electric Kettle,Home,1800,S01763,3/2/2025,2,3600
+C0116,Customer 116,Algiers,Algeria,Professional,P025,Backpack,Fashion,45000,S01764,3/25/2026,1,45000
+C0052,Customer 052,Algiers,Algeria,Professional,P022,Sweater,Fashion,750,S01765,7/12/2026,1,750
+C0018,Customer 018,Sfax,Tunisia,Student,P006,Bluetooth Speaker,Electronics,22000,S01766,3/11/2024,2,44000
+C0015,Customer 015,Batna,Algeria,Professional,P036,Pen Set,Accessories,1800,S01767,12/9/2024,1,1800
+C0031,Customer 031,Lyon,France,Student,P019,Iron,Home,12500,S01768,6/16/2026,1,12500
+C0037,Customer 037,Biskra,Algeria,Individual,P030,Sportswear,Fashion,750,S01769,11/26/2025,1,750
+C0112,Customer 112,Annaba,Algeria,Corporate,P011,Coffee Maker,Home,45000,S01770,8/11/2026,4,180000
+C0037,Customer 037,Biskra,Algeria,Individual,P001,Smartphone,Electronics,2500,S01771,11/6/2025,1,2500
+C0012,Customer 012,Constantine,Algeria,Individual,P015,Electric Kettle,Home,1800,S01772,8/21/2025,1,1800
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate,P016,Blender,Home,85000,S01773,9/24/2025,1,85000
+C0134,Customer 134,Oran,Algeria,Individual,P023,Jeans,Fashion,85000,S01774,12/20/2025,1,85000
+C0039,Customer 039,Algiers,Algeria,Individual,P016,Blender,Home,85000,S01775,11/5/2025,2,170000
+C0041,Customer 041,Setif,Algeria,Individual,P030,Sportswear,Fashion,750,S01776,8/3/2024,1,750
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional,P031,USB Cable,Accessories,8900,S01777,12/30/2024,4,35600
+C0019,Customer 019,Biskra,Algeria,Individual,P003,Headphones,Electronics,22000,S01778,10/24/2024,1,22000
+C0063,Customer 063,Sfax,Tunisia,Student,P025,Backpack,Fashion,45000,S01779,2/21/2024,1,45000
+C0033,Customer 033,Paris,France,Individual,P010,Mouse,Electronics,5400,S01780,2/2/2024,2,10800
+C0012,Customer 012,Constantine,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S01781,11/25/2025,1,22000
+C0033,Customer 033,Paris,France,Individual,P038,Water Bottle,Accessories,22000,S01782,8/23/2026,1,22000
+C0064,Customer 064,Setif,Algeria,Individual,P024,Sneakers,Fashion,750,S01783,7/31/2024,1,750
+C0014,Customer 014,Setif,Algeria,Unknown,P007,Webcam,Electronics,8900,S01784,7/31/2024,1,8900
+C0029,Customer 029,Algiers,Algeria,Individual,P006,Bluetooth Speaker,Electronics,22000,S01785,5/11/2024,1,22000
+C0026,Customer 026,Batna,Algeria,Individual,P031,USB Cable,Accessories,8900,S01786,1/16/2024,2,17800
+C0024,Customer 024,Paris,France,Professional,P002,Laptop,Electronics,1200,S01787,5/20/2025,2,2400
+C0009,Customer 009,Unknown,Algeria,Individual,P039,Travel Mug,Accessories,3900,S01788,7/11/2026,1,3900
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual,P024,Sneakers,Fashion,750,S01789,2/11/2026,1,750
+C0015,Customer 015,Batna,Algeria,Professional,P020,Storage Box,Home,45000,S01790,5/27/2024,1,45000
+C0065,Customer 065,Annaba,Algeria,Professional,P016,Blender,Home,85000,S01791,9/4/2026,2,170000
+C0003,Customer 003,Tizi Ouzou,Algeria,Student,P024,Sneakers,Fashion,750,S01792,10/20/2025,1,750
+C0128,Customer 128,Biskra,Algeria,Individual,P015,Electric Kettle,Home,1800,S01793,10/20/2024,1,1800
+C0082,Customer 082,Tizi Ouzou,Algeria,Student,P012,Vacuum Cleaner,Home,1200,S01794,10/21/2024,1,1200
+C0136,Customer 136,Paris,France,Individual,P035,Notebook,Accessories,1200,S01795,5/12/2025,1,1200
+C0147,Customer 147,Lyon,France,Individual,P016,Blender,Home,85000,S01796,10/17/2026,1,85000
+C0071,Customer 071,Oran,Algeria,Corporate,P011,Coffee Maker,Home,45000,S01797,12/13/2024,5,225000
+C0138,Customer 138,Biskra,Algeria,Individual,P038,Water Bottle,Accessories,22000,S01798,10/20/2024,1,22000
+C0120,Customer 120,Unknown,Algeria,Professional,P009,Keyboard,Electronics,85000,S01799,8/24/2026,1,85000
+C0031,Customer 031,Lyon,France,Student,P035,Notebook,Accessories,1200,S01800,10/8/2026,1,1200
